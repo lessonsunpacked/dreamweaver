@@ -51,7 +51,18 @@ size();small.addEventListener('change',size);
 panel.addEventListener('click',e=>{if(small.matches&&e.target.closest('a'))panel.open=false});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&small.matches&&panel.open){panel.open=false;panel.querySelector('summary').focus()}});
 function highlight(){for(const a of panel.querySelectorAll('a')){if(a.hash===location.hash)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')}}
-addEventListener('hashchange',highlight);highlight();
+const pane=document.querySelector('main'),bookTitle=document.title;
+function openPage(){
+    const target=document.getElementById(location.hash.slice(1));
+    const page=target?.closest('main > *') || document.getElementById('cover');
+    for(const el of pane.children)el.classList.toggle('inactive',el!==page);
+    document.title=page.id==='cover'?bookTitle:page.querySelector('h1').textContent+' | Dreamweaver Companion';
+    highlight();
+    if(page.id==='toc'&&target!==page)target.scrollIntoView({behavior:'instant'});
+    else window.scrollTo({top:0,behavior:'instant'});
+    if(location.hash){page.tabIndex=-1;page.focus({preventScroll:true})}
+}
+addEventListener('hashchange',openPage);openPage();
 """
 doc = read('layout.html')
 for key,value in dict(style=read('reader.css'),sidebar=side,contents=full,pages=pages,art=png('cover-art.png'),logo=png('lu.png'),script=script).items():
@@ -59,7 +70,7 @@ for key,value in dict(style=read('reader.css'),sidebar=side,contents=full,pages=
 assert set(re.findall('href="#([^"]+)"',doc)) <= set(re.findall(' id="([^"]+)"',doc))
 target = out/'index.html'
 target.write_text(doc,encoding='utf-8')
-if '--pdf' in sys.argv:
+if '--test' in sys.argv or '--pdf' in sys.argv:
     from playwright.sync_api import sync_playwright
     with sync_playwright() as pw:
         browser = pw.chromium.launch(executable_path=os.getenv('CHROMIUM'))
@@ -73,6 +84,14 @@ if '--pdf' in sys.argv:
             p.click('.sidebar-unit a[href="#lesson6"]')
             p.click('#lesson6 a[href="#extract"]')
             assert p.evaluate('location.hash')=='#extract'
+            for slug in ids+['toc','cover']:
+                p.goto(target.as_uri()+'#'+slug)
+                p.wait_for_selector('#'+slug+':visible',timeout=2000)
+                assert p.locator('main > :visible').count()==1
+                assert p.evaluate('document.documentElement.scrollWidth<=innerWidth'),slug
+        if '--pdf' not in sys.argv:
+            browser.close()
+            sys.exit(0)
         p.set_viewport_size(dict(width=1280,height=820))
         p.goto(target.as_uri())
         p.emulate_media(media='print')
