@@ -1,10 +1,10 @@
 # CIT 174 · Dreamweaver Course Companion
 
-## Course Companion theme · Magenta
+## Course Companion theme · Dark Magenta
 
-Use the LU book layout with a deep plum cover (`#30002F`) and bright magenta accents (`#FF61F6`). Keep reading pages white. Use dark magenta (`#97046E`) for headings, underlined links and navigation. Mark the current lesson with bold text and a dark magenta rule on pale pink (`#FFF2FC`). Keep a visible keyboard focus outline.
+Use the LU book layout. The primary color is a wine-toned dark magenta (`#460B3D`) inspired by the 2022 textbook cover. Use it for the cover background, section headings, underlined links and navigation. Set the cover title in white and use muted rose (`#E2A1CB`) for secondary details on the dark cover. Keep reading pages white. Mark the active lesson with bold dark magenta text and a matching rule on pale rose (`#F9EFF6`). Keep a visible keyboard focus outline.
 
-Contrast checks for the LU palette are 7.11:1 for bright magenta on plum, 8.21:1 for dark magenta on white and 7.57:1 for dark magenta on pale pink.
+Contrast ratios against dark magenta are 15.27:1 for white, 7.41:1 for muted rose and 13.60:1 for pale rose.
 
 **Lessons Unpacked · Spring 2027 preparation · Classes begin January 18, 2027**
 
