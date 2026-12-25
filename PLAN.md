@@ -1,5 +1,11 @@
 # CIT 174 · Dreamweaver Course Companion
 
+## Course Companion theme · Magenta
+
+Use the LU book layout with a deep plum cover (`#30002F`) and bright magenta accents (`#FF61F6`). Keep reading pages white. Use dark magenta (`#97046E`) for headings, underlined links and navigation. Mark the current lesson with bold text and a dark magenta rule on pale pink (`#FFF2FC`). Keep a visible keyboard focus outline.
+
+Contrast checks for the LU palette are 7.11:1 for bright magenta on plum, 8.21:1 for dark magenta on white and 7.57:1 for dark magenta on pale pink.
+
 **Lessons Unpacked · Spring 2027 preparation · Classes begin January 18, 2027**
 
 This plan tracks the work needed to teach beginners with *Adobe Dreamweaver Classroom in a Book (2022 release)*. Students use Pearson for guided practice, LU for corrections and original assignments, and Canvas for deadlines, submission and grades. The end product is a four-page professional portfolio built in three phases.
