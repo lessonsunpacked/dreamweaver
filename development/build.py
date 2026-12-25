@@ -42,6 +42,19 @@ def inline(text):
     text = html.escape(text)
     return re.sub(r'\[([^\]]+)\]\(((?:#|https://)[^)]*)\)',r'<a href="\2">\1</a>',text)
 
+topics = {}
+for row in read('supplements.txt').splitlines():
+    key, filename, title = row.split('|')
+    topics[key] = (filename, title)
+placed = set()
+def unpack(key):
+    filename,title = topics[key]
+    anchor = '' if key in placed else f'id="{key}"'
+    placed.add(key)
+    return f'''<details class="unpack" {anchor} data-url="unpacked/{filename}.html">
+    <summary><svg aria-hidden="true" viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M5 10 16 5l11 5-11 5zM5 10l-4 5 11 5 4-5 4 5 11-5-4-5M5 17v7l11 5 11-5v-7M16 15v14"/></svg><span>Unpacked</span><b>{html.escape(title)}</b></summary>
+    <div class="inside" aria-live="polite"></div></details>'''
+
 def format_body(lines):
     result = []
     listing = None
@@ -61,6 +74,8 @@ def format_body(lines):
             result.append('<li><label><input type="checkbox" autocomplete="off"><span>'+inline(line[3:])+'</span></label></li>')
         elif kind:
             result.append('<li>'+inline(line[2:])+'</li>')
+        elif line.startswith('@unpack '):
+            result += [unpack(line.split()[1])]
         elif line in blocks:
             result.append(blocks[line])
         elif line.startswith('? '):
@@ -75,18 +90,18 @@ def format_body(lines):
         result.append('</ul>')
     return ''.join(result)
 entries = []
-for name in ['front','lessons','supplements','project','reference']:
+for name in ['front','lessons','project','reference']:
     entries.extend(block.splitlines() for block in read(name+'.txt').strip().split('\n---\n'))
 ids = [item[0] for item in entries]
 assert len(set(ids)) == len(entries) == sum(len(items) for _,items in sections)
 side = full = pages = ''
 k = 0
-for i,(title,items) in enumerate(sections):
+for i,(title,items) in zip([0,2,4,5],sections):
     side += f'<section class="sidebar-unit"><h2><a href="#part{i}">{title}</a></h2><ul>'
     full += f'<section id="part{i}"><h2>{title}</h2><ul>'
     for j,item in enumerate(items,1):
         key,*body = entries[k]
-        label = {2:f'Lesson {j} — ',3:f'S{j:02} — '}.get(i,'')
+        label = {2:f'Lesson {j} — ',}.get(i,'')
         link = f'<li><a href="#{key}"><b>{label}</b>{item}</a></li>'
         side += link
         full += link
@@ -97,26 +112,68 @@ for i,(title,items) in enumerate(sections):
         k += 1
     side += '</ul></section>'
     full += '</ul></section>'
+assert placed == set(topics)
 script = """
 const panel=document.querySelector('.contents-panel'), small=matchMedia('(max-width:900px)');
 function size(){panel.open=!small.matches}
 size();small.addEventListener('change',size);
 panel.addEventListener('click',e=>{if(small.matches&&e.target.closest('a'))panel.open=false});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&small.matches&&panel.open){panel.open=false;panel.querySelector('summary').focus()}});
-function highlight(){for(const a of panel.querySelectorAll('a')){if(a.hash===location.hash)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')}}
+function highlight(){for(const a of panel.querySelectorAll('a')){if(a.hash==='#'+pane.querySelector(':scope > :not(.inactive)').id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')}}
 const pane=document.querySelector('main'),bookTitle=document.title;
+const onlineRoot='https://lessonsunpacked.github.io/dreamweaver/';
+for(const box of pane.querySelectorAll('.unpack')){
+    let controller;
+    const inside=box.querySelector('.inside');
+    const source=new URL(box.dataset.url,location.protocol==='file:'?onlineRoot:location.href);
+    box.addEventListener('toggle',async()=>{
+        controller?.abort();
+        if(!box.open)return;
+        controller=new AbortController();
+        const signal=controller.signal;
+        const prior=[...inside.querySelectorAll('input')].map(el=>el.checked);
+        const oldText=inside.textContent;
+        inside.textContent='Opening Unpacked…';
+        try{
+            const response=await fetch(source,{signal,cache:'no-cache'});
+            if(!response.ok)throw Error();
+            const doc=new DOMParser().parseFromString(await response.text(),'text/html');
+            const article=doc.querySelector('article');
+            if(!article||signal.aborted)throw Error();
+            for(const a of article.querySelectorAll('a[href]')){
+                const href=a.getAttribute('href');
+                a.href=href.startsWith('../#')?href.slice(3):new URL(href,source).href;
+            }
+            inside.replaceChildren(...article.childNodes);
+            if(oldText===inside.textContent)inside.querySelectorAll('input').forEach((el,i)=>el.checked=!!prior[i]);
+        }catch(error){
+            if(signal.aborted)return;
+            const a=document.createElement('a');
+            a.href=source.href;a.textContent='Open the topic separately';
+            inside.replaceChildren('Unable to load this topic. Check your connection and reopen this box, or ',a,'.');
+        }
+    });
+}
 function resetPractice(){
+    for(const box of pane.querySelectorAll('.unpack[open]'))box.open=false;
     for(const box of pane.querySelectorAll('.tasks input:checked')) box.checked=false;
     for(const answer of pane.querySelectorAll('.answer[open]')) answer.open=false;
 }
 addEventListener('pageshow',resetPractice);
 function openPage(){
-    resetPractice();
-    const target=document.getElementById(location.hash.slice(1));
+    const id=location.hash.slice(1);
+    const target=document.getElementById(({part1:'materials',part3:'toc'})[id]||id);
     const page=target?.closest('main > *') || document.getElementById('cover');
+    if(page.classList.contains('inactive'))resetPractice();
     for(const el of pane.children)el.classList.toggle('inactive',el!==page);
     document.title=page.id==='cover'?bookTitle:page.querySelector('h1').textContent+' | Dreamweaver Companion';
     highlight();
+    if(target?.matches('.unpack')){
+        target.open=true;
+        target.scrollIntoView({behavior:'instant'});
+        target.querySelector('summary').focus({preventScroll:true});
+        return;
+    }
     if(page.id==='toc'&&target!==page)target.scrollIntoView({behavior:'instant'});
     else window.scrollTo({top:0,behavior:'instant'});
     if(location.hash){page.tabIndex=-1;page.focus({preventScroll:true})}
@@ -141,9 +198,9 @@ if '--test' in sys.argv or '--pdf' in sys.argv:
             if width==375:
                 p.click('.contents-panel > summary')
             p.click('.sidebar-unit a[href="#lesson6"]')
-            p.click('#lesson6 a[href="#extract"]')
-            assert p.evaluate('location.hash')=='#extract'
-            for slug in ['materials','workspace','downloads','local-remote']:
+            p.goto(target.as_uri()+'#extract')
+            p.wait_for_selector('#extract[open]')
+            for slug in ['materials','workspace','downloads','local-remote','lesson1']:
                 p.goto(target.as_uri()+'#'+slug)
                 box = p.locator('#'+slug+' input').first
                 box.check()

@@ -1,3 +1,111 @@
+workspace
+Use this guide if you want to track your work with GitHub. The workspace in Lesson 1 is the arrangement of panels. Here you will organize files on your computer and connect a folder to Dreamweaver.
+## Prepare your tools
+GitHub.com hosts repositories online. GitHub Desktop is an application on your computer. It lets you review changes and send committed versions to GitHub without typing commands.
+[] Sign in to [GitHub](https://github.com/) or create an account.
+[] Install [GitHub Desktop](https://desktop.github.com/).
+[] In GitHub Desktop, choose Sign in to GitHub.com if you are signed out.
+[] Approve the connection in your browser if prompted.
+[] Verify the name and email address Git will use for your commits. Choose a GitHub privacy address if you want to keep your personal email private.
+! If you already have a Dreamweaver Book folder with textbook files, keep it where it is. Create the repository below in a different parent folder. Use that separate folder for your own work. Keep publisher files out of your commits.
+Your goal is to edit a page in Dreamweaver and find the same change in GitHub Desktop. Both applications must point to the same folder on your computer.
+## 1. Choose a starting point
+A repository is a project folder with a history of saved versions. The top folder is its root. We will use web-practice as an example. You can use a different name.
+! Choose one path below. If your project already appears in GitHub Desktop, select it and continue to step 2.
+### Start a new repository
+[] In GitHub Desktop, choose File → New Repository.
+[] Enter web-practice as the name.
+[] Choose a parent folder for Local Path. If you choose Projects, Desktop will create Projects/web-practice.
+[] Select Initialize this repository with a README.
+[] Select Create Repository.
+[] Select Publish repository to open the publishing options.
+[] Confirm that Keep this code private is selected.
+[] Select Publish repository to create the private copy on GitHub.
+### Use an existing repository instead
+[] In GitHub Desktop, choose File → Clone Repository for a repository that exists online. If you already have a local Git repository, choose File → Add Local Repository instead.
+[] Select the repository and confirm the local path. Finish with Clone or Add Repository.
+[] Verify that the repository is private before adding any publisher files.
+## 2. Organize your working folder
+In GitHub Desktop, use Show in Finder on macOS or Show in Explorer on Windows. This is the folder you will select in Dreamweaver. Use the existing folders if they are already there.
+[] Create a Lessons folder for the textbook exercises.
+[] Create a Project folder for your original portfolio drafts.
+[] Add a plain-text file named README.md inside Lessons with a short description of its purpose.
+[] Add another README.md inside Project describing the work you plan to create.
+@tree
+Git tracks files. A folder without any files will not appear on GitHub. The two README files give each folder something to track.
+[] Review the new files in GitHub Desktop under Changes.
+[] Enter Add practice and project folders in Summary.
+[] Commit the changes to your current branch. A new repository normally shows Commit to main.
+[] Select Push origin to send the commit to GitHub.
+## 3. Define the site in Dreamweaver
+A Dreamweaver site is a saved connection to a folder. Defining a site does not copy your files. The site name is a label that appears in the Files panel.
+[] Choose Site → New Site.
+[] Enter Web Practice as the Site Name.
+[] Set Local Site Folder to the same web-practice folder you opened from GitHub Desktop.
+[] Select Save.
+[] In Window → Files, confirm that Lessons and Project appear side by side.
+! If you see only lesson files, you may have selected Lessons as the root. Use Site → Manage Sites to edit the site and select its parent folder. You do not need a remote server connection for this exercise.
+## 4. Test the connection
+[] Create a new HTML document in Dreamweaver.
+[] Switch to Code view and replace the starter markup in this new document with the example below.
+@sample
+[] Save the document as Lessons/test.html inside the site.
+[] Preview the saved page in a browser. Look for the heading “Setup successful”.
+[] In GitHub Desktop, select Lessons/test.html under Changes and find the heading in the file.
+[] Commit the change with the summary Add setup test page.
+[] Push the commit to GitHub.
+## Verify your setup
+Open the private repository on GitHub.com. Choose Lessons, then test.html. You should see the HTML source, including the same heading. The browser preview displays the resulting page.
+? What if the file is missing from Changes? | Save the file in Dreamweaver. Compare its full path with the repository folder opened from GitHub Desktop. If you already committed it, look in History instead.
+Keep test.html for the [local and remote exercise](#local-remote).
+---
+local-remote
+Use the Lessons/test.html file from [Building Your Dreamweaver Workspace](#workspace). You will change one heading and watch when each version updates. Keep the practice repository private throughout this exercise.
+## Follow one file
+A home page is often named index.html because many web servers look for that file when someone visits a folder address. Your practice file can keep the name test.html. This diagram uses a portfolio home page to show the extra step of publishing.
+@flow
+## Know where to look
+- Working folder · Dreamweaver saves your changes here. A local browser preview reads the saved file.
+- Local history · GitHub Desktop shows your commits under History. Each commit records a snapshot on this computer.
+- Remote repository · GitHub.com shows commits you have pushed to the selected branch. The default remote is usually named origin.
+- Live website · A deployment service such as GitHub Pages publishes files from a configured source. You will use a separate repository for your portfolio.
+## 1. Bring in recent work
+[] In GitHub Desktop, select the practice repository and the branch you used for the setup test.
+[] Review Changes for unfinished work. Select only your test file during this exercise. If unrelated files are listed, leave them unchecked.
+[] Select Fetch origin to check for commits on GitHub.
+[] If Pull origin appears, review incoming work and pull it before editing. If Git reports a conflict, preserve both versions and see [Troubleshooting](#troubleshooting).
+Fetch checks what is available. Pull brings changes from the remote branch into your current local branch. If there are no new commits, you can begin editing.
+## 2. Save and preview
+[] Open Lessons/test.html in Dreamweaver.
+[] Change only the text inside the h1 tags from “Setup successful” to “My second version”.
+[] Save the document.
+[] Refresh the local browser preview.
+[] Open Lessons/test.html on GitHub.com and compare the heading in the source with the browser preview.
+? Which version should I see? | Your local preview shows “My second version”. GitHub.com still shows “Setup successful”. The browser can display both versions in separate tabs. Check the address to tell them apart.
+## 3. Record a version
+[] In Changes, select Lessons/test.html and inspect the removed and added lines.
+[] Confirm that only test.html is checked.
+[] Enter Revise setup page heading in Summary.
+[] Commit to the current branch.
+[] Find your new commit in History.
+? Has the copy on GitHub changed? | No. The new snapshot is in your local history. Refreshing the file on GitHub.com will still show the previous heading until you push.
+## 4. Send and verify
+[] Select Push origin.
+[] Refresh the file on GitHub.com on the same branch.
+[] Find “My second version” inside the h1 element.
+[] Compare the latest commit message on GitHub with the one in GitHub Desktop.
+@versions
+## 5. Decide whether to publish
+Your practice file is now on GitHub. Keep it private. For the [portfolio project](#overview), use a separate repository containing only work you can share. Follow [Publishing with GitHub Pages](#pages) to configure the website.
+Once Pages is configured, pushing to the publishing branch can trigger a deployment. Wait for the deployment to succeed before checking the live URL. Visiting a repository file shows source code. Visiting the published address shows the resulting page.
+## Try it on your own
+[] Change the title element in test.html to “My practice page”.
+[] Verify that the browser tab changes while the visible heading stays the same.
+[] Record this single-file change in a new commit.
+[] Push the commit and verify the title on GitHub.com.
+? What if the old version still appears? | Check the file path, active branch and latest commit. If the commit appears only in Desktop, push it. If it appears on GitHub and the public portfolio is still old, check the deployment source and status before refreshing the live site.
+When you return to work, fetch first. When you finish, save, preview, review your changes, commit and push.
+---
 github
 ## Choose the correct repository
 Use the private coursework repository for textbook practice and the public portfolio repository for your original site. In GitHub Desktop, verify the selected repository and open its local folder. Compare this location with the site root in Dreamweaver.
@@ -36,6 +144,6 @@ Use Visit site to confirm the address. Check deployment status, branch, source f
 ## An image or style is missing
 Check capitalization. An HTML image path starts from the HTML file. A CSS background path starts from the style sheet. Check the browser’s Network panel for the requested file.
 ## A template update did nothing
-Confirm the page is attached to the intended template. Check whether the change belongs to an editable region. Review [S02](#templates).
+Confirm the page is attached to the intended template. Check whether the change belongs to an editable region. Review [Templates Across Lesson Folders](#templates).
 ## Still stuck?
 Search Dreamweaver Help for the command. Compare the instructions with your installed version. Report the lesson, step, expected result, actual result and what you tried. Remove personal details from screenshots.

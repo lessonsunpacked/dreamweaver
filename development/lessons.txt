@@ -1,16 +1,65 @@
 lesson1
-## Open the same file in three views
-Start with [your workspace](#workspace). In the Files panel, open an HTML document from the lesson folder. Switch between Code, Split and Live View. Select a heading and locate its tag in the source.
-## In Dreamweaver
-Arrange Files and Properties where you can reach them. Save the workspace under a recognizable name, move a panel and restore the saved layout.
+When you open Dreamweaver for the first time, you may see a welcome screen. The book may show a page surrounded by tools. Both screens can be right. Start by opening the same example as the author, then find the tools you need.
+## Before you begin
+Keep Lesson 1 of Adobe Dreamweaver Classroom in a Book (2022 release) open beside this guide. Follow the book in order. Pause at the points below to try something and check the result.
+[] Open Dreamweaver.
+[] Find the [downloaded lesson folders](#downloads) on your computer.
+[] Use File → Open to open the example identified in Lesson 1 when the book asks you to open a page.
+! Your goal is to find your way around and save a layout you can return to. You can leave the example page unchanged. You will learn to write the instructions behind a page in Lesson 2.
+## 1. Find your way around
+### Touring the workspace and using the Start screen
+The workspace is the arrangement of tools around your page. The document window is where you work on the page itself. A panel is a small group of tools you can move or close.
+[] Find the document tab showing the name of the file you opened.
+[] Find the Window menu. Open the Files panel if it is hidden.
+[] Locate the controls for changing the view of the document.
+If a welcome tour or a New Feature guide looks different in your version, use the book’s illustrations to identify the controls you need. Continue when you can point to the document tab and the Files panel.
+@unpack workspace-or-page
+## 2. Look at one page in different ways
+### Switching and splitting views
+A browser displays a page by reading instructions in a file. Dreamweaver lets you look at those instructions and the page they produce. You can do this without typing anything.
+[] In Live view, choose a short phrase you can see on the page.
+[] Switch to Code view. Look for those words among the instructions. Use Find if the page is long.
+[] Switch to Split view so you can see both representations at once.
+[] Check the name on the document tab after switching views.
+? Did you open three different files? | Look at the tab. Its name stayed the same because only your view of the file changed. Split view keeps both representations visible together.
+## 3. Make room for your work
+### Working with panels, toolbars and keyboard shortcuts
+Imagine working on a small laptop. You want room to see the page, but you also want to reach your files quickly. Try a layout that solves both problems.
+[] Note the current workspace name so you can switch back.
+[] Collapse a panel group to give the document more room.
+[] Reopen the Files panel and position it where you can reach it easily.
+[] Follow the book’s toolbar exercise. Identify one command that you can reach from both a menu and a toolbar.
+[] Find the keyboard shortcut for that command, if one is assigned. If you try a custom shortcut, use a copy of the shortcut set.
+### Save the arrangement
+[] Choose Window → Workspace Layout → New Workspace.
+[] Give the layout a recognizable name, such as My Reading Space.
+[] Switch to another workspace, then select your saved workspace again.
+? How can I tell if it worked? | Your saved name appears in the workspace selector and your panels return to their saved positions. The text on the example page should still look the same.
+## 4. Recognize the tools you will use later
+### Exploring the inspectors
+As the book introduces each tool, use the questions below to decide what to look for. For now, recognizing what a tool helps you find is enough.
+- Property inspector · What can I change about the selected item?
+- Related Files · Which other files help this page work or control its appearance?
+- Tag Selector and DOM panel · Which part of the page did I select, and what contains it?
+- CSS Designer · Where can I inspect rules for colors, type and spacing?
+- Visual Media Queries · At which screen widths might the layout change?
+[] Select an item on the practice page. Find one clue that tells you what is selected.
+[] Use Dreamweaver Help to look up one unfamiliar tool. Find it again in your workspace.
 ## Check your work
-Preview the saved file in a browser. Can you identify the active site, the open file and the folder containing it?
+Close the practice document. If you accidentally changed the supplied example, keep any work you want in a separate copy. Reopen the example and try these tasks without looking at the book.
+[] Show the page and its instructions together.
+[] Bring back a hidden panel.
+[] Switch to your saved workspace.
+[] Explain to yourself which of these actions changes the contents of the page.
+? Check your explanation | None of these actions edits the page. Switching views changes how you see it. Showing a panel changes which tools are visible. Selecting a workspace restores an arrangement of tools.
+Finish the review questions in the book. In [Lesson 2 — HTML Basics](#lesson2), you will work with the instructions you saw in Code view.
 ---
 lesson2
 ## Read the structure of a page
 Open the practice file in Split view. Locate the document title in the head and the visible heading in the body. Change one at a time and preview the saved page.
 ## In Dreamweaver
 Mark up a section heading, two paragraphs and a short list. Use heading levels to describe relationships between ideas. Use a link with meaningful text to connect to another file.
+@unpack accessibility
 ## Check your work
 The browser tab shows your title. The page displays the heading. The list still makes sense without visual styling.
 ---
@@ -29,6 +78,7 @@ In Split view, locate an image or link by selecting it on the rendered page. Use
 Edit the attribute, save and preview. Use Find to inspect other occurrences before replacing anything across files. If you are following an assignment, check whether it includes preprocessor exercises.
 ## Check your work
 Compare the saved changes in GitHub Desktop. If unrelated lines changed, inspect them before committing.
+For version tracking, use [Building Your Dreamweaver Workspace](#workspace) followed by [Managing Local and Remote Repositories](#local-remote).
 ---
 lesson5
 ## Plan a visitor’s path
@@ -40,17 +90,19 @@ Trace the route on your sketch. Use the [proposal guide](#proposal) to develop t
 ---
 lesson6
 ## Translate the mockup into CSS
-Before the first Extract instruction, open [S01](#extract). Keep the mockup visible while working on the lesson copy. Identify the header, navigation, main content and footer.
+Use the Unpacked alternative below at the first Extract instruction. Keep the mockup visible while working on the lesson copy. Identify the header, navigation, main content and footer.
 ## In Dreamweaver
 Build one region at a time. Match the background, dimensions and type before adjusting spacing. Inspect the box model when a region extends past the container.
+@unpack extract
 ## Check your work
 Save the HTML and CSS. Refresh the browser and compare the logo, heading and navigation to the mockup. Check image paths relative to the CSS file.
 ---
 lesson7
 ## Separate shared and editable content
-Follow [S02](#templates) before saving the template. Identify elements that should appear on every page and mark the main content as editable.
+Read the Unpacked guide below before saving the template. Identify elements that should appear on every page and mark the main content as editable.
 ## In Dreamweaver
 Create two pages from the template. Give each a distinct title and heading. Make one small change to the shared navigation in the template and accept the update for the intended pages.
+@unpack templates
 ## Check your work
 Both pages show the navigation change and retain their unique headings. Follow each link from both pages.
 ---
@@ -67,6 +119,7 @@ lesson9
 Keep original images separate. Export a web copy sized for the layout and save it in the site’s images folder. Insert it through Dreamweaver and inspect the generated path.
 ## In Dreamweaver
 Write alternative text that communicates the purpose of an informative image. Give a purely decorative image an empty alt attribute. Set max-width to 100% and height to auto for a fluid image.
+@unpack media
 ## Check your work
 Resize the browser. Check proportions and confirm the image still loads after closing and reopening the page.
 ---
@@ -75,6 +128,7 @@ lesson10
 Create internal links using the Files panel or file picker. Add an external link and a link to an element with a unique id. Give each link text that makes sense on its own.
 ## In Dreamweaver
 Start on a nested page. Follow the links to the home page and back. Use Tab and Enter to repeat the route. Check hover, focus and current-page cues.
+@unpack interactive
 ## Check your work
 Verify that every destination opens and the keyboard focus stays visible. Fix any path that begins with a local drive or file URL.
 ---
@@ -90,6 +144,7 @@ lesson12
 ## Adapt the layout to the content
 Inspect the viewport setting. Narrow the browser until the first heading, image or navigation group becomes difficult to use. Record that width and the cause.
 ## In Dreamweaver
-Use the Visual Media Queries bar to inspect the relevant CSS. Compare a Bootstrap grid class with a custom media query. Adjust one rule and retest on both sides of the breakpoint. See [S03](#fonts) for retired font services.
+Use the Visual Media Queries bar to inspect the relevant CSS. Compare a Bootstrap grid class with a custom media query. Adjust one rule and retest on both sides of the breakpoint. Use the Unpacked guide below for retired font services.
+@unpack fonts
 ## Check your work
 Test a narrow phone width, a tablet width and desktop. Confirm readable text, usable navigation and no unintended horizontal scrolling.

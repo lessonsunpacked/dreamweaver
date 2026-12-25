@@ -20,6 +20,7 @@ Use this list to plan Phase 1, build a working draft in Phase 2 and verify the f
 - Link two external CSS files, one for layout and one for visual styling. Make the layout usable on phones and desktops.
 - By the final release, include at least two unordered lists and two ordered lists. Use sequences for ordered lists, such as the steps in a project.
 - Provide keyboard access and readable contrast. Replace every placeholder before launch.
+@unpack forms
 ---
 proposal
 ## Research three portfolios

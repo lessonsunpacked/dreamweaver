@@ -12,29 +12,26 @@ Imagine a visitor opening your portfolio on a phone. They want to see something 
 ## One skill, two websites
 Use the textbook to practice on the supplied website. Then decide how the same technique can help a visitor to your own portfolio. A navigation exercise, for example, becomes a way to connect a project screenshot to a description of your work.
 ## Learn to see the code
-You can begin without prior HTML or CSS experience. When you make a visual change, switch to Split View. Find the element or style that changed. Predict what will happen when you adjust one value, then check the result in a browser.
+You can begin without prior HTML or CSS experience. In your first lesson, you will explore Dreamweaver with a page someone else has already made. Later you will change its words and appearance, then create pages of your own.
 ## Start here
 [Review the tools and materials](#materials) before creating your first site. Keep the browser, Dreamweaver and this companion available as you work.
 ---
 how-to
-Choose a lesson in the book. If you are taking a class, check your instructor’s directions first. Keep the matching Pearson lesson and this companion side by side.
-## Reading a lesson guide
-- Read the goal. Open the indicated folder in your private coursework site.
-- Follow the assigned textbook sections. Where a guide points to a supplement, open it at that step and return at the indicated point.
-- Compare the result with the check at the end of the guide. Save your files and verify the latest commit on GitHub.
-- If you are taking a class, check which files to submit and when. If you are studying independently, keep a working copy for comparison.
-## Find your place
-Select the companion title to return to the cover. On smaller screens, open the menu at the top. The contents list and the Previous and Next links work throughout the companion.
-## Keep the two sites separate
-Use the publisher’s files only for practice. Start your own portfolio from [your proposal](#proposal). Practice checks in this companion do not create extra assignments.
+Find the lesson number in your book, then open the same number under Lesson Guides. Keep both open as you work. The book gives you the full exercise. The guide shows you where to pause, what to notice and how to check your work.
+## Before your first lesson
+Start with [What you will need](#materials) and [Downloading the Lesson Files](#downloads). You can begin with no previous experience building websites.
+## Look for Unpacked
+Select the open-box symbol beside an Unpacked title to reveal an explanation, a practice activity or a replacement for a step that has changed. Select it again to collapse it. If a lesson asks you to use an alternative procedure, complete it before returning to the book.
+Unpacked topics load when you open them. You will need an internet connection to read them.
+## Check your work
+Check off actions as you complete them. Checkmarks are temporary. They clear when you leave the topic or reload the page. Open a question to compare your reasoning with the answer.
+## Use the other guides when you need them
+Reference Guides cover tasks such as setting up a site or publishing your work. The [Term Project](#overview) is a separate opportunity to apply the skills to your own portfolio. Keep the publisher’s practice files private.
+Select the companion title to return to the cover. On a small screen, open the menu at the top to choose another lesson.
 ---
 materials
-Imagine changing a heading in Dreamweaver. You save the page and see the new heading in your browser. A friend opens the website and still sees the old one. Where did your change go?
-By the end of Part I, you will be able to trace that change from a file on your computer to a version on GitHub. You will also know when a visitor can see it.
-## Follow one file
-In this example, index.html belongs to a portfolio you can share. Follow the arrows to see where each version is available. Your textbook practice files will stop at a private repository.
-@flow
-## Gather your materials
+You will need a copy of the book, Dreamweaver and a web browser. Start by making sure you can open them. You do not need to build or publish a website before Lesson 1.
+## Check your book
 Use Jim Maivald’s Adobe Dreamweaver Classroom in a Book® (2022 release), published by Adobe Press. The print ISBN is 978-0-13-762330-3. You can follow the companion with a print or digital copy.
 [] Locate the 2022 release of the book.
 [] Confirm that you can register your copy for the lesson files.
@@ -46,70 +43,10 @@ Use the Adobe account that has access to your apps. If an organization provides 
 [] Sign in with the account that includes Dreamweaver.
 [] Find Dreamweaver under Apps and install it if necessary.
 [] Launch Dreamweaver to confirm that it opens.
-[] Arrange access to Photoshop before [Lesson 6](#lesson6). You will use it to inspect a design file in [S01](#extract).
-## Connect GitHub Desktop
-GitHub.com hosts repositories online. GitHub Desktop is an application on your computer. It lets you review changes and send committed versions to GitHub without typing commands.
-[] Sign in to [GitHub](https://github.com/) or create an account.
-[] Install [GitHub Desktop](https://desktop.github.com/).
-[] In GitHub Desktop, choose Sign in to GitHub.com if you are signed out.
-[] Approve the connection in your browser if prompted.
-[] Verify the name and email address Git will use for your commits. Choose a GitHub privacy address if you want to keep your personal email private.
-## Check your understanding
-You just saved a page. Which copy changed?
-? Show the answer | The file on your computer changed. Refreshing a local preview reads that file. A commit records a version locally, a push sends it to GitHub, and a successful deployment updates a published website.
-Next, [build your workspace](#workspace). Keep GitHub Desktop and Dreamweaver open.
----
-workspace
-Your goal is to edit a page in Dreamweaver and find the same change in GitHub Desktop. Both applications must point to the same folder on your computer.
-## 1. Choose a starting point
-A repository is a project folder with a history of saved versions. The top folder is its root. We will use web-practice as an example. You can use a different name.
-! Choose one path below. If your project already appears in GitHub Desktop, select it and continue to step 2.
-### Start a new repository
-[] In GitHub Desktop, choose File → New Repository.
-[] Enter web-practice as the name.
-[] Choose a parent folder for Local Path. If you choose Projects, Desktop will create Projects/web-practice.
-[] Select Initialize this repository with a README.
-[] Select Create Repository.
-[] Select Publish repository to open the publishing options.
-[] Confirm that Keep this code private is selected.
-[] Select Publish repository to create the private copy on GitHub.
-### Use an existing repository instead
-[] In GitHub Desktop, choose File → Clone Repository for a repository that exists online. If you already have a local Git repository, choose File → Add Local Repository instead.
-[] Select the repository and confirm the local path. Finish with Clone or Add Repository.
-[] Verify that the repository is private before adding any publisher files.
-## 2. Organize your working folder
-In GitHub Desktop, use Show in Finder on macOS or Show in Explorer on Windows. This is the folder you will select in Dreamweaver. Use the existing folders if they are already there.
-[] Create a Lessons folder for the textbook exercises.
-[] Create a Project folder for your original portfolio drafts.
-[] Add a plain-text file named README.md inside Lessons with a short description of its purpose.
-[] Add another README.md inside Project describing the work you plan to create.
-@tree
-Git tracks files. A folder without any files will not appear on GitHub. The two README files give each folder something to track.
-[] Review the new files in GitHub Desktop under Changes.
-[] Enter Add practice and project folders in Summary.
-[] Commit the changes to your current branch. A new repository normally shows Commit to main.
-[] Select Push origin to send the commit to GitHub.
-## 3. Define the site in Dreamweaver
-A Dreamweaver site is a saved connection to a folder. Defining a site does not copy your files. The site name is a label that appears in the Files panel.
-[] Choose Site → New Site.
-[] Enter Web Practice as the Site Name.
-[] Set Local Site Folder to the same web-practice folder you opened from GitHub Desktop.
-[] Select Save.
-[] In Window → Files, confirm that Lessons and Project appear side by side.
-! If you see only lesson files, you may have selected Lessons as the root. Use Site → Manage Sites to edit the site and select its parent folder. You do not need a remote server connection for this exercise.
-## 4. Test the connection
-[] Create a new HTML document in Dreamweaver.
-[] Switch to Code view and replace the starter markup in this new document with the example below.
-@sample
-[] Save the document as Lessons/test.html inside the site.
-[] Preview the saved page in a browser. Look for the heading “Setup successful”.
-[] In GitHub Desktop, select Lessons/test.html under Changes and find the heading in the file.
-[] Commit the change with the summary Add setup test page.
-[] Push the commit to GitHub.
-## Verify your setup
-Open the private repository on GitHub.com. Choose Lessons, then test.html. You should see the HTML source, including the same heading. The browser preview displays the resulting page.
-? What if the file is missing from Changes? | Save the file in Dreamweaver. Compare its full path with the repository folder opened from GitHub Desktop. If you already committed it, look in History instead.
-Keep test.html for the [local and remote exercise](#local-remote). You are ready to [download the lesson files](#downloads).
+## What can wait?
+- Photoshop · You will use it in [Lesson 6](#lesson6) to examine the design supplied with the book.
+- GitHub and GitHub Desktop · If you plan to track changes or share your own portfolio, see [Building Your Dreamweaver Workspace](#workspace) when you reach that task.
+Next, [download the example files](#downloads) you will open in the book.
 ---
 downloads
 The book supplies the starting files for its exercises. Keep one untouched download and one working copy. If an exercise goes wrong, you can recover an individual file without replacing your other work.
@@ -124,65 +61,14 @@ A digital purchase may already appear in your account. You may still need to ans
 [] Open Registered Products in your publisher account.
 [] Find Adobe Dreamweaver Classroom in a Book (2022 release).
 [] Choose Access Bonus Content.
-[] Download the lesson files to a location outside your working repository.
+[] Download the lesson files to a location you can find again, such as Downloads.
 [] Extract the archive to a temporary folder. On Windows, use Extract All. On macOS, double-click the ZIP file.
 ! If you cannot open the downloads, check the account and edition first. See the publisher’s [sample pages](https://www.peachpit.com/content/images/9780137623303/samplepages/9780137623303_Sample.pdf) or contact [Adobe Press support](https://www.adobepress.com/support/).
-## 3. Put the folders in the right place
-Open the extracted folder until you see the individual lesson folders. You want these folders directly inside Lessons, alongside the test file you created earlier.
-[] Confirm that you are working in your private practice repository.
-[] Copy the individual lesson folders into Lessons. Preserve the filenames and the folders inside each lesson.
-[] In Dreamweaver, refresh the Files panel and expand Lessons.
-[] Locate Lessons/lesson06/resources/favoritecity-mockup.psd. You will use this file later in [S01](#extract).
-### Spot an extra folder
-A path like Lessons/download/lesson06/resources has an extra level. The expected path is Lessons/lesson06/resources. If you have already edited files, back them up before reorganizing the folders.
-## 4. Protect your work
-[] Keep the original download outside the site so that you can restore files later.
-[] Review the changes in GitHub Desktop. Exclude ZIP archives and unrelated personal files.
-[] Check the publisher’s terms before syncing supplied materials. Keep any files restricted to local use out of your commits.
-If a folder contains only instructions, read them before trying to restore it. Some exercises ask you to create a file yourself.
-? How do I start one lesson over? | Preserve your edited version under a different name outside the site. Extract a fresh copy and restore only the file or lesson folder you need. Check the path before replacing anything.
-Continue to [Managing Local and Remote Repositories](#local-remote) to practice with your own test page.
----
-local-remote
-Use the Lessons/test.html file from [Building Your Dreamweaver Workspace](#workspace). You will change one heading and watch when each version updates. Keep the practice repository private throughout this exercise.
-## Know where to look
-- Working folder · Dreamweaver saves your changes here. A local browser preview reads the saved file.
-- Local history · GitHub Desktop shows your commits under History. Each commit records a snapshot on this computer.
-- Remote repository · GitHub.com shows commits you have pushed to the selected branch. The default remote is usually named origin.
-- Live website · A deployment service such as GitHub Pages publishes files from a configured source. You will use a separate repository for your portfolio.
-## 1. Bring in recent work
-[] In GitHub Desktop, select the practice repository and the branch you used for the setup test.
-[] Review Changes for unfinished work. Select only your test file during this exercise. If unrelated files are listed, leave them unchecked.
-[] Select Fetch origin to check for commits on GitHub.
-[] If Pull origin appears, review incoming work and pull it before editing. If Git reports a conflict, preserve both versions and see [Troubleshooting](#troubleshooting).
-Fetch checks what is available. Pull brings changes from the remote branch into your current local branch. If there are no new commits, you can begin editing.
-## 2. Save and preview
-[] Open Lessons/test.html in Dreamweaver.
-[] Change only the text inside the h1 tags from “Setup successful” to “My second version”.
-[] Save the document.
-[] Refresh the local browser preview.
-[] Open Lessons/test.html on GitHub.com and compare the heading in the source with the browser preview.
-? Which version should I see? | Your local preview shows “My second version”. GitHub.com still shows “Setup successful”. The browser can display both versions in separate tabs. Check the address to tell them apart.
-## 3. Record a version
-[] In Changes, select Lessons/test.html and inspect the removed and added lines.
-[] Confirm that only test.html is checked.
-[] Enter Revise setup page heading in Summary.
-[] Commit to the current branch.
-[] Find your new commit in History.
-? Has the copy on GitHub changed? | No. The new snapshot is in your local history. Refreshing the file on GitHub.com will still show the previous heading until you push.
-## 4. Send and verify
-[] Select Push origin.
-[] Refresh the file on GitHub.com on the same branch.
-[] Find “My second version” inside the h1 element.
-[] Compare the latest commit message on GitHub with the one in GitHub Desktop.
-@versions
-## 5. Decide whether to publish
-Your practice file is now on GitHub. Keep it private. For the [portfolio project](#overview), use a separate repository containing only work you can share. Follow [Publishing with GitHub Pages](#pages) to configure the website.
-Once Pages is configured, pushing to the publishing branch can trigger a deployment. Wait for the deployment to succeed before checking the live URL. Visiting a repository file shows source code. Visiting the published address shows the resulting page.
-## Try it on your own
-[] Change the title element in test.html to “My practice page”.
-[] Verify that the browser tab changes while the visible heading stays the same.
-[] Record this single-file change in a new commit.
-[] Push the commit and verify the title on GitHub.com.
-? What if the old version still appears? | Check the file path, active branch and latest commit. If the commit appears only in Desktop, push it. If it appears on GitHub and the public portfolio is still old, check the deployment source and status before refreshing the live site.
-When you return to work, fetch first. When you finish, save, preview, review your changes, commit and push. Continue to [Lesson 1](#lesson1).
+## 3. Prepare a working copy
+[] Create a folder named Dreamweaver Book in a place you can find again. If you have already set up a practice folder, use that folder.
+[] Inside it, create a folder named Lessons if it does not already exist.
+[] Copy the individual lesson folders into Lessons. Keep their names and the files inside each folder together.
+[] Locate the folder for Lesson 1 and check that you can find the example named in the book.
+! Keep the original download as a backup. If you need a fresh copy, restore only the file you need after saving your work elsewhere.
+? What if I see only a ZIP file? | That is the compressed download. Extract it first, then open the resulting folder to find the individual lessons.
+You are ready for [Lesson 1 — Customizing Your Workspace](#lesson1).
