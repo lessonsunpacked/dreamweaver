@@ -1,0 +1,95 @@
+lesson1
+## Open the same file in three views
+Start with [your workspace](#workspace). In the Files panel, open an HTML document from the lesson folder. Switch between Code, Split and Live View. Select a heading and locate its tag in the source.
+## In Dreamweaver
+Arrange Files and Properties where you can reach them. Save the workspace under a recognizable name, move a panel and restore the saved layout.
+## Check your work
+Preview the saved file in a browser. Can you identify the active site, the open file and the folder containing it?
+---
+lesson2
+## Read the structure of a page
+Open the practice file in Split view. Locate the document title in the head and the visible heading in the body. Change one at a time and preview the saved page.
+## In Dreamweaver
+Mark up a section heading, two paragraphs and a short list. Use heading levels to describe relationships between ideas. Use a link with meaningful text to connect to another file.
+## Check your work
+The browser tab shows your title. The page displays the heading. The list still makes sense without visual styling.
+---
+lesson3
+## Trace a rule back to its source
+Select a paragraph. Locate its style sheet link, then identify the selector, property and value that set its color. Note whether the color is inherited.
+## In Dreamweaver
+Apply a class to one paragraph. Change its color in the external sheet and save both files. Compare it with a second paragraph. If they both change, inspect the selector again.
+## Check your work
+Explain why the rule affects one paragraph. Disable it temporarily in browser developer tools to see which declaration takes over.
+---
+lesson4
+## Make a controlled edit
+In Split view, locate an image or link by selecting it on the rendered page. Use the tag selector to identify its parent. Predict which part of the page will change when you edit one attribute.
+## In Dreamweaver
+Edit the attribute, save and preview. Use Find to inspect other occurrences before replacing anything across files. Follow Canvas for the assigned scope of any preprocessor exercises.
+## Check your work
+Compare the saved changes in GitHub Desktop. If unrelated lines changed, inspect them before committing.
+---
+lesson5
+## Plan a visitor’s path
+Choose a visitor and one task, such as finding a sample of your work and contacting you about it. Sketch the shortest route from the home page.
+## In Dreamweaver
+Compare how two sites organize the same task. Look at link labels, spacing, contrast and what happens on a narrow screen. Record a design decision you can explain with evidence.
+## Check your work
+Trace the route on your sketch. Use the [proposal guide](#proposal) to develop the full research and wireframes.
+---
+lesson6
+## Translate the mockup into CSS
+Before the first Extract instruction, open [S01](#extract). Keep the mockup visible while working on the lesson copy. Identify the header, navigation, main content and footer.
+## In Dreamweaver
+Build one region at a time. Match the background, dimensions and type before adjusting spacing. Inspect the box model when a region extends past the container.
+## Check your work
+Save the HTML and CSS. Refresh the browser and compare the logo, heading and navigation to the mockup. Check image paths relative to the CSS file.
+---
+lesson7
+## Separate shared and editable content
+Follow [S02](#templates) before saving the template. Identify elements that should appear on every page and mark the main content as editable.
+## In Dreamweaver
+Create two pages from the template. Give each a distinct title and heading. Make one small change to the shared navigation in the template and accept the update for the intended pages.
+## Check your work
+Both pages show the navigation change and retain their unique headings. Follow each link from both pages.
+---
+lesson8
+## Choose markup that fits the information
+Use paragraphs for prose, ordered lists for sequences and unordered lists for collections. Use a table when readers need to compare related values across rows and columns.
+## In Dreamweaver
+Give the table a caption and identify the header cells. Assign row or column scope as appropriate. Run a spelling check on the visible text and review names manually.
+## Check your work
+Read a single cell together with its headers. Can you tell what the value means? Check the table on a narrow screen.
+---
+lesson9
+## Prepare and place images
+Keep original images separate. Export a web copy sized for the layout and save it in the site’s images folder. Insert it through Dreamweaver and inspect the generated path.
+## In Dreamweaver
+Write alternative text that communicates the purpose of an informative image. Give a purely decorative image an empty alt attribute. Set max-width to 100% and height to auto for a fluid image.
+## Check your work
+Resize the browser. Check proportions and confirm the image still loads after closing and reopening the page.
+---
+lesson10
+## Test a complete navigation path
+Create internal links using the Files panel or file picker. Add an external link and a link to an element with a unique id. Give each link text that makes sense on its own.
+## In Dreamweaver
+Start on a nested page. Follow the links to the home page and back. Use Tab and Enter to repeat the route. Check hover, focus and current-page cues.
+## Check your work
+Verify that every destination opens and the keyboard focus stays visible. Fix any path that begins with a local drive or file URL.
+---
+lesson11
+## Distinguish uploading from publishing
+Identify the host, the folder served to visitors and the home page. Use Canvas to determine the assigned publishing destination. Keep publisher lesson files private.
+## In Dreamweaver
+For the original portfolio, follow [GitHub Pages](#pages). Save, commit and push a small change. Check the deployment status before looking for it online.
+## Check your work
+Open the public site in a private window and follow a nested link. Record which URL opens the site and which opens the repository.
+---
+lesson12
+## Adapt the layout to the content
+Inspect the viewport setting. Narrow the browser until the first heading, image or navigation group becomes difficult to use. Record that width and the cause.
+## In Dreamweaver
+Use the Visual Media Queries bar to inspect the relevant CSS. Compare a Bootstrap grid class with a custom media query. Adjust one rule and retest on both sides of the breakpoint. See [S03](#fonts) for retired font services.
+## Check your work
+Test a narrow phone width, a tablet width and desktop. Confirm readable text, usable navigation and no unintended horizontal scrolling.

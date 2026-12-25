@@ -1,0 +1,73 @@
+copyright
+Copyright © 2026 Ethan Akarapunchai. First edition, 2027. Published by Lessons Unpacked. All rights reserved.
+## Using these materials
+Authorized students may use and adapt the original learning files for assigned coursework and submit their work to their instructor. Keep the copyright notice with copies. Other teaching, redistribution, adaptation and commercial use require written permission from the author.
+## Textbook and third-party materials
+This independent companion accompanies Jim Maivald’s Adobe Dreamweaver Classroom in a Book® (2022 release), published by Adobe Press. It is not an Adobe or Pearson publication.
+Obtain textbook files through the publisher. Keep them in your private coursework folder. Publish only portfolio work and assets you have permission to share.
+Third-party materials retain their own notices and terms.
+---
+preface
+Imagine a visitor opening your portfolio on a phone. They want to see something you built, understand your contribution and find a way to contact you. Can they do all three without stopping to figure out the navigation?
+## One skill, two websites
+Use the textbook to practice on the supplied website. Then decide how the same technique can help a visitor to your own portfolio. A navigation exercise, for example, becomes a way to connect a project screenshot to a description of your work.
+## Learn to see the code
+You can begin without prior HTML or CSS experience. When you make a visual change, switch to Split View. Find the element or style that changed. Predict what will happen when you adjust one value, then check the result in a browser.
+## Start here
+[Review the tools and materials](#materials) before creating your first site. Keep the browser, Dreamweaver and this companion available as you work.
+---
+how-to
+Open the assigned lesson in Canvas first. Keep the matching Pearson lesson and this companion side by side.
+## Reading a lesson guide
+- Read the goal. Open the indicated folder in your private coursework site.
+- Follow the assigned textbook sections. Where a guide points to a supplement, open it at that step and return at the indicated point.
+- Compare the result with the check at the end of the guide. Save your files and verify the latest commit on GitHub.
+- Submit only the items requested in Canvas. Use Canvas for due dates, grading and individual instructions.
+## Find your place
+Select the course title to return to the cover. On smaller screens, open the menu at the top. The contents list and the Previous and Next links work throughout the companion.
+## Keep the two sites separate
+Use the publisher’s files only for practice. Start your own portfolio from [your proposal](#proposal). Practice checks in this companion do not create extra assignments.
+---
+materials
+You will work with the same files in three places. Dreamweaver edits them on your computer, GitHub Desktop records changes, and a browser shows what a visitor sees.
+## Gather these materials
+- Jim Maivald, Adobe Dreamweaver Classroom in a Book® (2022 release), Adobe Press. The print ISBN is 978-0-13-762330-3. Confirm that your copy provides access to the lesson files.
+- A computer with Adobe Creative Cloud and Dreamweaver. Arrange access to Photoshop before Lesson 6.
+- A GitHub account, [GitHub Desktop](https://desktop.github.com/) and a current web browser.
+- Canvas access for instructions, due dates and submissions.
+## Check access early
+Launch both Adobe applications with your school account. Sign in to GitHub Desktop. If Photoshop is unavailable, tell your instructor before Lesson 6 so you can arrange access.
+## Ready to continue
+You should be able to create and reopen a file on your computer and sign in to GitHub in your browser.
+---
+workspace
+Use a single site root for the private course repository. In these examples the root is called CIT174. Follow the name specified in Canvas if it differs.
+## Set up the site
+- In GitHub Desktop choose File → New Repository. Choose a local parent folder, enter CIT174 and initialize a README. If your course repository already exists, clone it instead.
+- Publish the new repository with the private option selected. Create Lessons and Project inside the local root. Put a README.md in each so Git tracks both folders.
+- In Dreamweaver choose Site → New Site. Set Local Site Folder to the CIT174 root, save and inspect the Files panel.
+## Test before importing lessons
+Create Lessons/test.html. Put a heading in the body, save, then open the page in a browser. In GitHub Desktop review the change, commit it and choose Push origin.
+## Check your work
+Open your private repository on GitHub and find Lessons/test.html. Follow the Canvas invitation instructions so your instructor can review the work. Keep this repository private.
+---
+downloads
+Register the textbook to retrieve your own practice files. A copy of the textbook and a working publisher account are required.
+## Download and organize
+- Start at [Adobe Press registration](https://www.adobepress.com/DreamweaverCIB2022). Sign in, verify ownership if prompted and locate the book under Registered Products.
+- Open Access Bonus Content and download the lesson archive. If registration fails, contact [publisher support](https://www.adobepress.com/support/).
+- Keep the original ZIP outside your repository as a backup. Extract it to a temporary location. Copy the individual lesson folders into Lessons without an extra enclosing directory.
+- Before committing, remove any nested Git metadata from the working copy only if your instructor has provided directions. If GitHub Desktop reports an embedded repository, stop and ask for help.
+## Check your work
+Locate Lessons/lesson06/resources/favoritecity-mockup.psd. The Lesson 2 folder may contain only a note. You will create your own HTML there. Avoid replacing any existing work when restoring files.
+---
+local-remote
+Your local repository is a folder you can open in Finder or File Explorer. Your remote repository is the copy on GitHub. Dreamweaver works with the local folder.
+## Before you begin
+Open the correct repository in GitHub Desktop. Fetch origin and pull any incoming changes. Check that Dreamweaver’s Local Site Folder points to the same folder.
+## Follow a change
+- In the Files panel, open Lessons/test.html. Edit the heading and save. A browser preview of your local file now shows the change.
+- In GitHub Desktop, inspect the changed lines. Commit with a short description. This records a snapshot on your computer.
+- Push origin. On GitHub.com, open the same file and verify the new heading and commit.
+## What if the browser still shows an old version?
+Check the address. A local file, a GitHub repository page and a published GitHub Pages site have different addresses. Publishing your portfolio is a separate step covered in [Publishing with GitHub Pages](#pages).

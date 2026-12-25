@@ -1,0 +1,41 @@
+github
+## Choose the correct repository
+Use the private coursework repository for textbook practice and the public portfolio repository for your original site. In GitHub Desktop, verify the selected repository and open its local folder. Compare this location with the site root in Dreamweaver.
+## Record a meaningful change
+- Fetch and pull before editing. Save your changes in Dreamweaver and preview the result in a browser.
+- Inspect the changed files and their differences. Exclude unrelated files. Write a specific summary such as “Add keyboard focus styles to portfolio navigation.”
+- Commit, push and confirm the change on GitHub. A commit stays local until you push it.
+## Recover carefully
+If a published edit introduced a problem, identify the change in History. Restore the affected lines from the last working version and commit the correction. If a conflict appears, preserve both versions and ask for help before discarding work.
+---
+pages
+Use a separate portfolio repository containing only material you can publish. If a portfolio site already exists, check its configured source before changing settings.
+## First deployment
+- Verify that index.html is at the top level of the main branch. Check capitalization and relative paths.
+- Open the repository’s Settings, then Pages. Under Build and deployment, choose Deploy from a branch. Select main and /(root), then save.
+- Check the deployment in Actions. After it succeeds, open Visit site. Test the home page, navigation and images while signed out.
+## Confirm the next update
+Change a sentence in Dreamweaver. Save, preview, commit and push to the same branch. Wait for the new deployment and verify the sentence on the live site.
+The repository address opens files on github.com. The Pages address opens your website. Copy both directly from the browser for [Phase 2](#implementation).
+[GitHub publishing source documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+---
+ai
+Check the assignment’s AI policy in Canvas before using a tool. A citation does not grant permission to use AI. Keep private information and publisher materials out of prompts.
+## Document the interaction
+Record the tool, model if available, date, purpose and relevant prompt. Describe the suggestions you accepted, how you verified them and what you changed. Retain the exchange privately if the assignment requires evidence.
+## Example disclosure
+“I used ChatGPT to suggest ways to test keyboard navigation. I tried each step in the browser, found that the menu lacked a visible focus indicator and wrote the CSS correction myself.”
+## Prepare the reference
+Follow the [APA examples for AI references](https://apastyle.apa.org/style-grammar-guidelines/references/examples/AI-references) for the material you used. Match the in-text author and year to the reference entry. Include the original sources you checked. Review any shared conversation for sensitive information before linking to it.
+---
+troubleshooting
+## The file appears locally but is missing online
+Check that the file is inside the correct site folder. Look for it in GitHub Desktop, in the latest commit on GitHub and in the publishing source. Identify the first place where it is missing.
+## The live site returns 404
+Use Visit site to confirm the address. Check deployment status, branch, source folder and the exact spelling of index.html. Follow [the publishing guide](#pages).
+## An image or style is missing
+Check capitalization. An HTML image path starts from the HTML file. A CSS background path starts from the style sheet. Check the browser’s Network panel for the requested file.
+## A template update did nothing
+Confirm the page is attached to the intended template. Check whether the change belongs to an editable region. Review [S02](#templates).
+## Still stuck?
+Search Dreamweaver Help for the command. Compare the instructions with your installed version. Report the lesson, step, expected result, actual result and what you tried. Remove personal details from screenshots.

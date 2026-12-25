@@ -1,0 +1,92 @@
+overview
+Build a professional portfolio for someone who wants to understand your work. A visitor should be able to identify what you do, explore examples and find a safe way to contact you.
+## Three milestones
+- [Phase 1](#proposal) · Research three sites. Explain your choices and sketch four pages.
+- [Phase 2](#implementation) · Build and publish a working draft. Submit the repository and live site addresses.
+- [Phase 3](#launch) · Revise, test and document the final release.
+## Protect your coursework
+Keep your CIT174 repository private. Publish only original portfolio files and permitted assets in a separate repository. Remove private details from screenshots. Use an appropriate professional contact address.
+Review the [website requirements](#requirements) before you plan. Check Canvas for the current submission instructions and grading criteria.
+---
+requirements
+Use this list to plan Phase 1, build a working draft in Phase 2 and verify the final release in Phase 3.
+## Pages and content
+- Home · Introduce yourself and guide visitors to the work you want them to see.
+- About · Present your professional background and skills.
+- Showcase · Include at least three entries. Give each a title, description and relevant image with appropriate alternative text.
+- Contact · Provide safe contact information and a [labeled form](#forms) with Name, Email and Message.
+## Structure and styling
+- Link all four pages with consistent navigation. Use one h1 per page and organize subsections with meaningful headings.
+- Link two external CSS files, one for layout and one for visual styling. Make the layout usable on phones and desktops.
+- By the final release, include at least two unordered lists and two ordered lists. Use sequences for ordered lists, such as the steps in a project.
+- Provide keyboard access and readable contrast. Replace every placeholder before launch.
+---
+proposal
+## Research three portfolios
+For each site, include its URL, two screenshots, three design observations and two content observations. In four to six sentences, compare patterns and explain what you will adopt or avoid. Refer to specific evidence.
+## Write the site plan
+- Identify the audience, purpose, navigation labels and style. Pick three words for the tone, a color palette and type choices.
+- Draft a Home headline and two or three introductory sentences. Write a five- to eight-sentence About bio and list four to six skills.
+- Plan three to six Showcase entries. Give each a title, a one- or two-sentence description and a media choice. Identify safe contact information and form fields.
+## Sketch and submit
+Create four labeled, low-fidelity wireframes, one per page. Show navigation, headings, content blocks and media. Note how the layout will change on a phone. Compare with the [requirements](#requirements).
+Combine research, plan and wireframes in one Word or PDF file. Submit LastName_FirstName_Phase1.docx or LastName_FirstName_Phase1.pdf through Canvas.
+---
+implementation
+## Build the draft
+Use your approved plan and the [requirements](#requirements). In Project, create index.html, about.html, showcase.html and contact.html. Link the four pages and both external style sheets. Add your draft content, three illustrated entries and the labeled form. Test in a browser.
+## Publish only the portfolio
+- Create a separate public portfolio repository and clone it outside CIT174. Copy the contents of Project into its root. Include the HTML, CSS, scripts and permitted media. Exclude private files, lesson materials, drafts and Git metadata.
+- Define a separate Dreamweaver site pointing to this public working folder. Check that no links reach outside it. Continue editing this copy for launch.
+- Commit meaningful changes as you work, push them and enable [GitHub Pages](#pages). Keep a visible history of your progress.
+## Submit in Canvas
+Open the live site while signed out. Submit two distinct links, one to your portfolio repository and one to the published home page.
+---
+launch
+## Revise the published draft
+Review Phase 2 feedback against the [requirements](#requirements). Replace placeholders, proofread every page and verify image permissions. Finish the lists. If you changed the design, explain which visitor need motivated the change.
+## Run a release test
+- On desktop and phone, navigate from Home to each entry and back. Check external links and image paths.
+- Repeat the [accessibility checks](#accessibility). Test form labels and errors with sample data. Confirm the page explains whether messages are delivered.
+- Record one issue, the change you made and the retest result. Commit and push to the same portfolio repository. Open the deployed site while signed out and repeat the affected test.
+## Submit in Canvas
+Provide the current repository URL, the live GitHub Pages URL and the completed [checklist](#checklist). Keep the published site available for grading.
+---
+checklist
+Copy this page into your submission document or print it. Compare your site with the [requirements](#requirements). For each item, record the filename and section or approximate line number. Use “All pages” for sitewide features.
+Name __________________________________________
+Repository URL __________________________________
+Live site URL ____________________________________
+## Where implemented
+- □ Four linked pages and navigation __________________
+- □ One h1 per page and logical headings ______________
+- □ Home introduction and About skills ________________
+- □ Three entries with descriptions and images __________
+- □ Alternative text for images ________________________
+- □ Two unordered lists _____________________________
+- □ Two ordered lists _______________________________
+- □ Layout and visual CSS files _______________________
+- □ Contact details and three labeled fields _____________
+- □ Keyboard and mobile checks ______________________
+- □ Live site tested while signed out ___________________
+Example — showcase.html, second project, “Design steps” ordered list.
+---
+evaluation
+Use these draft weights to review the [website requirements](#requirements). The rubric in Canvas governs grading. Each proposed phase totals 100 points.
+## Phase 1 · Proposal
+- 30 · Research evidence and synthesis
+- 35 · Site plan and content decisions
+- 25 · Four wireframes aligned with the plan
+- 10 · Professional presentation
+## Phase 2 · Implementation
+- 30 · Page structure and navigation
+- 25 · Layout and visual styling
+- 20 · Portfolio content
+- 10 · Contact information and form
+- 15 · Repository history and publication
+## Phase 3 · Launch
+- 25 · Design and layout
+- 25 · Complete and accurate content
+- 20 · Functionality
+- 15 · Checklist with specific evidence
+- 15 · Professional quality

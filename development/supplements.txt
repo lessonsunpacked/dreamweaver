@@ -1,0 +1,70 @@
+extract
+Use Photoshop with Lessons/lesson06/resources/favoritecity-mockup.psd. Keep the PSD intact. At each stop, replace the Extract step below, then resume at the next textbook instruction.
+## Read the layers
+- p. 145 · Select the header background. Read its height and color in Properties. Set the header to 212px high with a #eedd55 background.
+- p. 153 · Select the title text layer. Copy its words into the main heading. Keep the text editable.
+- p. 165 · Inspect Character. Center the heading in Impact at 350% with 0.12em letter spacing. Set the subtitle to bold white at 150%. See [S03](#fonts).
+## Rebuild the navigation and logo
+- p. 169 · Inspect the button gradient. For .nav-item try 108px by 38px with background-image: linear-gradient(to bottom, #eedd00, #ffff33). Center the .nav-link text and check it fits.
+- p. 173 · Export the logo layer as images/favcity-logo.jpg inside lesson06. For a sheet inside css/ use url("../images/favcity-logo.jpg"). Center the background, size it to 80% auto and turn off repeating.
+Preview the result. Check for one logo, readable titles and evenly spaced buttons.
+---
+templates
+Dreamweaver manages templates from the root of the defined site. Check the site name in the Files panel before creating or applying a template.
+## Keep one template folder
+- If your local site root is CIT174, keep Templates alongside Lessons and Project. Save favorite-temp.dwt in Templates.
+- Before switching lessons, make a backup of the working version. Look for existing pages that depend on this template.
+- Create a page from the template. Save it in the intended Lessons/lessonXX folder under the current lesson’s filename. Allow Dreamweaver to update relative links when moving files within the site.
+## Check dependencies
+Open a child page. Confirm that the content is editable and the shared navigation is locked. Inspect the style sheet and image paths. Before applying a shared update, review the list of affected pages so you do not unintentionally revise earlier work.
+Return to [Lesson 7](#lesson7).
+---
+fonts
+[Adobe retired Edge Web Fonts and Extract](https://helpx.adobe.com/dreamweaver/desktop/using/edge-web-fonts-and-extract-decommissioned.html). When a lesson requests Edge Web Fonts, use a current font source.
+## Replace the font
+- At [Google Fonts](https://fonts.google.com/specimen/Source+Sans+3), select Source Sans 3 with weights 400 and 700. Copy the web embed link tags.
+- Back up the template. In Code view, locate the head of favorite-temp.dwt. Replace only the obsolete Edge font loader with the new links. If the page has no template, edit its head directly.
+- Update the existing font-family declaration to "Source Sans 3", "Trebuchet MS", Verdana, Arial, Helvetica, sans-serif. Keep the Impact heading rule.
+## Verify
+Update the intended child pages. Compare regular and bold text in the browser. Temporarily disable the font link in developer tools to check the fallback. Restore the link before saving.
+---
+forms
+Build a practice contact form on a local page. Label it as a demonstration while it has no delivery service.
+## Create the controls
+- Insert a form. Add Name, Email and Message using a text input, an email input and a textarea. Give each a unique id and a name. Match each label’s for value to the corresponding id.
+- Mark required fields visibly and use the required attribute. Add a submit button. Use fictitious data to test a blank field and an incorrectly formatted email address.
+## Explain what happens next
+The browser checks constraints. The form action identifies the receiving endpoint. GET places values in the URL. POST sends them in the request body. A receiving service must still validate and process the data.
+GitHub Pages serves static files. It does not deliver form messages by itself. For a static demo, prevent submission and display a clear “Demo only — no message sent” notice. Never request private details.
+---
+media
+Choose a short recording and video that you have permission to share. Write one sentence describing what each adds to the page.
+## Place the media
+- Save web-ready copies in a media folder. Insert audio and video elements with playback controls. Set their sources to relative paths and leave autoplay off.
+- Provide a transcript for audio and synchronized captions for video. Include descriptions of essential visual information.
+- Try a second media object, such as an embedded map with a descriptive title and a direct link. Use a public venue for practice.
+## Connect a social profile
+Add a descriptive link to a professional profile you intend to share. Avoid publishing personal account information. Test the link while signed out and confirm keyboard access to media controls. Resize the page to check that the video fits.
+---
+interactive
+Add a disclosure widget for a longer project description. A visitor should be able to expand it without a mouse.
+## Try it in Code view
+Insert <details><summary>How I built this site</summary><p>I tested each layout at three widths.</p></details> below a showcase entry. Replace the example paragraph with your own explanation.
+## Add a subtle transition
+In your external style sheet, set transition: background-color 180ms ease on summary. Set a contrasting background on summary:hover and summary:focus-visible. Keep the keyboard outline visible.
+Add @media (prefers-reduced-motion: reduce) { summary { transition: none } } after the rule.
+## Check your work
+Tab to the summary. Press Enter to expand it and Space to collapse it. Confirm the text remains available with animation disabled.
+---
+accessibility
+Test one page at a time. Record the page, the barrier, the change you made and the result of a second test.
+## Navigate without a mouse
+- Start at the address bar. Tab through the page and use Shift+Tab to move back. Check that focus is visible, follows a logical order and never gets trapped.
+- Activate links and controls. Select a form label to confirm it focuses the correct field.
+## Inspect content and layout
+- Check the page title, language, heading order, landmarks, link text, image alternatives and table headers.
+- Check text contrast and make sure color is never the only cue. Zoom to 200% and look for clipped content. Try a narrow viewport.
+- Review captions, transcripts and playback controls.
+## Record evidence
+Example — On Contact, the email field lacked a label. I matched the label’s for attribute to the field id. Clicking Email now focuses the field.
+Use the [W3C Easy Checks](https://www.w3.org/WAI/test-evaluate/preliminary/) for more examples.
