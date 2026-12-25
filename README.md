@@ -2,20 +2,22 @@
 
 Lessons Unpacked · CIT 174 · First Edition · Spring 2027 · **Review draft**
 
-[Read the companion PDF](docs/Dreamweaver-Companion.pdf) · [Download the offline HTML reader](https://github.com/lessonsunpacked/dreamweaver/raw/refs/heads/main/docs/index.html) · [Development plan](PLAN.md)
+[Download the web companion](https://github.com/lessonsunpacked/dreamweaver/raw/refs/heads/main/docs/index.html) · [Development plan](PLAN.md)
 
-Open the downloaded HTML file in a browser for the sidebar and mobile menu. The PDF includes a linked table of contents on page 2. GitHub Pages has not launched.
+Open the HTML file in a browser. Select the cover to open the table of contents, or choose a topic from the sidebar. On a phone, use the menu in the upper right. Each topic has its own URL fragment. GitHub Pages is pending.
 
-Use this companion alongside Jim Maivald’s *Adobe Dreamweaver Classroom in a Book* (2022 release). Canvas governs deadlines, grading and submissions.
+## Canvas link guide
 
-| Section | PDF pages |
+Append the fragment to the published site URL. Do not use a local file address in Canvas.
+
+| Destination | Fragment |
 |---|---|
-| Before You Begin | 3–5 |
-| Getting Started | 6–9 |
-| Lesson Guides | 10–21 |
-| Supplements | 22–28 |
-| Term Project | 29–35 |
-| Reference Guides | 36–39 |
+| Cover and contents | `#cover`, `#toc` |
+| Getting Started | `#materials`, `#workspace`, `#downloads`, `#local-remote` |
+| Lesson Guides | `#lesson1` through `#lesson12` |
+| Supplements | `#extract`, `#templates`, `#fonts`, `#forms`, `#media`, `#interactive`, `#accessibility` |
+| Term Project | `#overview`, `#requirements`, `#proposal`, `#implementation`, `#launch`, `#checklist`, `#evaluation` |
+| Reference Guides | `#github`, `#pages`, `#ai`, `#troubleshooting` |
 
 ## Review before release
 
