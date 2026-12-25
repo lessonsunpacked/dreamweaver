@@ -26,7 +26,7 @@ lesson4
 ## Make a controlled edit
 In Split view, locate an image or link by selecting it on the rendered page. Use the tag selector to identify its parent. Predict which part of the page will change when you edit one attribute.
 ## In Dreamweaver
-Edit the attribute, save and preview. Use Find to inspect other occurrences before replacing anything across files. Follow Canvas for the assigned scope of any preprocessor exercises.
+Edit the attribute, save and preview. Use Find to inspect other occurrences before replacing anything across files. If you are following an assignment, check whether it includes preprocessor exercises.
 ## Check your work
 Compare the saved changes in GitHub Desktop. If unrelated lines changed, inspect them before committing.
 ---
@@ -80,7 +80,7 @@ Verify that every destination opens and the keyboard focus stays visible. Fix an
 ---
 lesson11
 ## Distinguish uploading from publishing
-Identify the host, the folder served to visitors and the home page. Use Canvas to determine the assigned publishing destination. Keep publisher lesson files private.
+Identify the host, the folder served to visitors and the home page. Check where you plan to publish before uploading files. Keep publisher lesson files private.
 ## In Dreamweaver
 For the original portfolio, follow [GitHub Pages](#pages). Save, commit and push a small change. Check the deployment status before looking for it online.
 ## Check your work

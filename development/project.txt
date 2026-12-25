@@ -5,8 +5,8 @@ Build a professional portfolio for someone who wants to understand your work. A 
 - [Phase 2](#implementation) · Build and publish a working draft. Submit the repository and live site addresses.
 - [Phase 3](#launch) · Revise, test and document the final release.
 ## Protect your coursework
-Keep your CIT174 repository private. Publish only original portfolio files and permitted assets in a separate repository. Remove private details from screenshots. Use an appropriate professional contact address.
-Review the [website requirements](#requirements) before you plan. Check Canvas for the current submission instructions and grading criteria.
+Keep your practice repository private. Publish only original portfolio files and permitted assets in a separate repository. Remove private details from screenshots. Use an appropriate professional contact address.
+Review the [website requirements](#requirements) before you plan. If the project is assigned, check the submission instructions and grading criteria.
 ---
 requirements
 Use this list to plan Phase 1, build a working draft in Phase 2 and verify the final release in Phase 3.
@@ -30,16 +30,16 @@ For each site, include its URL, two screenshots, three design observations and t
 - Plan three to six Showcase entries. Give each a title, a one- or two-sentence description and a media choice. Identify safe contact information and form fields.
 ## Sketch and submit
 Create four labeled, low-fidelity wireframes, one per page. Show navigation, headings, content blocks and media. Note how the layout will change on a phone. Compare with the [requirements](#requirements).
-Combine research, plan and wireframes in one Word or PDF file. Submit LastName_FirstName_Phase1.docx or LastName_FirstName_Phase1.pdf through Canvas.
+Combine research, plan and wireframes in one Word or PDF file. Save it as LastName_FirstName_Phase1.docx or LastName_FirstName_Phase1.pdf. Follow any submission instructions from your instructor.
 ---
 implementation
 ## Build the draft
 Use your approved plan and the [requirements](#requirements). In Project, create index.html, about.html, showcase.html and contact.html. Link the four pages and both external style sheets. Add your draft content, three illustrated entries and the labeled form. Test in a browser.
 ## Publish only the portfolio
-- Create a separate public portfolio repository and clone it outside CIT174. Copy the contents of Project into its root. Include the HTML, CSS, scripts and permitted media. Exclude private files, lesson materials, drafts and Git metadata.
+- Create a separate public portfolio repository and clone it outside web-practice. Copy the contents of Project into its root. Include the HTML, CSS, scripts and permitted media. Exclude private files, lesson materials, drafts and Git metadata.
 - Define a separate Dreamweaver site pointing to this public working folder. Check that no links reach outside it. Continue editing this copy for launch.
 - Commit meaningful changes as you work, push them and enable [GitHub Pages](#pages). Keep a visible history of your progress.
-## Submit in Canvas
+## Prepare your submission
 Open the live site while signed out. Submit two distinct links, one to your portfolio repository and one to the published home page.
 ---
 launch
@@ -49,7 +49,7 @@ Review Phase 2 feedback against the [requirements](#requirements). Replace place
 - On desktop and phone, navigate from Home to each entry and back. Check external links and image paths.
 - Repeat the [accessibility checks](#accessibility). Test form labels and errors with sample data. Confirm the page explains whether messages are delivered.
 - Record one issue, the change you made and the retest result. Commit and push to the same portfolio repository. Open the deployed site while signed out and repeat the affected test.
-## Submit in Canvas
+## Prepare your submission
 Provide the current repository URL, the live GitHub Pages URL and the completed [checklist](#checklist). Keep the published site available for grading.
 ---
 checklist
@@ -72,7 +72,7 @@ Live site URL ____________________________________
 Example — showcase.html, second project, “Design steps” ordered list.
 ---
 evaluation
-Use these draft weights to review the [website requirements](#requirements). The rubric in Canvas governs grading. Each proposed phase totals 100 points.
+Use these draft weights to review the [website requirements](#requirements). If you are taking a class, use the rubric your instructor provides. Each proposed phase totals 100 points.
 ## Phase 1 · Proposal
 - 30 · Research evidence and synthesis
 - 35 · Site plan and content decisions

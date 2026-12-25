@@ -12,7 +12,7 @@ Preview the result. Check for one logo, readable titles and evenly spaced button
 templates
 Dreamweaver manages templates from the root of the defined site. Check the site name in the Files panel before creating or applying a template.
 ## Keep one template folder
-- If your local site root is CIT174, keep Templates alongside Lessons and Project. Save favorite-temp.dwt in Templates.
+- If your local site root is web-practice, keep Templates alongside Lessons and Project. Save favorite-temp.dwt in Templates.
 - Before switching lessons, make a backup of the working version. Look for existing pages that depend on this template.
 - Create a page from the template. Save it in the intended Lessons/lessonXX folder under the current lesson’s filename. Allow Dreamweaver to update relative links when moving files within the site.
 ## Check dependencies

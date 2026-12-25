@@ -20,7 +20,7 @@ The repository address opens files on github.com. The Pages address opens your w
 [GitHub publishing source documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 ---
 ai
-Check the assignment’s AI policy in Canvas before using a tool. A citation does not grant permission to use AI. Keep private information and publisher materials out of prompts.
+Check the assignment’s AI policy before using a tool. A citation does not grant permission to use AI. Keep private information and publisher materials out of prompts.
 ## Document the interaction
 Record the tool, model if available, date, purpose and relevant prompt. Describe the suggestions you accepted, how you verified them and what you changed. Retain the exchange privately if the assignment requires evidence.
 ## Example disclosure

@@ -8,19 +8,72 @@ def read(name):
     return (root/name).read_text(encoding='utf-8')
 def png(name):
     return 'data:image/png;base64,'+base64.b64encode((root/name).read_bytes()).decode()
+blocks = {
+    '@flow': """<figure class="fileflow"><figcaption>Where does index.html go?</figcaption>
+    <ol>
+    <li><b>Save</b><div><strong>Working file</strong>Dreamweaver writes index.html to your local folder.</div><aside>Local preview<br>Open the saved file in a browser.</aside></li>
+    <li><b>Commit</b><div><strong>Local history</strong>GitHub Desktop records a snapshot on your computer.</div></li>
+    <li><b>Push</b><div><strong>Repository on GitHub</strong>Your commit reaches the remote branch.</div><aside>Private practice<br>Stop here for book exercises.</aside></li>
+    <li><b>Deploy</b><div><strong>Published portfolio</strong>GitHub Pages builds the site from a configured source.</div><aside>Live website<br>Open the public site URL in a browser.</aside></li>
+    </ol><p>Only the portfolio follows the last arrow. Pull brings remote changes back to your computer.</p></figure>""",
+    '@tree': """<pre aria-label="Example folder layout"><code>web-practice/
+├── README.md
+├── Lessons/
+│   └── README.md
+└── Project/
+    └── README.md</code></pre>""",
+    '@sample': '<pre><code>'+html.escape("""<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Setup test</title>
+</head>
+<body>
+  <h1>Setup successful</h1>
+</body>
+</html>""")+'</code></pre>',
+    '@versions': """<table class="versions"><caption>Which heading is available?</caption>
+    <thead><tr><th scope="col">After</th><th scope="col">Local file</th><th scope="col">Latest local commit</th><th scope="col">GitHub.com</th></tr></thead>
+    <tbody><tr><th scope="row">Save</th><td>New</td><td>Old</td><td>Old</td></tr>
+    <tr><th scope="row">Commit</th><td>New</td><td>New</td><td>Old</td></tr>
+    <tr><th scope="row">Push</th><td>New</td><td>New</td><td>New</td></tr></tbody></table>"""
+}
+def inline(text):
+    text = html.escape(text)
+    return re.sub(r'\[([^\]]+)\]\(((?:#|https://)[^)]*)\)',r'<a href="\2">\1</a>',text)
+
 def format_body(lines):
-    result = ''
-    listing = False
+    result = []
+    listing = None
+    first_task = True
     for line in lines:
-        bullet = line.startswith('- ')
-        if bullet != listing:
-            result += '<ul>' if bullet else '</ul>'
-            listing = bullet
-        tag = 'li' if bullet else 'h2' if line.startswith('## ') else 'p'
-        line = html.escape(line.removeprefix('- ').removeprefix('## '))
-        line = re.sub(r'\[([^\]]+)\]\(((?:#|https://)[^)]*)\)',r'<a href="\2">\1</a>',line)
-        result += f'<{tag}>{line}</{tag}>'
-    return result + ('</ul>' if listing else '')
+        kind = 'tasks' if line.startswith('[] ') else 'items' if line.startswith('- ') else None
+        if kind != listing:
+            if listing:
+                result.append('</ul>')
+            if kind == 'tasks' and first_task:
+                result.append('<p class="resetnote">Check items as you go. Checkmarks clear when you leave this topic or reload it.</p>')
+                first_task = False
+            if kind:
+                result.append(f'<ul class="{kind}">')
+            listing = kind
+        if kind == 'tasks':
+            result.append('<li><label><input type="checkbox" autocomplete="off"><span>'+inline(line[3:])+'</span></label></li>')
+        elif kind:
+            result.append('<li>'+inline(line[2:])+'</li>')
+        elif line in blocks:
+            result.append(blocks[line])
+        elif line.startswith('? '):
+            q,a = line[2:].split(' | ')
+            result.append(f'<details class="answer"><summary>{inline(q)}</summary><p>{inline(a)}</p></details>')
+        else:
+            for prefix,tag in [('### ','h3'),('## ','h2'),('! ','aside'),('','p')]:
+                if line.startswith(prefix):
+                    result.append(f'<{tag}>{inline(line[len(prefix):])}</{tag}>')
+                    break
+    if listing:
+        result.append('</ul>')
+    return ''.join(result)
 entries = []
 for name in ['front','lessons','supplements','project','reference']:
     entries.extend(block.splitlines() for block in read(name+'.txt').strip().split('\n---\n'))
@@ -52,7 +105,13 @@ panel.addEventListener('click',e=>{if(small.matches&&e.target.closest('a'))panel
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&small.matches&&panel.open){panel.open=false;panel.querySelector('summary').focus()}});
 function highlight(){for(const a of panel.querySelectorAll('a')){if(a.hash===location.hash)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')}}
 const pane=document.querySelector('main'),bookTitle=document.title;
+function resetPractice(){
+    for(const box of pane.querySelectorAll('.tasks input:checked')) box.checked=false;
+    for(const answer of pane.querySelectorAll('.answer[open]')) answer.open=false;
+}
+addEventListener('pageshow',resetPractice);
 function openPage(){
+    resetPractice();
     const target=document.getElementById(location.hash.slice(1));
     const page=target?.closest('main > *') || document.getElementById('cover');
     for(const el of pane.children)el.classList.toggle('inactive',el!==page);
@@ -80,10 +139,22 @@ if '--test' in sys.argv or '--pdf' in sys.argv:
             p.set_viewport_size(dict(width=width,height=820))
             assert p.evaluate('document.documentElement.scrollWidth<=innerWidth')
             if width==375:
-                p.click('summary')
+                p.click('.contents-panel > summary')
             p.click('.sidebar-unit a[href="#lesson6"]')
             p.click('#lesson6 a[href="#extract"]')
             assert p.evaluate('location.hash')=='#extract'
+            for slug in ['materials','workspace','downloads','local-remote']:
+                p.goto(target.as_uri()+'#'+slug)
+                box = p.locator('#'+slug+' input').first
+                box.check()
+                assert box.is_checked()
+                p.reload()
+                assert not box.is_checked()
+                box.check()
+                p.goto(target.as_uri()+'#toc')
+                p.go_back()
+                p.wait_for_selector('#'+slug+':visible')
+                assert not box.is_checked()
             for slug in ids+['toc','cover']:
                 p.goto(target.as_uri()+'#'+slug)
                 p.wait_for_selector('#'+slug+':visible',timeout=2000)
