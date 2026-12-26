@@ -99,7 +99,8 @@ assert len(set(ids)) == len(entries) == sum(len(items) for _,items in sections)
 side = full = pages = ''
 k = 0
 for i,(title,items) in zip([0,1,2,4,5],sections):
-    side += f'<section class="sidebar-unit"><h2><a href="#part{i}">{title}</a></h2><ul>'
+    heading = f'<span style="display:block;padding:4px 0">{title}</span>' if i == 0 else f'<a href="#part{i}">{title}</a>'
+    side += f'<section class="sidebar-unit"><h2>{heading}</h2><ul>'
     full += f'<section id="part{i}"><h2>{title}</h2><ul>'
     for j,item in enumerate(items,1):
         key,*body = entries[k]
