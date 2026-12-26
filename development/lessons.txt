@@ -1,150 +1,152 @@
 lesson1
-When you open Dreamweaver for the first time, you may see a welcome screen. The book may show a page surrounded by tools. Both screens can be right. Start by opening the same example as the author, then find the tools you need.
-## Before you begin
-Keep Lesson 1 of Adobe Dreamweaver Classroom in a Book (2022 release) open beside this guide. Follow the book in order. Pause at the points below to try something and check the result.
-[] Open Dreamweaver.
-[] Find the [downloaded lesson folders](#downloads) on your computer.
-[] Use File → Open to open the example identified in Lesson 1 when the book asks you to open a page.
-! Your goal is to find your way around and save a layout you can return to. You can leave the example page unchanged. You will learn to write the instructions behind a page in Lesson 2.
-## 1. Find your way around
-### Touring the workspace and using the Start screen
-The workspace is the arrangement of tools around your page. The document window is where you work on the page itself. A panel is a small group of tools you can move or close.
-[] Find the document tab showing the name of the file you opened.
-[] Find the Window menu. Open the Files panel if it is hidden.
-[] Locate the controls for changing the view of the document.
-If a welcome tour or a New Feature guide looks different in your version, use the book’s illustrations to identify the controls you need. Continue when you can point to the document tab and the Files panel.
+## Before You Begin
+[] Select lesson01 in Files. If it is missing, [define the site](#site) using dreamweaver_2022_cib/lesson01/.
+Use the Standard workspace. Check that the Files panel shows index.html and the images folder.
+## Textbook Instructions
+Follow the book’s workspace tour. If the overview mentions Extract, skip that tool. Its replacement is covered in [Lesson 6](#lesson6). You do not need to learn HTML to explore the views.
 @unpack workspace-or-page
-## 2. Look at one page in different ways
-### Switching and splitting views
-A browser displays a page by reading instructions in a file. Dreamweaver lets you look at those instructions and the page they produce. You can do this without typing anything.
-[] In Live view, choose a short phrase you can see on the page.
-[] Switch to Code view. Look for those words among the instructions. Use Find if the page is long.
-[] Switch to Split view so you can see both representations at once.
-[] Check the name on the document tab after switching views.
-? Did you open three different files? | Look at the tab. Its name stayed the same because only your view of the file changed. Split view keeps both representations visible together.
-## 3. Make room for your work
-### Working with panels, toolbars and keyboard shortcuts
-Imagine working on a small laptop. You want room to see the page, but you also want to reach your files quickly. Try a layout that solves both problems.
-[] Note the current workspace name so you can switch back.
-[] Collapse a panel group to give the document more room.
-[] Reopen the Files panel and position it where you can reach it easily.
-[] Follow the book’s toolbar exercise. Identify one command that you can reach from both a menu and a toolbar.
-[] Find the keyboard shortcut for that command, if one is assigned. If you try a custom shortcut, use a copy of the shortcut set.
-### Save the arrangement
-[] Choose Window → Workspace Layout → New Workspace.
-[] Give the layout a recognizable name, such as My Reading Space.
-[] Switch to another workspace, then select your saved workspace again.
-? How can I tell if it worked? | Your saved name appears in the workspace selector and your panels return to their saved positions. The text on the example page should still look the same.
-## 4. Recognize the tools you will use later
-### Exploring the inspectors
-As the book introduces each tool, use the questions below to decide what to look for. For now, recognizing what a tool helps you find is enough.
-- Property inspector · What can I change about the selected item?
-- Related Files · Which other files help this page work or control its appearance?
-- Tag Selector and DOM panel · Which part of the page did I select, and what contains it?
-- CSS Designer · Where can I inspect rules for colors, type and spacing?
-- Visual Media Queries · At which screen widths might the layout change?
-[] Select an item on the practice page. Find one clue that tells you what is selected.
-[] Use Dreamweaver Help to look up one unfamiliar tool. Find it again in your workspace.
-## Check your work
-Close the practice document. If you accidentally changed the supplied example, keep any work you want in a separate copy. Reopen the example and try these tasks without looking at the book.
-[] Show the page and its instructions together.
-[] Bring back a hidden panel.
-[] Switch to your saved workspace.
-[] Explain to yourself which of these actions changes the contents of the page.
-? Check your explanation | None of these actions edits the page. Switching views changes how you see it. Showing a panel changes which tools are visible. Selecting a workspace restores an arrangement of tools.
-Finish the review questions in the book. In [Lesson 2 — HTML Basics](#lesson2), you will work with the instructions you saw in Code view.
+## Check Your Work
+[] Switch between Code, Live and Split. Confirm the filename on the tab stays the same.
+[] Bring back a hidden panel and reselect the workspace layout you saved.
+## What to Submit
+Submit LastName_FirstName_L01.png showing the Dreamweaver window with the saved workspace name, the Files panel and Split view. If one screen cannot show everything, place two captures in one PDF. The evidence should show your layout and the open page.
 ---
 lesson2
-## Read the structure of a page
-Open the practice file in Split view. Locate the document title in the head and the visible heading in the body. Change one at a time and preview the saved page.
-## In Dreamweaver
-Mark up a section heading, two paragraphs and a short list. Use heading levels to describe relationships between ideas. Use a link with meaningful text to connect to another file.
-@unpack accessibility
-## Check your work
-The browser tab shows your title. The page displays the heading. The list still makes sense without visual styling.
+## Before You Begin
+[] Select lesson02 in Files. If it is missing, [define the site](#site) using dreamweaver_2022_cib/lesson02/.
+The supplied folder contains a note instead of a starter page. Create the HTML document as directed in the book and save it inside lesson02.
+## Textbook Instructions
+Follow the HTML exercises in order. Use the filenames in the book. If your editor adds a second extension, correct it before continuing.
+## Check Your Work
+[] Open your saved page in a browser. Compare the browser tab title with the heading on the page.
+[] Check that your own text appears after closing and reopening the file.
+## What to Submit
+Submit [LastName_FirstName_L02.zip](#workspace) containing lesson02. Include the HTML files you created. The supplied note by itself does not show your work.
 ---
 lesson3
-## Trace a rule back to its source
-Select a paragraph. Locate its style sheet link, then identify the selector, property and value that set its color. Note whether the color is inherited.
-## In Dreamweaver
-Apply a class to one paragraph. Change its color in the external sheet and save both files. Compare it with a second paragraph. If they both change, inspect the selector again.
-## Check your work
-Explain why the rule affects one paragraph. Disable it temporarily in browser developer tools to see which declaration takes over.
+## Before You Begin
+[] Select lesson03 in Files. If it is missing, [define the site](#site) using dreamweaver_2022_cib/lesson03/.
+Start with the practice files in this lesson. Keep css-basics-finished.html available for comparison.
+## Textbook Instructions
+Follow the CSS exercises. When the book asks you to attach a style sheet, check that it belongs to this lesson.
+## Check Your Work
+[] Compare a styled element with the example and identify the rule that controls it.
+[] Save both the page and its style sheet. Reopen the page to confirm the styles still load.
+## What to Submit
+Submit [LastName_FirstName_L03.zip](#workspace) containing lesson03. Include the practice pages you edited and their linked CSS. A finished example alone does not demonstrate the changes.
 ---
 lesson4
-## Make a controlled edit
-In Split view, locate an image or link by selecting it on the rendered page. Use the tag selector to identify its parent. Predict which part of the page will change when you edit one attribute.
-## In Dreamweaver
-Edit the attribute, save and preview. Use Find to inspect other occurrences before replacing anything across files. If you are following an assignment, check whether it includes preprocessor exercises.
-## Check your work
-Compare the saved changes in GitHub Desktop. If unrelated lines changed, inspect them before committing.
-For version tracking, use [Building Your Dreamweaver Workspace](#workspace) followed by [Managing Local and Remote Repositories](#local-remote).
+## Before You Begin
+[] Select lesson04 in Files. If it is missing, [define the site](#site) using dreamweaver_2022_cib/lesson04/.
+Locate Sass/_base.scss and images/favcity-logo.jpg. The book has you create myfirstpage.html.
+## Textbook Instructions
+Follow the coding exercises. In the preprocessor section, select the Sass folder inside lesson04. Check the CSS output location in this site’s settings if the page does not pick up the new styles.
+## Check Your Work
+[] Open myfirstpage.html and check the image and navigation.
+[] Confirm the Sass source and generated favorite-styles.css are present. Check that the page links to the generated CSS.
+## What to Submit
+Submit [LastName_FirstName_L04.zip](#workspace) containing lesson04. Include myfirstpage.html, the Sass and CSS files and the image used by the page.
 ---
 lesson5
-## Plan a visitor’s path
-Choose a visitor and one task, such as finding a sample of your work and contacting you about it. Sketch the shortest route from the home page.
-## In Dreamweaver
-Compare how two sites organize the same task. Look at link labels, spacing, contrast and what happens on a narrow screen. Record a design decision you can explain with evidence.
-## Check your work
-Trace the route on your sketch. Use the [proposal guide](#proposal) to develop the full research and wireframes.
+## Before You Begin
+[] Select lesson05 in Files. If it is missing, [define the site](#site) using dreamweaver_2022_cib/lesson05/.
+Find the desktop, tablet and phone mockups. Use the HTML previews to compare them.
+## Textbook Instructions
+Follow the planning and wireframe activities. Choose one visitor task and trace how the design supports it at two screen sizes.
+## Check Your Work
+[] Label the main parts of your sketch or wireframe.
+[] Point to one design choice that changes on a smaller screen and explain why it helps the visitor.
+## What to Submit
+Submit LastName_FirstName_L05.pdf with your sketch or wireframe and a short explanation of the design choice. A photo of a readable hand sketch is fine.
 ---
 lesson6
-## Translate the mockup into CSS
-Use the Unpacked alternative below at the first Extract instruction. Keep the mockup visible while working on the lesson copy. Identify the header, navigation, main content and footer.
-## In Dreamweaver
-Build one region at a time. Match the background, dimensions and type before adjusting spacing. Inspect the box model when a region extends past the container.
+## Before You Begin
+[] Select lesson06 in Files. If it is missing, [define the site](#site) using dreamweaver_2022_cib/lesson06/.
+Locate resources/favoritecity-mockup.psd. Have Photoshop available before the first Extract activity.
+## Textbook Instructions
+Follow the layout exercises. At each step that uses the retired Extract panel, use the matching alternative below and then return to the next step in the book.
 @unpack extract
-## Check your work
-Save the HTML and CSS. Refresh the browser and compare the logo, heading and navigation to the mockup. Check image paths relative to the CSS file.
+## Check Your Work
+[] Compare the page with the mockup in a browser. Look for the logo, heading, navigation and main content.
+[] Confirm the saved layout still works when you reopen the page.
+## What to Submit
+Submit [LastName_FirstName_L06.zip](#workspace) containing lesson06. Include the layout you built, its style sheets and the exported images it uses. Keep the original PSD as your reference.
 ---
 lesson7
-## Separate shared and editable content
-Read the Unpacked guide below before saving the template. Identify elements that should appear on every page and mark the main content as editable.
-## In Dreamweaver
-Create two pages from the template. Give each a distinct title and heading. Make one small change to the shared navigation in the template and accept the update for the intended pages.
+## Before You Begin
+[] Select lesson07 in Files. If it is missing, [define the site](#site) using dreamweaver_2022_cib/lesson07/.
+Find mylayout.html and favorite-styles.css in this lesson’s folder.
+## Textbook Instructions
+Follow the template exercises. Check the active site before saving a template or applying changes to several pages.
 @unpack templates
-## Check your work
-Both pages show the navigation change and retain their unique headings. Follow each link from both pages.
+## Check Your Work
+[] Find the .dwt file in lesson07/Templates.
+[] Open a page you created from the template. Identify the shared layout and the area you can edit.
+## What to Submit
+Submit [LastName_FirstName_L07.zip](#workspace) containing lesson07. Include the template, a page made from it and the supporting styles and images. Keep their relative locations intact.
 ---
 lesson8
-## Choose markup that fits the information
-Use paragraphs for prose, ordered lists for sequences and unordered lists for collections. Use a table when readers need to compare related values across rows and columns.
-## In Dreamweaver
-Give the table a caption and identify the header cells. Assign row or column scope as appropriate. Run a spelling check on the visible text and review names manually.
-## Check your work
-Read a single cell together with its headers. Can you tell what the value means? Check the table on a narrow screen.
+## Before You Begin
+[] Select lesson08 in Files. If it is missing, [define the site](#site) using dreamweaver_2022_cib/lesson08/.
+Use the supplied lesson08/Templates folder. Leave the template from Lesson 7 in its own site.
+## Textbook Instructions
+Follow the text, list and table exercises. Use the resources in this lesson and keep the finished examples separate from your own pages.
+## Check Your Work
+[] Check heading levels and list order in the saved pages.
+[] Read one row of your table across and check that the column headings describe its values.
+## What to Submit
+Submit [LastName_FirstName_L08.zip](#workspace) containing lesson08. Include the pages demonstrating your text, lists and table, together with the template and supporting files.
 ---
 lesson9
-## Prepare and place images
-Keep original images separate. Export a web copy sized for the layout and save it in the site’s images folder. Insert it through Dreamweaver and inspect the generated path.
-## In Dreamweaver
-Write alternative text that communicates the purpose of an informative image. Give a purely decorative image an empty alt attribute. Set max-width to 100% and height to auto for a fluid image.
-@unpack media
-## Check your work
-Resize the browser. Check proportions and confirm the image still loads after closing and reopening the page.
+## Before You Begin
+[] Select lesson09 in Files. If it is missing, [define the site](#site) using dreamweaver_2022_cib/lesson09/.
+Use the starting pages and images from this lesson. Check the Default Images Folder before inserting pictures.
+## Textbook Instructions
+Follow the image exercises. When deciding what to write for an image description, consider what someone would miss without the picture.
+@unpack accessibility
+## Check Your Work
+[] Preview your pages and check for missing or distorted images.
+[] Inspect one meaningful image for useful alternative text. Check that decorative images have empty alternative text.
+## What to Submit
+Submit [LastName_FirstName_L09.zip](#workspace) containing lesson09. Include your edited pages, the images they display and their supporting files.
 ---
 lesson10
-## Test a complete navigation path
-Create internal links using the Files panel or file picker. Add an external link and a link to an element with a unique id. Give each link text that makes sense on its own.
-## In Dreamweaver
-Start on a nested page. Follow the links to the home page and back. Use Tab and Enter to repeat the route. Check hover, focus and current-page cues.
-@unpack interactive
-## Check your work
-Verify that every destination opens and the keyboard focus stays visible. Fix any path that begins with a local drive or file URL.
+## Before You Begin
+[] Select lesson10 in Files. If it is missing, [define the site](#site) using dreamweaver_2022_cib/lesson10/.
+Use the navigation and starting pages in this lesson’s folder. Keep them separate from your Lesson 9 work.
+## Textbook Instructions
+Follow the navigation exercises. Check the destination before applying a template update to other pages.
+## Check Your Work
+[] Start at one page, visit each main destination, then return using the site navigation.
+[] Tab through the links and press Enter to test the focused link. Check the actual destination.
+## What to Submit
+Submit [LastName_FirstName_L10.zip](#workspace) containing lesson10. Include all linked pages and the template, styles and assets needed to test the navigation.
 ---
 lesson11
-## Distinguish uploading from publishing
-Identify the host, the folder served to visitors and the home page. Check where you plan to publish before uploading files. Keep publisher lesson files private.
-## In Dreamweaver
-For the original portfolio, follow [GitHub Pages](#pages). Save, commit and push a small change. Check the deployment status before looking for it online.
-## Check your work
-Open the public site in a private window and follow a nested link. Record which URL opens the site and which opens the repository.
+## Before You Begin
+[] Select lesson11 in Files. If it is missing, [define the site](#site) using dreamweaver_2022_cib/lesson11/.
+Use the textbook files locally for the link exercise. For publication, prepare your own [Phase 2 portfolio](#implementation) and keep a backup of your submitted ZIP.
+## Textbook Instructions
+Read about local and remote sites, testing servers and cloaking. Complete the sitewide link review locally. Skip the server configuration and file transfer exercises, including FTP and Local/Network. Use the following publishing activity instead.
+[] Open the [portfolio repository guide](#github). Create one repository for your portfolio and publish the approved files.
+[] Follow [Publishing with GitHub Pages](#pages). Open the live home page and navigate to a second page.
+[] Change one sentence in your portfolio in Dreamweaver. [Save, commit and push](#local-remote), then verify the new sentence on the live site.
+! Keep the entire dreamweaver_2022_cib folder out of the public repository. There is no need to purchase hosting or enter server credentials in Dreamweaver.
+## Check Your Work
+[] Confirm the portfolio home page opens in a private browser window without a sign-in.
+[] Check navigation, images and styles on the published pages. Verify the revised sentence appears.
+## What to Submit
+Submit two labeled links, Repository and Live Website. Add one sentence describing a link you checked and the update you verified. Keep the same portfolio for Phase 3.
 ---
 lesson12
-## Adapt the layout to the content
-Inspect the viewport setting. Narrow the browser until the first heading, image or navigation group becomes difficult to use. Record that width and the cause.
-## In Dreamweaver
-Use the Visual Media Queries bar to inspect the relevant CSS. Compare a Bootstrap grid class with a custom media query. Adjust one rule and retest on both sides of the breakpoint. Use the Unpacked guide below for retired font services.
+## Before You Begin
+[] Select lesson12 in Files. If it is missing, [define the site](#site) using dreamweaver_2022_cib/lesson12/.
+Return to the textbook files for the responsive exercises. Keep your portfolio open as a separate site only when applying what you learned.
+## Textbook Instructions
+Follow the mobile design exercises. If the book directs you to Adobe Edge Web Fonts, use the alternative below. Complete the textbook practice locally before switching back to Portfolio.
 @unpack fonts
-## Check your work
-Test a narrow phone width, a tablet width and desktop. Confirm readable text, usable navigation and no unintended horizontal scrolling.
+## Check Your Work
+[] Compare phone, tablet and desktop widths. Check readable text and navigation with no unintended horizontal scrolling.
+[] Reopen the saved page in a browser. Verify the styles and images still load.
+## What to Submit
+Submit [LastName_FirstName_L12.zip](#workspace) containing lesson12. Include your responsive pages, style sheets and supporting files. Apply what you learned to your separate portfolio for [Phase 3](#launch).

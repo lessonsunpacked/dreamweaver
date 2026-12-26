@@ -18,8 +18,12 @@ You can begin without prior HTML or CSS experience. In your first lesson, you wi
 ---
 how-to
 Find the lesson number in your book, then open the same number under Lesson Guides. Keep both open as you work. The book gives you the full exercise. The guide shows you where to pause, what to notice and how to check your work.
-## Before your first lesson
-Start with [What you will need](#materials) and [Downloading the Lesson Files](#downloads). You can begin with no previous experience building websites.
+## How to use each lesson
+- Before You Begin · Select the lesson’s own folder in Dreamweaver.
+- Textbook Instructions · Work through the book. Pause only for the exceptions listed here.
+- Check Your Work · Inspect the result while you can still fix it.
+- What to Submit · Send one submission per lesson. Your instructor’s directions take priority over the suggested evidence and filenames here.
+Start with [the software checklist](#materials), [download the files](#downloads) and [define your first site](#site). You’ll work on your computer until the publishing exercise in Lesson 11.
 ## Look for Unpacked
 Select the open-box symbol beside an Unpacked title to reveal an explanation, a practice activity or a replacement for a step that has changed. Select it again to collapse it. If a lesson asks you to use an alternative procedure, complete it before returning to the book.
 Unpacked topics load when you open them. You will need an internet connection to read them.
@@ -38,15 +42,25 @@ Use Jim Maivald’s Adobe Dreamweaver Classroom in a Book® (2022 release), publ
 [] Choose a computer on which you can install applications and keep a local working folder.
 [] Open an up-to-date web browser for previewing pages.
 ## Set up the Adobe applications
-Use the Adobe account that has access to your apps. If an organization provides your license, follow its sign-in instructions. On a managed computer, check which apps are already available.
-[] Open the [Creative Cloud desktop app](https://creativecloud.adobe.com/apps/download/creative-cloud).
-[] Sign in with the account that includes Dreamweaver.
-[] Find Dreamweaver under Apps and install it if necessary.
-[] Launch Dreamweaver to confirm that it opens.
+@install
+### 1. Check your computer
+[] On Windows, search Start for Dreamweaver. On a Mac, look in Finder → Applications. If Dreamweaver opens, skip to the last check below.
+[] If you need Dreamweaver, look for Adobe Creative Cloud on the same computer. This app installs and updates Adobe applications.
+### 2. Sign in to Creative Cloud
+[] If Creative Cloud is missing, [download the Creative Cloud desktop installer](https://creativecloud.adobe.com/apps/download/creative-cloud). Open the download. On a Mac, double-click the installer inside the disk image. Follow the prompts.
+[] Open Creative Cloud and sign in with the email address connected to your license.
+[] If asked to choose an account, use Company or School Account for institutional access. Finish your organization’s sign-in and select its profile. Use Personal Account for your own subscription.
+### 3. Install and check Dreamweaver
+[] In Creative Cloud, select Apps and search for Dreamweaver. Select Install. Wait for Open to appear.
+[] Select Open. If asked to choose a workspace, accept the default for now.
+[] Find the File menu in Dreamweaver. Quit the app, then reopen it from Start or Applications. If you can do that, you are ready to [download the lesson files](#downloads).
+? I see Buy or Try instead of Install. | If you expect access through an organization, check your account and profile before paying or starting a trial. Ask the organization to confirm your license if Dreamweaver is still unavailable.
+? My computer asks for an administrator password. | On a managed computer, ask the support team to install Dreamweaver or point you to an approved computer with it installed.
+[Adobe’s illustrated installation guide](https://helpx.adobe.com/download-install/apps/download-install-apps/creative-cloud-apps/download-creative-cloud-apps.html)
 ## What can wait?
 - Photoshop · You will use it in [Lesson 6](#lesson6) to examine the design supplied with the book.
-- GitHub and GitHub Desktop · If you plan to track changes or share your own portfolio, see [Building Your Dreamweaver Workspace](#workspace) when you reach that task.
-Next, [download the example files](#downloads) you will open in the book.
+- GitHub Desktop · Set this up in [Lesson 11](#lesson11) for your original portfolio. Textbook exercises stay on your computer.
+Next, [download the lesson files](#downloads).
 ---
 downloads
 The book supplies the starting files for its exercises. Keep one untouched download and one working copy. If an exercise goes wrong, you can recover an individual file without replacing your other work.
@@ -64,11 +78,24 @@ A digital purchase may already appear in your account. You may still need to ans
 [] Download the lesson files to a location you can find again, such as Downloads.
 [] Extract the archive to a temporary folder. On Windows, use Extract All. On macOS, double-click the ZIP file.
 ! If you cannot open the downloads, check the account and edition first. See the publisher’s [sample pages](https://www.peachpit.com/content/images/9780137623303/samplepages/9780137623303_Sample.pdf) or contact [Adobe Press support](https://www.adobepress.com/support/).
-## 3. Prepare a working copy
-[] Create a folder named Dreamweaver Book in a place you can find again. If you have already set up a practice folder, use that folder.
-[] Inside it, create a folder named Lessons if it does not already exist.
-[] Copy the individual lesson folders into Lessons. Keep their names and the files inside each folder together.
-[] Locate the folder for Lesson 1 and check that you can find the example named in the book.
-! Keep the original download as a backup. If you need a fresh copy, restore only the file you need after saving your work elsewhere.
-? What if I see only a ZIP file? | That is the compressed download. Extract it first, then open the resulting folder to find the individual lessons.
-You are ready for [Lesson 1 — Customizing Your Workspace](#lesson1).
+## 3. Find your working folders
+@extract
+[] Keep the original ZIP as a backup. Move the extracted dreamweaver_2022_cib folder to a location you can return to. Keep its name and contents together.
+[] Open it. You should see lesson01 through lesson12. If you see another folder with the same name, open that folder to find the lessons.
+@map
+[] Find index.html and the images folder inside lesson01. A folder holds other items. An HTML file holds the instructions for one page.
+! Your own portfolio will go in a separate folder called project beside dreamweaver_2022_cib. Wait until [Phase 2](#implementation) to create it.
+Keep the lesson files local. You do not need a repository, a new Lessons folder or a shared Templates folder. Continue to [Defining a Dreamweaver Site](#site).
+---
+site
+Open Getting Started in the book. Under Setting up the workspace, choose Standard so the panels match the illustrations. A workspace controls the tools you see. A site tells Dreamweaver where to find a website’s files.
+## Your first site
+Follow Defining a Dreamweaver site in the book. The author’s computer has a different folder path. Use the folder you extracted on yours.
+[] Choose Site → New Site. Enter lesson01 as the Site Name.
+[] For Local Site Folder, browse inside dreamweaver_2022_cib and choose lesson01. This folder is the site root.
+[] In Advanced Settings → Local Info, choose the images folder inside lesson01 as the Default Images Folder. Leave links relative to Document. Follow the book for its example Web URL.
+[] Save. If Dreamweaver asks to build a cache, select OK. In Window → Files, confirm the site name is lesson01 and you can see index.html and images.
+? I see all twelve lesson folders. | You selected the parent folder. Choose Site → Manage Sites, edit lesson01 and select the lesson01 folder itself. Check the images folder again.
+## When you start another lesson
+Define a new site for that lesson once. Match the site name and folder, such as lesson04 and dreamweaver_2022_cib/lesson04. Choose an images folder only when the lesson uses one. To return to a lesson, select the saved site in the Files panel. Keep earlier sites available for revisions.
+You are ready for [Lesson 1](#lesson1).

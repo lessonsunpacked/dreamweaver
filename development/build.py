@@ -13,31 +13,33 @@ blocks = {
     <ol>
     <li><b>Save</b><div><strong>Working file</strong>Dreamweaver writes index.html to your local folder.</div><aside>Local preview<br>Open the saved file in a browser.</aside></li>
     <li><b>Commit</b><div><strong>Local history</strong>GitHub Desktop records a snapshot on your computer.</div></li>
-    <li><b>Push</b><div><strong>Repository on GitHub</strong>Your commit reaches the remote branch.</div><aside>Private practice<br>Stop here for book exercises.</aside></li>
+    <li><b>Push</b><div><strong>Repository on GitHub</strong>Your commit reaches the remote branch.</div><aside>Repository URL<br>Review the published source files here.</aside></li>
     <li><b>Deploy</b><div><strong>Published portfolio</strong>GitHub Pages builds the site from a configured source.</div><aside>Live website<br>Open the public site URL in a browser.</aside></li>
-    </ol><p>Only the portfolio follows the last arrow. Pull brings remote changes back to your computer.</p></figure>""",
-    '@tree': """<pre aria-label="Example folder layout"><code>web-practice/
-├── README.md
-├── Lessons/
-│   └── README.md
-└── Project/
-    └── README.md</code></pre>""",
-    '@sample': '<pre><code>'+html.escape("""<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <title>Setup test</title>
-</head>
-<body>
-  <h1>Setup successful</h1>
-</body>
-</html>""")+'</code></pre>',
-    '@versions': """<table class="versions"><caption>Which heading is available?</caption>
-    <thead><tr><th scope="col">After</th><th scope="col">Local file</th><th scope="col">Latest local commit</th><th scope="col">GitHub.com</th></tr></thead>
-    <tbody><tr><th scope="row">Save</th><td>New</td><td>Old</td><td>Old</td></tr>
-    <tr><th scope="row">Commit</th><td>New</td><td>New</td><td>Old</td></tr>
-    <tr><th scope="row">Push</th><td>New</td><td>New</td><td>New</td></tr></tbody></table>"""
+    </ol><p>The last step runs once Pages is configured. Pull brings remote changes back to your computer.</p></figure>""",
 }
+icons={'folder':'<path d="M2 6q0-2 2-2h6l3 3h7q2 0 2 2v10H2Z" fill="#ffcf70" stroke="#a36713"/><path d="M2 10h20" stroke="#a36713"/>','file':'<path d="M5 2h9l5 5v15H5Z" fill="#eff6fd" stroke="#436487"/><path d="M14 2v6h5M8 12h8M8 16h6" stroke="#436487"/>','repo':'<rect x="4" y="2" width="16" height="20" rx="3" fill="#711452"/><path d="M8 3v14m-3 1h14M12 6h5m-5 4h5" stroke="white"/>','zip':'<path d="M4 2h12l4 4v16H4Z" stroke="#675578" fill="#efe8f6"/><path d="M11 2v12" stroke="#675578" stroke-width="3" stroke-dasharray="2 1"/><rect x="9" y="14" width="4" height="4" stroke="#675578" fill="white"/>'}
+def icon(k):return f'<svg aria-hidden="true" width="25" height="25" viewBox="0 0 24 24" stroke-width="1.4" stroke-linejoin="round">{icons[k]}</svg>'
+def row(k,n,note='',kids='',hi=''):
+ t=f'<span class="line">{icon(k)}<b>{n}</b><span>{note}</span></span>'
+ return (f'<details open class="node {hi}"><summary>{t}</summary><div class="kids">{kids}</div></details>' if kids else f'<div class="leaf {hi}">{t}</div>')
+tree=row('folder','dreamweaver_2022_cib','Extracted textbook folder',
+    row('folder','lesson01','Site root for Lesson 1',
+        row('folder','images','Default Images Folder')+
+        row('file','index.html','Home page','', 'target')+
+        row('file','favorite-styles.css','Page styles')+
+        '<div class="more">Other lesson files omitted</div>')+
+    row('folder','lesson02','Site root for Lesson 2')+
+    '<div class="more">Lessons 03–11 omitted</div>'+row('folder','lesson12','Site root for Lesson 12'))
+blocks['@map']=f'''<figure class="map"><figcaption>Find your first page <span>Folder map</span></figcaption><div class="legend">{''.join('<span>'+icon(k)+t+'</span>' for k,t in zip(['folder','file','zip'],['Folder','File','ZIP archive']))}</div><div class="tree">{tree}</div><div class="hint">Select a chevron to close or reopen a folder. This map is an example. It will never change your files.</div></figure>'''
+blocks['@extract']=f'''<div class="extract"><div>{icon('zip')}<span>Download<b>dreamweaver_2022_cib.zip</b></span></div><strong>→</strong><div>{icon('folder')}<span>Extract<b>dreamweaver_2022_cib</b></span></div></div>'''
+blocks['@portfolio']='<figure class="map"><figcaption>Portfolio files</figcaption><div class="tree">'+row('repo','portfolio','Repository created by GitHub Desktop',row('file','index.html','Published home page')+row('file','about.html','About page')+row('folder','images','Example image folder')+'<div class="more">Other pages and assets omitted</div>')+'</div></figure>'
+def movie(file,title,duration,steps):
+    jumps=''.join(f'<button type="button" data-time="{t}">{t//60}:{t%60:02} · {s}</button>' for t,s in steps)
+    return f"""<details class="watch"><summary>▶　{title} · {duration}</summary>
+    <video controls playsinline preload="none" aria-label="{title}" src="{file}.mp4"><track kind="captions" label="English" srclang="en" src="{file}.vtt"></video>
+    <div>Illustrated walkthrough · English audio and captions<div class="jump">{jumps}</div>
+    <a href="{file}.mp4">Open video separately</a></div></details>"""
+blocks['@install']=movie('install-dreamweaver','Install Dreamweaver','1:41',[(0,'Check your computer'),(14,'Installer'),(33,'Adobe account'),(51,'Install'),(67,'Access issues'),(85,'Verify')])
 def inline(text):
     text = html.escape(text)
     return re.sub(r'\[([^\]]+)\]\(((?:#|https://)[^)]*)\)',r'<a href="\2">\1</a>',text)
@@ -96,7 +98,7 @@ ids = [item[0] for item in entries]
 assert len(set(ids)) == len(entries) == sum(len(items) for _,items in sections)
 side = full = pages = ''
 k = 0
-for i,(title,items) in zip([0,2,4,5],sections):
+for i,(title,items) in zip([0,1,2,4,5],sections):
     side += f'<section class="sidebar-unit"><h2><a href="#part{i}">{title}</a></h2><ul>'
     full += f'<section id="part{i}"><h2>{title}</h2><ul>'
     for j,item in enumerate(items,1):
@@ -154,7 +156,21 @@ for(const box of pane.querySelectorAll('.unpack')){
         }
     });
 }
+for(const panel of pane.querySelectorAll('.watch')){
+    const movie=panel.querySelector('video');
+    panel.addEventListener('toggle',()=>{if(!panel.open)movie.pause()});
+    for(const jump of panel.querySelectorAll('button')){
+        jump.addEventListener('click',()=>{
+            movie.currentTime=Number(jump.dataset.time);
+            movie.play().catch(()=>movie.focus());
+        });
+    }
+}
 function resetPractice(){
+    for(const panel of pane.querySelectorAll('.watch[open]')){
+        panel.querySelector('video').pause();
+        panel.open=false;
+    }
     for(const box of pane.querySelectorAll('.unpack[open]'))box.open=false;
     for(const box of pane.querySelectorAll('.tasks input:checked')) box.checked=false;
     for(const answer of pane.querySelectorAll('.answer[open]')) answer.open=false;
@@ -162,7 +178,7 @@ function resetPractice(){
 addEventListener('pageshow',resetPractice);
 function openPage(){
     const id=location.hash.slice(1);
-    const target=document.getElementById(({part1:'materials',part3:'toc'})[id]||id);
+    const target=document.getElementById(({part3:'toc'})[id]||id);
     const page=target?.closest('main > *') || document.getElementById('cover');
     if(page.classList.contains('inactive'))resetPractice();
     for(const el of pane.children)el.classList.toggle('inactive',el!==page);
@@ -200,7 +216,7 @@ if '--test' in sys.argv or '--pdf' in sys.argv:
             p.click('.sidebar-unit a[href="#lesson6"]')
             p.goto(target.as_uri()+'#extract')
             p.wait_for_selector('#extract[open]')
-            for slug in ['materials','workspace','downloads','local-remote','lesson1']:
+            for slug in ['materials','workspace','downloads','local-remote','site']+['lesson'+str(i) for i in range(1,13)]:
                 p.goto(target.as_uri()+'#'+slug)
                 box = p.locator('#'+slug+' input').first
                 box.check()
