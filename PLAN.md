@@ -14,7 +14,7 @@ The prior teaching schedule places milestones after Lessons 4, 7 and 12. Its sum
 | 2 | Lessons 5–7. Review the sketch, build a layout, work with templates | Build a local four-page portfolio. Test the extracted Phase 2 ZIP. |
 | 3 | Lessons 8–12. Content, images, navigation, publication and mobile testing | Publish the portfolio in Lesson 11. Retest after Lesson 12. Submit two URLs and evidence for Phase 3. |
 
-Use an independent site root for each extracted lesson. Each submission preserves its own state. Keep the supplied folder names and all publisher assets private. Create a separate local project folder for Phase 2. In Lesson 11 copy only approved contents into one portfolio repository and point the Portfolio site to that working copy. No shared Templates folder, coursework repository, purchased hosting or FTP account is required.
+Use an independent site root for each extracted lesson. Each submission preserves its own state. Keep the supplied folder names and all publisher assets private. Create a separate local project folder for Phase 2. Keep Portfolio pointed to project throughout. In Lesson 11 use the GitHub website to upload only the approved contents of project to a single public repository. Enable Pages once. In Phase 3 update that publication from the same local folder. No shared Templates folder, coursework repository, purchased hosting or FTP account is required.
 
 ## Lesson review
 
@@ -47,7 +47,7 @@ Use an independent site root for each extracted lesson. Each submission preserve
 | Reading CSS selectors and modern selector reference | [Lesson 3](https://lessonsunpacked.github.io/dreamweaver/#selectors) covers common matches. [Lesson 10](https://lessonsunpacked.github.io/dreamweaver/#link-states) applies attributes, keyboard states and pseudo-elements. Specialized selectors remain optional. |
 | Favorite City styling specifications | [Lesson 6](https://lessonsunpacked.github.io/dreamweaver/#city-style) pairs Photoshop inspection with styling targets. Use one background logo, standard gradients and the actual HTML structure. |
 | Templates across lesson folders | [Lessons 7, 8 and 10](https://lessonsunpacked.github.io/dreamweaver/#lesson-templates) retain file placement and link checks. Retire the shared root and cross-lesson updates. |
-| Hosting and local/remote workflow | Lesson 11 keeps the browser explanation, one portfolio, Desktop and Pages. Omit duplicate uploads and early publication. |
+| Hosting and local/remote workflow | Use browser uploads and Pages for the portfolio only. Retain the local link exercise. No GitHub Desktop installation, synchronization or repository setup for textbook work. |
 | APA citation and submission preparation | Explain citation and disclosure separately. Use the same guidance in the proposal and final release. Keep project milestones separate from lesson quizzes. |
 
 The ZIP, troubleshooting and AI guides share one source. The publishing guides open in Lesson 11. Old template bookmarks reach Lesson 7. Old contents links open the introduction. The student site follows the book without a duplicate contents page or reference chapter.
@@ -116,7 +116,7 @@ The previous Phase 1 CSV reviewed totals 100, including 10 for professionalism. 
 
 Reviewed the previous syllabus, two rubric CSVs, the Extract and fonts notices, styling specifications, publisher sample, supplied textbook excerpts, companion source, 12 lessons, three phases and seven standalone Unpacked articles. The original inventory recorded a ZIP comparison. This review did not repeat that file audit. The detailed styling specifications describe a background logo while an older outline describes a foreground image. Check the export against the installed lesson files. Keep one visible logo.
 
-Before opening the class, verify the live assignment types, grading weights, dates and student access in Canvas. Confirm the Phase 3 rubric, file size limits, the Canvas form submission and an alternative for students who cannot publish publicly. Test account registration, actual lesson assets, Photoshop export, Sass generation, template propagation, Bootstrap preview, caption playback, a second push and mobile access on the teaching machines. No software-version compatibility sign-off is implied.
+Before opening the class, verify the live assignment types, grading weights, dates and student access in Canvas. Confirm the Phase 3 rubric, file size limits, the Canvas form submission and an alternative for students who cannot publish publicly. Test account registration, actual lesson assets, Photoshop export, Sass generation, template propagation, Bootstrap preview, caption playback, a second browser upload to the same path and mobile access on the teaching machines. No software-version compatibility sign-off is implied.
 
 ## Maintenance references
 
