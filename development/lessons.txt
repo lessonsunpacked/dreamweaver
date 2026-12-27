@@ -11,7 +11,7 @@ Follow the book’s workspace tour. If the overview mentions Extract, skip that 
 [] Reopen the example from the saved site. Check that the same page opens in Live View and in your browser.
 [] Bring back a hidden panel and reselect the workspace layout you saved.
 ## What to Submit
-Submit LastName_FirstName_L01.png showing the Dreamweaver window with the saved workspace name, the Files panel and Split view. If one screen cannot show everything, place two captures in LastName_FirstName_L01.pdf. The evidence should show your layout and the open page.
+Complete the Lesson 1 self-report quiz in your course site. Use Check Your Work to report whether you can switch views and restore your workspace. Keep your practice files for review.
 ---
 lesson2
 ## Before You Begin
@@ -24,22 +24,21 @@ Follow the HTML exercises in order. Use the filenames in the book. If your edito
 [] Check that the main heading describes the page and that nested tags close from the inside out. Read the headings alone. Would they help someone find a section?
 [] Check that your own text appears after closing and reopening the file.
 ## What to Submit
-Submit LastName_FirstName_L02.zip containing lesson02. Include the HTML files you created. The supplied note by itself does not show your work.
-@guide workspace
+Complete the Lesson 2 self-report quiz in your course site. Use Check Your Work to report whether you can open your own HTML page and explain its headings. Keep your practice files for review.
 ---
 lesson3
 ## Before You Begin
 [] Select lesson03 in Files. If it is missing, [define the site](#site) using dreamweaver_2022_cib/lesson03/.
 Start with the practice files in this lesson. Use the supplied finished example for comparison only.
 ## Textbook Instructions
-Follow the CSS exercises. When the book asks you to attach a style sheet, check that it belongs to this lesson.
+Follow the CSS exercises. When the book asks you to attach a style sheet, check that it belongs to this lesson. If a rule changes the wrong element, try the example below.
+@guide selectors
 ## Check Your Work
 [] In a practice copy, give the same paragraph two color rules with identical selectors. Predict which color wins, then switch their order. With equal priority and specificity, the later declaration wins. Explain what changed.
 [] Compare a styled element with the example and identify the rule that controls it.
 [] Save both the page and its style sheet. Reopen the page to confirm the styles still load.
 ## What to Submit
-Submit LastName_FirstName_L03.zip containing lesson03. Include the practice pages you edited and their linked CSS. A finished example alone does not demonstrate the changes.
-@guide workspace
+Complete the Lesson 3 self-report quiz in your course site. Use Check Your Work to report whether you can identify the rule that styles an element. Keep your practice files for review.
 ---
 lesson4
 ## Before You Begin
@@ -52,8 +51,7 @@ Follow the coding exercises. In the preprocessor section, select the Sass folder
 [] Open myfirstpage.html and check the image and navigation.
 [] Confirm the Sass source favorite-styles.scss and generated favorite-styles.css are present. Check that the page links to the generated CSS.
 ## What to Submit
-Submit LastName_FirstName_L04.zip containing lesson04. Include myfirstpage.html, the Sass and CSS files and the image used by the page.
-@guide workspace
+Complete the Lesson 4 self-report quiz in your course site. Use Check Your Work to report whether you can find your HTML page, Sass source and generated CSS. Keep your practice files for review.
 If you are building a portfolio, begin [Phase 1](#proposal) after this exercise.
 ---
 lesson5
@@ -67,6 +65,7 @@ Follow the planning and wireframe activities. Choose one visitor task and trace 
 [] Point to one design choice that changes on a smaller screen and explain why it helps the visitor.
 ## What to Submit
 Submit LastName_FirstName_L05.pdf with your sketch or wireframe and a short explanation of the design choice. You can insert a clear photo of a hand sketch into the PDF.
+@guide workspace
 ---
 lesson6
 ## Before You Begin
@@ -75,6 +74,8 @@ Locate resources/favoritecity-mockup.psd. Have Photoshop available before the fi
 ## Textbook Instructions
 Follow the layout exercises. At each step that uses the retired Extract panel, use the matching alternative below and then return to the next step in the book.
 @unpack extract
+Use the styling reference below to compare colors, spacing and text effects as you work. Review [how to read selectors](#selectors) if you are unsure which element a rule affects.
+@guide city-style
 ## Check Your Work
 [] Compare the page with the mockup in a browser. Look for the logo, heading, navigation and main content.
 [] Check the title type, button gradient and logo against the PSD.
@@ -89,6 +90,7 @@ lesson7
 Find mylayout.html and favorite-styles.css in this lesson’s folder.
 ## Textbook Instructions
 Follow the template exercises. Check the active site before saving a template or applying changes to several pages.
+@guide lesson-templates
 ## Check Your Work
 [] Find the .dwt file in lesson07/Templates.
 [] Open a page you created from the template. Identify a locked area and an editable region. After a shared update, verify the page reflects the change and still has its own content.
@@ -101,6 +103,7 @@ lesson8
 ## Before You Begin
 [] Select lesson08 in Files. If it is missing, [define the site](#site) using dreamweaver_2022_cib/lesson08/.
 Use the supplied lesson08/Templates folder. Leave the template from Lesson 7 in its own site.
+@guide lesson-templates
 ## Textbook Instructions
 Follow the text, list and table exercises. Use the resources in this lesson and keep the finished examples separate from your own pages.
 ## Check Your Work
@@ -133,7 +136,10 @@ lesson10
 [] Select lesson10 in Files. If it is missing, [define the site](#site) using dreamweaver_2022_cib/lesson10/.
 Use the navigation and starting pages in this lesson’s folder. Keep them separate from your Lesson 9 work.
 ## Textbook Instructions
-Follow the navigation exercises. Check the destination before applying a template update to other pages.
+Follow the navigation exercises. Check the destination before applying a template update to other pages. Review the template location before a shared change.
+@guide lesson-templates
+Use this example to compare a mouse hover with keyboard focus.
+@guide link-states
 ## Check Your Work
 [] On a practice copy, test a relative link to another page, an external web address, an in-page link to a heading with an id and an email link. Check the email address without sending a message.
 [] Add a descriptive link to an organization’s public social profile on your [practice page](#media). Test it signed out. You do not need a personal account.
@@ -164,6 +170,7 @@ Read about local and remote sites, testing servers and cloaking. Complete the si
 @guide troubleshooting
 ## What to Submit
 Submit two labeled links, Repository and Live Website. Add one sentence describing a link you checked and the update you verified. Keep the same portfolio for Phase 3.
+@guide workspace
 ---
 lesson12
 ## Before You Begin

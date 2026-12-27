@@ -1,16 +1,35 @@
 workspace
-Submit each lesson separately. Use the format in What to Submit for that lesson. Replace LastName and FirstName with your own name. Keep the original folder until you receive feedback.
+@only how-to
+For Lessons 1–4, use the self-report quiz when assigned. Keep your practice files on your computer. For later lessons, check What to Submit before preparing a file or a link.
+@only all
+Use your own name wherever you see LastName and FirstName. Keep a copy of your work until you receive feedback.
+@only zip
 ## When a ZIP is required
 [] Save all changed pages, style sheets and templates. Check the active lesson in Files.
-[] In Finder or File Explorer, locate the folder for this lesson alone. For example, choose lesson08 for Lesson 8. For Phase 2, choose project instead. Leave its internal filenames and folders intact.
+@only lesson-zip
+[] In Finder or File Explorer, locate the folder for this lesson alone. For example, choose lesson08 for Lesson 8. Leave its internal filenames and folders intact.
+@only implementation
+[] For Phase 2, select the project folder in Finder or File Explorer. Keep all four pages and their supporting files together.
+@only zip
 [] On a Mac, Control-click the folder and select Compress. On Windows, right-click and choose Compress to ZIP file or Send to → Compressed (zipped) folder.
-[] Rename the archive, for example LastName_FirstName_L08.zip. If the extension is already displayed, keep just one .zip.
+@only lesson-zip
+[] Rename the archive as directed in the lesson. Keep just one .zip extension.
+@only implementation
+[] Rename the archive LastName_FirstName_Phase2.zip. Keep just one .zip extension.
+@only zip
 [] Extract the ZIP into a temporary location outside the original site. Open your edited page there in a browser. Check that images, styles and links work. Fix the original and make a new ZIP if needed.
-## When a screenshot or PDF is required
-[] Capture the requested evidence at a readable size. Hide private details. Open the saved file to check the result.
+@only pdf
+## When a PDF is required
+@only lesson5
+For Lesson 5, put your sketch and explanation in one PDF. Rotate any photograph so the labels are upright. Open the PDF at normal size and check that you can read every label.
+@only proposal
+For the Phase 1 proposal, combine research notes, the site plan and four wireframes in one PDF.
+@only lesson11
+## When links are required
+For Lesson 11, label the repository and live website links separately. Open both while signed out. Include the short explanation requested in the lesson.
+@only all
 ## Submit and verify
-[] Upload the requested evidence to the matching assignment. Check the filename and submission confirmation. Follow your instructor’s policy for revisions.
-For Phase 2, use LastName_FirstName_Phase2.zip.
+[] Submit only the evidence requested by the matching assignment. Check the filename or links and the submission confirmation. Follow your instructor’s policy for revisions.
 ---
 local-remote
 In Lesson 11 you’ll work with three views of your portfolio. Select one sentence on your home page and track it through each step.
@@ -21,7 +40,10 @@ In Lesson 11 you’ll work with three views of your portfolio. Select one senten
 [] Select Push origin. Use Repository → View on GitHub to check the updated file.
 [] After Pages finishes publishing, open the live URL in a private browser window. Check the same sentence there.
 ? Why is my edit on GitHub but missing from the website? | Confirm the commit reached the publishing branch. Check the deployment under Actions, wait for it to finish and refresh the published page.
-If you also edit on another computer, start with Fetch origin and use Pull origin when offered. Save and commit unfinished work before switching machines.
+## Working on two computers
+[] On the first computer, save, commit and push the changes you want to carry over. Check the latest commit on GitHub before leaving.
+[] On a second computer, clone the existing portfolio repository once in GitHub Desktop. Point the Portfolio site in Dreamweaver to that local copy. If it is already cloned, select it and use Fetch origin, then Pull origin if offered, before editing.
+? I saved a change but Desktop shows no changes. | Use Show in Finder or Show in Explorer to locate the repository. Compare that path with the Portfolio site’s Local Site Folder. You may still be editing the earlier project copy. Preserve your edits before switching folders.
 [Continue with publishing](#pages) or [return to Lesson 11](#lesson11).
 ---
 github
@@ -49,6 +71,9 @@ Use the [portfolio repository](#github) created for Lesson 11. A web host makes 
 [] Open the portfolio repository on GitHub.com. Check that index.html is in the top folder of main.
 [] Open Settings → Pages. Under Build and deployment, choose Deploy from a branch. Choose main and / (root), then Save.
 [] Check the deployment under Actions. Once it succeeds, return to Settings → Pages and select Visit site. Copy the full address.
+## What a visitor sees
+Imagine sending a friend the address of your About page. Their browser requests about.html from GitHub Pages, then requests the style sheets and images linked by that page. Pages serves the last published version. Your friend can open it even when your computer is off.
+? My friend sees a list of files. What did I send? | The repository address. Use Visit site and share the website address below. A browser cannot open a file path on your computer from someone else’s device.
 ## Verify the two addresses
 - Repository example · https://github.com/USERNAME/portfolio
 - Live website example · https://USERNAME.github.io/portfolio/
@@ -63,10 +88,15 @@ Check the assignment’s AI policy before using a tool. A citation does not gran
 Record the tool, model if available, date, purpose and relevant prompt. Describe the suggestions you accepted, how you verified them and what you changed. Retain the exchange privately if the assignment requires evidence.
 ## Example disclosure
 “I used ChatGPT to suggest ways to test keyboard navigation. I tried each step in the browser, found that the menu lacked a visible focus indicator and wrote the CSS correction myself.”
+## Cite a specific chat
+When you use an answer in your writing, cite the provider and year. A parenthetical citation goes at the end of the relevant sentence, as in (OpenAI, 2026). A narrative citation names the provider in the sentence, as in “OpenAI (2026) suggested testing the menu with the Tab key.” Use the provider and year of your actual source.
+For a shareable chat, list the provider, full date, italicized chat title, [Generative AI chat], tool name and share URL in that order. Use the actual conversation details. If sharing could reveal private material, ask how to document it privately.
 ## Prepare the reference
 Follow the [APA examples for AI references](https://apastyle.apa.org/style-grammar-guidelines/references/examples/AI-references) for the material you used. Match the in-text author and year to the reference entry. Include the original sources you checked. Review any shared conversation for sensitive information before linking to it.
 ---
 troubleshooting
+## I reopened a page and my changes disappeared
+Check the site name in Files, then open the page from that site. Two lessons may contain a page with the same name. Compare the folder paths before replacing anything.
 ## The file appears locally but is missing online
 Check that the file is inside the correct site folder. Look for it in GitHub Desktop, in the latest commit on GitHub and in the publishing source. Identify the first place where it is missing.
 ## The live site returns 404
@@ -77,3 +107,61 @@ Check capitalization. An HTML image path starts from the HTML file. A CSS backgr
 Confirm the page is attached to the intended template. Check whether the change belongs to an editable region. Review [Lesson 7 — Working with Templates](#lesson7).
 ## Still stuck?
 Search Dreamweaver Help for the command. Compare the instructions with your installed version. Report the lesson, step, expected result, actual result and what you tried. Remove personal details from screenshots.
+---
+selectors
+When a rule changes the wrong part of the page, first ask which elements the selector matches. In p { color: blue; }, p is the selector. The declaration pairs a property (color) with its value (blue).
+## Try reading this small page
+code | <main id="work"> |   <section class="card featured"> |     <img src="tour.jpg" alt="River tour"> |     <div class="details"> |       <img src="map.jpg" alt="Tour route"> |       <p class="note">Meet at the pier.</p> |     </div> |   </section> | </main>
+- img selects both images by tag name.
+- .note selects the element with the class note. #work selects the element with the ID work.
+- .card.featured matches one element carrying both classes. A space changes the meaning.
+- .card img reaches both images at any depth inside the card.
+- .card > img reaches only the image immediately inside the card.
+? Would .card .featured match the section? | No. The space looks for a separate element with the featured class inside the card. Here both classes belong to the same section.
+? Which selector reaches only the map? | .details img matches the image inside the details container. The river photo sits outside it.
+## Check your own rule in Split view
+[] Pick a rule in your lesson. Find a matching tag in the HTML, predict what should change, then test one property in a practice copy. If nothing changes, check which style sheet is linked and whether another rule overrides yours.
+---
+city-style
+Use this reference alongside the Photoshop steps in Extract Panel Alternative. Match each layer to the element in your own HTML before writing a rule. The examples use the mockup’s colors and spacing. Check your saved page in a browser after each group.
+## Header
+- Header container · Set the height to 212px and the background to #eedd55. Center the logo at 80% auto with no repeat. Use one background logo. Check the path relative to the CSS file.
+- Main title · Find the heading inside header. If it is an h2, the selector is header h2. Center it in Impact or a bold sans-serif at 350%. Use #eedd66, a top margin of 1em and letter spacing of 0.12em.
+- Subtitle · For a paragraph inside header, use header p. Center the white text at 150%, weight 700 and letter spacing 0.4em. Use Source Sans Pro if available or a similar sans-serif.
+The shadows separate the lettering from the image. The first line below is for the title and the second is for the subtitle. Put them in separate rules.
+code | text-shadow: 0 5px 11.05px rgba(0, 0, 0, 0.56); | text-shadow: 0 3px 5.95px rgba(0, 0, 0, 0.8);
+## Navigation
+- Bar · Look for .navbar. Use #eedd66 behind the buttons. On the inner container, allow 10px of bottom padding above a 2px solid #ffff33 bottom border.
+- Button · Use .nav-item for the 108px by 38px box, a 1px solid #ffff33 border and 4px of margin on each side. Compare the gradient with the Photoshop layer.
+- Link · Use .nav-link for the centered #006699 text at weight 400. Check that each label fits.
+? Why did the letters change but the button stayed the same size? | Inspect the link and its parent in Split view. The link holds the words. The surrounding list item usually defines the box. Match the selector to the element you need.
+## City sections and footer
+Use the book and mockup to check heading order, image placement and spacing in each city section. The original styling notes give no fixed values for these blocks. Set the footer background to #eedd55, top padding to 5px and text to #006699.
+[] Save both files and refresh the browser. If a style is missing, check the linked CSS path, the selector and any competing Bootstrap rules. Make corrections in your own style sheet.
+---
+lesson-templates
+The active site tells Dreamweaver where to look for templates. A template is a .dwt file that controls the shared parts of its pages. Each lesson keeps its own copy of the website.
+@template-map
+## Before saving or updating
+[] In Files, check the selected site and the folder of the open document. In Lesson 7, both should point to lesson07. Use the book’s base page to create the template. Keep the Templates folder directly inside that lesson and leave its name unchanged.
+[] When Dreamweaver asks to adjust relative links while saving the template, allow it to update them. Save pages made from the template in the lesson location specified by the book, outside Templates.
+[] After editing shared content, review the proposed list of pages before updating. If another lesson appears, cancel and check the site and template paths.
+## Test the result
+Open a page made from the template. Check the shared navigation and the page’s own editable text. Follow one link and check an image. Keep the .dwt file in its original location when you package the lesson.
+? I just opened Lesson 8. Should I bring over my Lesson 7 template? | Select lesson08 and use its supplied Templates folder. Leave the earlier work intact. If a later exercise asks you to start with an earlier file, work on a copy in the new lesson.
+---
+link-states
+A mouse can hover over a link. A keyboard user needs to see which link has focus. Try both on the same menu.
+code | <a class="tour" href="tours.html">Tours</a>
+- a[href] selects links that have a destination attribute. Use a.tour to narrow the selection to links with the tour class.
+- a:hover applies while a pointer is over a link. a:focus-visible applies when the browser indicates that focus should be visible.
+- a::after targets generated content after the link text. Keep essential words in the HTML so the label still makes sense without decoration.
+## Try this on a practice copy
+code | a.tour:hover { text-decoration: underline; } | a.tour:focus-visible { |   outline: 3px solid currentColor; |   outline-offset: 4px; | }
+[] Adapt the selector to a link already on your page. Hover over it, move the pointer away and press Tab until you reach the link. Confirm that the outline is visible against its background. Press Enter and verify the destination.
+? Why does a .tour fail in this example? | It looks for an element inside the link. In this example the link itself has the class, so use a.tour.
+---
+first-unpacked
+Imagine you’re starting Lesson 1. You open the folder you downloaded and see twelve folders inside. Which one should Dreamweaver use for this lesson?
+? Show the answer | Choose lesson01. That folder is the home of the first practice website. In Lesson 2, you’ll use lesson02 so you can return to your Lesson 1 work at any time.
+You can close this example now. You’ll set up the first site in Getting Started.

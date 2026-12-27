@@ -17,27 +17,38 @@ You can begin without prior HTML or CSS experience. In your first lesson, you wi
 [Review the tools and materials](#materials) before creating your first site. Keep the browser, Dreamweaver and this companion available as you work.
 ---
 how-to
-Find the lesson number in your book, then open the same number under Lesson Guides. Keep both open as you work. The book gives you the full exercise. The guide shows you where to pause, what to notice and how to check your work.
-## How to use each lesson
-- Before You Begin · Select the lesson’s own folder in Dreamweaver.
-- Textbook Instructions · Work through the book. Pause only for the exceptions listed here.
-- Check Your Work · Inspect the result while you can still fix it.
-- What to Submit · Send one submission per lesson. Your instructor’s directions take priority over the suggested evidence and filenames here.
-Start with [the software checklist](#materials), [download the files](#downloads) and [define your first site](#site). You’ll work on your computer until the publishing exercise in Lesson 11.
-## Look for Unpacked
-Select the open-box symbol beside an Unpacked title to reveal an explanation, a practice activity or a replacement for a step that has changed. Select it again to collapse it. If a lesson asks you to use an alternative procedure, complete it before returning to the book.
-Some Unpacked topics load when you open them. You will need an internet connection to read them.
-## Check your work
-Check off actions as you complete them. Checkmarks are temporary. They clear when you leave the topic or reload the page. Open a question to compare your reasoning with the answer.
-## Find help as you work
-Media, social links and interaction practice use separate local copies. Keep those copies for review. Include evidence only if your instructor requests it. Open the guides where you need them. For example, the ZIP instructions appear beneath the lessons that ask for an archive. Keep the publisher’s practice files private.
-## Connect the lessons to your portfolio
-After Lesson 4, [plan your portfolio](#proposal). A pencil sketch is enough. Use Lesson 5 to revisit that sketch. After Lesson 7, [build a local draft](#implementation). As you work through Lessons 8–10, refine the content, images and navigation. Publish your own work in [Lesson 11](#lesson11). After Lesson 12, [test the final release](#launch).
-Your course site lists deadlines, discussions, workshops and grading policies. Check it at each milestone.
+Keep Adobe Dreamweaver Classroom in a Book (2022 release) open beside this companion. The book walks you through each exercise. The companion helps you choose the right files, handle steps that have changed and check your work before you submit it.
+## Where do I start?
+Use the sidebar or select Menu on a small screen. The four sections follow the order you’ll need them.
+@route
+## What does Unpacked mean?
+An Unpacked guide is a short explanation, example or set of steps that opens right inside the page. Look for the open box. Select the title below to try it, then select it again to close it.
+@guide first-unpacked
+The sentence above a guide tells you when to use it. Some guides need an internet connection.
+- For extra help, open a guide when you need it. In [Lesson 3](#lesson3), Reading CSS Selectors shows why a style might change two images when you expected it to change one.
+- For a replacement step, pause the book and follow the guide. In [Lesson 6](#lesson6), use Extract Panel Alternative when the book asks for Extract. Return to the next step in the book afterward.
+- For a required activity, follow the directions in the lesson. In [Lesson 11](#lesson11), the publishing guides walk you through putting your own portfolio online.
+## How do I work through a lesson?
+### 1. Before You Begin
+Select the lesson in Dreamweaver’s Files panel. Check the number before you open a page. Two lessons can contain files with the same name.
+### 2. Textbook Instructions
+Follow the book in order. Look here for changes to a tool or an exercise and for practice that uses your own work.
+### 3. Check Your Work
+Try each check in Dreamweaver or a browser. If you see a question, predict the answer before opening it. Checkmarks are temporary. They clear when you leave or reload the page and do not submit anything.
+### 4. What to Submit
+For Lessons 1–4, complete the self-report quiz in your course site. Keep the practice files. From Lesson 5 onward, check the requested format before you prepare a PDF, ZIP or links. Your instructor’s directions take priority.
 @guide workspace
+## When do I work on my portfolio?
+Keep textbook exercises private and separate from your own project. If you are completing the portfolio, use these milestones.
+- After Lesson 4, [plan four pages](#proposal). Revisit your sketches during Lesson 5.
+- After Lesson 7, [build a local draft](#implementation). Refine the content and navigation in Lessons 8–10.
+- In Lesson 11, publish your portfolio. After Lesson 12, [test the release](#launch) and submit both links and your evidence through your course site.
+## Where can I get help?
+Look in your course site for deadlines, grading and policies. If AI use is permitted, check how to document it. If a file or link behaves unexpectedly, open Troubleshooting.
 @guide ai
 @guide troubleshooting
-Select the companion title to return to the cover. On a small screen, open the menu at the top to choose another lesson.
+Use Previous and Next to move between pages. Select the companion title to return to the cover.
+[Start with software and learning materials →](#materials)
 ---
 materials
 You will need a copy of the book with lesson files, Dreamweaver and a web browser. Plan for Photoshop by Lesson 6 and GitHub Desktop by Lesson 11. Start by making sure you can open them. You do not need to build or publish a website before Lesson 1.

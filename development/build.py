@@ -32,6 +32,14 @@ tree=row('folder','dreamweaver_2022_cib','Extracted textbook folder',
     '<div class="more">Lessons 03–11 omitted</div>'+row('folder','lesson12','Site root for Lesson 12'))
 blocks['@map']=f'''<figure class="map"><figcaption>Find your first page <span>Folder map</span></figcaption><div class="legend">{''.join('<span>'+icon(k)+t+'</span>' for k,t in zip(['folder','file','zip'],['Folder','File','ZIP archive']))}</div><div class="tree">{tree}</div><div class="hint">Select a chevron to close or reopen a folder. This map is an example. It will never change your files.</div></figure>'''
 blocks['@extract']=f'''<div class="extract"><div>{icon('zip')}<span>Download<b>dreamweaver_2022_cib.zip</b></span></div><strong>→</strong><div>{icon('folder')}<span>Extract<b>dreamweaver_2022_cib</b></span></div></div>'''
+route = [('part0','Before You Begin','You’re here. Learn how to use the book and the companion together.'),
+         ('part1','Getting Started','Install Dreamweaver, download the files and set up your first site.'),
+         ('part2','Lesson Guides','Open the guide with the same number as the lesson in your book.'),
+         ('part4','Term Project','Build your own portfolio in three phases. Check each rubric before you begin.')]
+blocks['@route']='<ol class="reading-route">'+''.join(f'<li><a href="#{slug}">{name}</a><span>{hint}</span></li>' for slug,name,hint in route)+'</ol>'
+blocks['@template-map'] = ('<figure class="map"><figcaption>One site per lesson</figcaption><div class="tree">'
+    + ''.join(row('folder',name,'Site root',row('folder','Templates','Templates for this site',row('file','*.dwt','Template files'))+row('file','*.html','Pages in this site')) for name in ('lesson07','lesson08'))
+    + '</div><div class="hint">The asterisk stands for a filename. Keep the names from the book.</div></figure>')
 blocks['@portfolio']='<figure class="map"><figcaption>Portfolio files</figcaption><div class="tree">'+row('repo','portfolio','Repository created by GitHub Desktop',row('file','index.html','Published home page')+row('file','about.html','About page')+row('folder','images','Example image folder')+'<div class="more">Other pages and assets omitted</div>')+'</div></figure>'
 def movie(file,title,duration,steps):
     jumps=''.join(f'<button type="button" data-time="{t}">{t//60}:{t%60:02} · {s}</button>' for t,s in steps)
@@ -49,11 +57,26 @@ for row in read('supplements.txt').splitlines():
     key, filename, title = row.split('|')
     topics[key] = (filename, title)
 placed = set()
-def unpack(key):
+def submission_notes(lines, page):
+    tags = {page, 'all'}
+    if page in ('proposal','lesson5'):
+        tags.add('pdf')
+    elif page == 'implementation':
+        tags.add('zip')
+    elif page.startswith('lesson') and page != 'lesson11':
+        tags.update(('lesson-zip','zip'))
+    visible = True
+    for line in lines:
+        if line.startswith('@only '):
+            visible = page == 'how-to' or line.split()[1] in tags
+        elif visible:
+            yield line
+
+def unpack(key, page):
     if key in guides:
         title,body = guides[key]
         attr = 'data-guide="'+key+'"'
-        content = format_body(body)
+        content = format_body(submission_notes(body, page) if key=="workspace" else body, page)
     else:
         filename,title = topics[key]
         attr = 'data-url="unpacked/'+filename+'.html"'
@@ -91,7 +114,7 @@ def rubric(n):
 for n in (1,2,3):
     blocks[f'@rubric{n}']=rubric(n)
 
-def format_body(lines):
+def format_body(lines, page):
     result = []
     listing = None
     first_task = True
@@ -111,7 +134,9 @@ def format_body(lines):
         elif kind:
             result.append('<li>'+inline(line[2:])+'</li>')
         elif line.startswith(('@unpack ', '@guide ')):
-            result += [unpack(line.split()[1])]
+            result += [unpack(line.split()[1], page)]
+        elif line.startswith('code | '):
+            result.append('<pre><code>'+html.escape(line[7:].replace(' | ', chr(10)))+'</code></pre>')
         elif line in blocks:
             result.append(blocks[line])
         elif line.startswith('? '):
@@ -199,7 +224,7 @@ for i,(title,items) in zip([0,1,2,4],sections):
         if j == len(items):
             nxt = {0:'part1',1:'part2',2:'part4'}.get(i,nxt)
         steps = f'<nav class="steps"><a href="#{prev}">Previous</a><a href="#{nxt}">{"Next" if nxt!="cover" else "Cover"}</a></nav>'
-        pages += f'<article class="guide" tabindex="-1" id="{key}" data-page="{k+3+list(openers).index(i)}"><small>{title}</small><h1>{label}{item}</h1>{format_body(body)}{steps}</article>'
+        pages += f'<article class="guide" tabindex="-1" id="{key}" data-page="{k+3+list(openers).index(i)}"><small>{title}</small><h1>{label}{item}</h1>{format_body(body,key)}{steps}</article>'
         k += 1
     side += '</ul></section>'
 for slug in ('proposal','implementation','launch'):

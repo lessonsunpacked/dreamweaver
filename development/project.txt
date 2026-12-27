@@ -47,6 +47,8 @@ Create four labeled wireframes, one per page. A wireframe is a rough sketch of w
 @rubric1
 ## What to Submit
 Combine research, plan and wireframes in one PDF. Save it as LastName_FirstName_Phase1.pdf. Follow any submission instructions from your instructor.
+@guide workspace
+@guide ai
 ---
 implementation
 ## Project Overview
@@ -70,6 +72,7 @@ Build four linked pages with two external style sheets, three illustrated entrie
 @rubric2
 ## What to Submit
 Submit LastName_FirstName_Phase2.zip containing project. Keep the working folder for [Lesson 11](#lesson11). You will publish it then. No GitHub account or commit history is needed for Phase 2.
+@guide workspace
 ---
 launch
 ## Project Overview

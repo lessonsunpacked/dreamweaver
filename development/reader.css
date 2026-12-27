@@ -231,3 +231,11 @@ a.frame{display:block;color:inherit;text-decoration:none}
 .review-progress div{font-size:16px}
 }
 @media print{#checklist .review-progress,.review-end a{display:none}#checklist .review-group label{font-size:13px;padding:7px 0}.review-group label strong{font-size:14px}}
+
+.guide .reading-route{padding:0;margin:1.1em 0 2em;list-style:none;counter-reset:stage}
+.guide .reading-route li{counter-increment:stage;display:grid;grid-template-columns:2.45rem 1fr;gap:.15em 1rem;align-items:start;margin:0;padding:1rem .4rem;border-bottom:1px solid #ead9e5;break-inside:avoid}
+.reading-route li:before{content:counter(stage,decimal-leading-zero);grid-row:1/3;background:#faebf4;color:#771155;border-radius:50%;font-size:14px;font-weight:bold;text-align:center;line-height:2.45rem}
+.reading-route li:first-child:before{background:#470c39;color:white}
+.reading-route a{font-weight:700;justify-self:start}
+.reading-route span{color:var(--muted);font-size:16px;line-height:1.45}
+.guide .inside pre code{font:inherit;color:inherit;background:transparent;white-space:pre-wrap;overflow-wrap:anywhere;padding:0}
