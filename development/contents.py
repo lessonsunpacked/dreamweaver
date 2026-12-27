@@ -38,4 +38,8 @@ sections = [('Before You Begin',
    'Favorite City Styling Reference',
    'Keeping Templates in the Right Site',
    'Testing Link and Keyboard States',
-   'Try It · Which Folder Should I Open?'])]
+   'Try It · Which Folder Should I Open?',
+   'Understanding an HTML Document',
+   'From SCSS to CSS',
+   'From a Sketch to a Wireframe',
+   'Working with Tables and Imported Data'])]

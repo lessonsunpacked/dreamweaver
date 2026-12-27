@@ -25,11 +25,14 @@ Complete the Lesson 1 Self-Report Quiz in your course site using the Lesson Comp
 Keep your practice files for review. No file upload is required.
 ---
 lesson2
+You have three browser tabs open. Which one lists this weekend’s tours? The tab title helps you pick a page. Once you open it, the headings help you find the departure time. You’ll write both and see where each appears.
 ## Before You Begin
 [] Select lesson02 in Files. If it is missing, [define the site](#site) using dreamweaver_2022_cib/lesson02/.
-The supplied folder contains a note instead of a starter page. Create the HTML document as directed in the book and save it inside lesson02.
+The note in lesson02 is expected. You’ll create the page yourself. For the companion exercise, choose File → New, create a blank HTML document and save it as practice.html inside lesson02.
 ## Textbook Instructions
-Follow the HTML exercises in order. Use the filenames in the book. If your editor adds a second extension, correct it before continuing.
+Read the book’s sections on HTML elements, character references and semantic structure. Use the example below to try those ideas on your own page.
+@guide html-document
+Before you move on, close practice.html and reopen it from Files. Preview it in a browser. Can you find the meeting point by reading just the headings?
 ## Lesson Completion Checklist
 Check only what you can explain, do or verify. Your checkmarks clear when you leave this page. Record your answers in the Self-Report Quiz.
 ### What You Should Know
@@ -77,11 +80,15 @@ Complete the Lesson 3 Self-Report Quiz in your course site using the Lesson Comp
 Keep your practice files for review. No file upload is required.
 ---
 lesson4
+You change a menu color, save your work and see the new color in the browser. The next time you save, it disappears. Which file did you edit? In this lesson you’ll follow one change from the file you write to the file the browser reads.
 ## Before You Begin
 [] Select lesson04 in Files. If it is missing, [define the site](#site) using dreamweaver_2022_cib/lesson04/.
-Locate Sass/_base.scss and images/favcity-logo.jpg. The book has you create myfirstpage.html.
+Find Sass/_base.scss and images/favcity-logo.jpg. You’ll create myfirstpage.html in the lesson04 root. Keep the Files panel open so you can see when a new file appears.
 ## Textbook Instructions
-Follow the coding exercises. In the preprocessor section, select the Sass folder inside lesson04. Check the CSS output location in this site’s settings if the page does not pick up the new styles.
+Start with the book’s HTML exercise. After expanding an Emmet abbreviation, look at the opening and closing tags in Split view. When you try multiple cursors, check every edited line before saving.
+At the CSS preprocessor exercise, select the Sass folder inside lesson04. Note the CSS output folder in your site settings. Use the guide below as you create favorite-styles.scss and import the supplied partial.
+@guide scss-to-css
+Return to the book’s code selection, folding and preview exercises. Collapse one block, expand it again and check that the code is still there. Open myfirstpage.html in a browser and check both the logo and the navigation.
 ### Portfolio Connection
 If you are building a portfolio, begin [Phase 1](#proposal) after this lesson.
 ## Lesson Completion Checklist
@@ -104,11 +111,17 @@ Complete the Lesson 4 Self-Report Quiz in your course site using the Lesson Comp
 Keep your practice files for review. No file upload is required.
 ---
 lesson5
+A visitor is on the way to a tour and needs the meeting point. On a wide screen the address sits beside a photo. On a phone the photo fills the screen. What would you move so the visitor can find the address quickly?
 ## Before You Begin
 [] Select lesson05 in Files. If it is missing, [define the site](#site) using dreamweaver_2022_cib/lesson05/.
-Find the desktop, tablet and phone mockups. Use the HTML previews to compare them.
+Open the desktop, tablet and phone previews in lesson05. Have paper or a drawing tool ready. A clear hand sketch is enough for this assignment.
 ## Textbook Instructions
-Follow the planning and wireframe activities. Choose one visitor task and trace how the design supports it at two screen sizes. If you completed Phase 1, compare your sketch with one site you researched. Explain what you would keep or change and why.
+Follow the book’s planning exercise. Identify the audience and choose one task a visitor wants to complete. Trace that same task in all three previews. Notice what moves, stacks or disappears as the screen narrows.
+Choose two of those sizes to compare. Use the example below to decide what to label and how to explain your choice.
+@guide sketch-to-wireframe
+Create your own labeled sketch or wireframe. Include a short explanation of one change that helps a visitor on a smaller screen. The two views in the example illustrate the comparison. You may submit a single labeled sketch with your explanation.
+### Portfolio Connection
+If you completed [Phase 1](#proposal), compare your sketch with one site you researched. What would you keep or change for your audience? Keep the four-page proposal separate from this lesson’s PDF.
 ## Lesson Completion Checklist
 Check only what you can explain, do or verify. Your checkmarks clear when you leave this page. Record your answers in the Self-Report Quiz.
 ### What You Should Know
@@ -191,12 +204,18 @@ Keep the template and child page in their original locations.
 @guide workspace
 ---
 lesson8
+A visitor needs the time of one seminar. Would it be easier to find in a paragraph, a list or a table? You’ll build four pages and choose a structure that helps readers find what they need.
 ## Before You Begin
 [] Select lesson08 in Files. If it is missing, [define the site](#site) using dreamweaver_2022_cib/lesson08/.
-Use the supplied lesson08/Templates folder. Leave the template from Lesson 7 in its own site.
+Use the template in lesson08/Templates. Leave the Lesson 7 site intact. Find the resources folder and keep the finished examples open only for comparison.
 @guide lesson-templates
 ## Textbook Instructions
-Follow the text, list and table exercises. Use the resources in this lesson and keep the finished examples separate from your own pages.
+Create each page from the lesson08 template and save it in the lesson08 root, outside Templates. Use this map to match the book’s source files to the pages you’ll edit.
+@content-map
+Work through the book in order. On Tours, check the heading levels after pasting. On Cruises, use numbers when the sequence matters. On Contact, finish one entry before duplicating it and make sure each name matches its biography. Close the source documents without saving changes to them.
+When you reach Events, use the next guide to check the table you copy and the one you import.
+@guide table-import
+Run Tools → Spell Check on each page. Review names before accepting suggestions. Check the scope of Find and Replace before applying a change. Save all four pages and open them from a freshly extracted copy of your ZIP.
 ## Lesson Completion Checklist
 Check only what you can explain, do or verify. Your checkmarks clear when you leave this page. Record your answers in the Self-Report Quiz.
 ### What You Should Know

@@ -16,6 +16,33 @@ blocks = {
     <li><b>Publish</b><div><strong>GitHub Pages</strong>Serve the uploaded copy as your home page.</div><aside>Live website URL<br>See what a visitor sees.</aside></li>
     </ol><p>Saving in Dreamweaver changes only your local copy. Once Pages is on, uploading and committing a revision starts the next publication.</p></figure>""",
 }
+
+blocks['@html-preview'] = '''<figure class="dw-demo tab-demo">
+<figcaption>What the browser shows</figcaption>
+<div class="dw-tab"><span>City Guide</span> Browser tab</div>
+<div class="dw-body"><strong>Weekend Tours</strong><b>Tea &amp; Tours</b>Meet at <b>10 a.m.</b></div></figure>'''
+blocks['@scss-flow'] = '''<figure class="fileflow"><figcaption>Which file should I edit?</figcaption>
+<ol>
+<li><b>Include</b><div><strong>Sass/_base.scss</strong>Supplied partial</div><aside>Input<br>Shared rules from the book</aside></li>
+<li><b>Edit</b><div><strong>Sass/favorite-styles.scss</strong>Import the partial and add your rules.</div><aside>Source<br>Save your edits here.</aside></li>
+<li><b>Compile</b><div><strong>favorite-styles.css</strong>Dreamweaver generates this file.</div><aside>Output<br>Check its location.</aside></li>
+<li><b>Preview</b><div><strong>myfirstpage.html</strong>The page links to the generated CSS.</div><aside>Browser<br>Refresh to test the result.</aside></li>
+</ol></figure>'''
+blocks['@wire-example'] = '''<figure class="dw-demo">
+<figcaption>One task at two widths — find the meeting point</figcaption>
+<div class="dw-views"><div><strong>Desktop</strong><div class="dw-frame"><div>Tour name</div><div class="dw-pair"><span class="dw-photo">Tour photo</span><span>Meeting point<br>East entrance</span></div><div>Tour details</div></div></div>
+<div><strong>Phone</strong><div class="dw-frame"><div>Tour name</div><div>Meeting point<br>East entrance</div><div class="dw-photo">Tour photo</div><div>Tour details</div></div></div></div>
+</figure>'''
+blocks['@content-map'] = '''<table class="versions dw-table"><caption>Lesson 8 • From resources to finished pages</caption>
+<thead><tr><th scope="col">Page to create</th><th scope="col">Source in resources</th><th scope="col">What to practice</th></tr></thead>
+<tbody><tr><th scope="row">tours.html</th><td>favorite-tours.rtf</td><td>Headings, paragraphs and cards</td></tr>
+<tr><th scope="row">cruises.html</th><td>cruise-tips.rtf<br>favorite-cruises.rtf</td><td>Ordered and unordered lists</td></tr>
+<tr><th scope="row">contact-us.html</th><td>contactus-text.txt</td><td>Repeated contact entries</td></tr>
+<tr><th scope="row">events.html</th><td>festivals.html<br>seminars.csv</td><td>Copy one table and import another</td></tr></tbody></table>'''
+blocks['@seminar-example'] = '''<table class="versions"><caption>Saturday seminars</caption>
+<thead><tr><th scope="col">Time</th><th scope="col">Topic</th></tr></thead>
+<tbody><tr><td>10 a.m.</td><td>River history</td></tr></tbody></table>'''
+
 icons={'folder':'<path d="M2 6q0-2 2-2h6l3 3h7q2 0 2 2v10H2Z" fill="#ffcf70" stroke="#a36713"/><path d="M2 10h20" stroke="#a36713"/>','file':'<path d="M5 2h9l5 5v15H5Z" fill="#eff6fd" stroke="#436487"/><path d="M14 2v6h5M8 12h8M8 16h6" stroke="#436487"/>','repo':'<rect x="4" y="2" width="16" height="20" rx="3" fill="#711452"/><path d="M8 3v14m-3 1h14M12 6h5m-5 4h5" stroke="white"/>','zip':'<path d="M4 2h12l4 4v16H4Z" stroke="#675578" fill="#efe8f6"/><path d="M11 2v12" stroke="#675578" stroke-width="3" stroke-dasharray="2 1"/><rect x="9" y="14" width="4" height="4" stroke="#675578" fill="white"/>'}
 def icon(k):return f'<svg aria-hidden="true" width="25" height="25" viewBox="0 0 24 24" stroke-width="1.4" stroke-linejoin="round">{icons[k]}</svg>'
 def row(k,n,note='',kids='',hi=''):

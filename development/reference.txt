@@ -156,3 +156,58 @@ first-unpacked
 Imagine you’re starting Lesson 1. You open the folder you downloaded and see twelve folders inside. Which one should Dreamweaver use for this lesson?
 ? Show the answer | Choose lesson01. That folder is the home of the first practice website. In Lesson 2, you’ll use lesson02 so you can return to your Lesson 1 work at any time.
 You can close this example now. You’ll set up the first site in Getting Started.
+---
+html-document
+## Build a page you can recognize
+In Code view, replace the entire contents of your blank practice.html with this example. Dreamweaver may have created the basic document already. Keep only one copy of the structure.
+code | <!doctype html> | <html lang="en"> | <head> |   <meta charset="utf-8"> |   <title>City Guide</title> | </head> | <body> |   <main> |     <h1>Weekend Tours</h1> |     <section> |       <h2>Tea &amp; Tours</h2> |       <p>Meet at <strong>10 a.m.</strong></p> |     </section> |   </main> | </body> | </html>
+Save the file and open it in a browser. Compare your result with this preview.
+@html-preview
+The head holds information about the document. The title appears on the tab. The body holds what you see on the page. The main element identifies the primary content. Each section groups related content under a heading.
+## Read one line at a time
+- In the opening html tag, lang is the attribute and en is its value. It identifies the language of this example.
+- In the h2, the character reference &amp; displays as a single ampersand (&).
+- In the paragraph, strong opens inside p and closes before p closes. Follow the tags from the inside out.
+## Make it yours
+Change only the title. Save and refresh. Then change only the h1 and repeat. Add a second section before the closing main tag. Give it an h2 such as Meeting Point and a paragraph with your own directions.
+? Which change should affect the browser tab? | Changing title updates the tab. Changing h1 updates the large heading on the page. If neither changes, check that you saved and reopened the same practice.html in lesson02.
+? Why do I see angle brackets in the browser? | Check the full filename for an extra .txt extension. If the name is correct, check Code view for escaped tags such as &lt;h1&gt;. Enter the markup in Code view, save and refresh.
+---
+scss-to-css
+## Follow a style from source to screen
+A preprocessor converts SCSS into CSS. A partial is a supporting file that another SCSS file includes. The underscore in _base.scss marks it as a partial.
+@scss-flow
+In the book’s import exercise, the two SCSS files share the Sass folder. Keep the supplied _base.scss intact. Add the import once in favorite-styles.scss where the book places it.
+code | @import "_base.scss";
+In myfirstpage.html, find the link element for favorite-styles.css. Its href starts from the HTML file’s location. If the output is beside the page, use favorite-styles.css. If the output is inside a folder named css, use css/favorite-styles.css. Match the actual folder you found.
+## Test one change
+After the page has a heading, add this temporary rule at the end of favorite-styles.scss. Save the source and inspect the generated CSS in Related Files.
+code | h1, h2 { outline: 3px solid magenta; }
+Refresh the page in the browser. Look for a pink outline around the matching headings. Remove the test rule from the SCSS, save again and check that the outline disappears.
+? No CSS file appeared. What should I check first? | Confirm that lesson04 is active, compilation is enabled and the source and output folders match your settings. Save favorite-styles.scss. If the compiler reports an error, start with the first one. Check the import spelling and any missing braces.
+? The CSS exists. Why is there no outline? | Search the generated CSS for the outline. If it is missing, check which source compiled. If present, check the page’s href, confirm the page has an h1 or h2 and inspect the element for a competing rule.
+? Why did my edit disappear? | The compiler rewrites its output when the SCSS is saved. Make your lasting change in favorite-styles.scss and verify the new output in the browser.
+---
+sketch-to-wireframe
+## How much detail is enough?
+A thumbnail is a quick sketch for trying arrangements. A wireframe labels the content and controls so someone can follow a task. A mockup shows design choices such as photographs, colors and type. Use the book’s mockups for comparison. Your sketch can stay in pencil.
+@wire-example
+## Explain one decision
+Example rationale — On the desktop, the meeting point sits beside the tour photo. On the phone, I moved the address above the photo so a visitor can find the entrance without scrolling past the image.
+Try the same reasoning with your own task. Name the visitor’s goal, describe what changes between the two sizes and explain how that change helps.
+? Would “I made the photo smaller” be enough? | It describes the change. Explain what the visitor gains. For example, a smaller photo leaves room for the departure time beside the tour name.
+## Check the PDF
+Ask someone to point to the information or action your visitor needs using only your labels. If they hesitate, revise the labels or the order. Put your drawing and explanation in one PDF. Rotate any photo upright and open the saved PDF at normal size to check readability.
+---
+table-import
+## Build two tables on Events
+Open events.html and locate the editable area for the festival schedule. In resources/festivals.html, select the entire table with the Tag Selector. Copy it, return to events.html and paste it into the intended section. Close the source without saving.
+Place the cursor in the seminar section, outside the first table. Follow the book’s tabular data import steps and choose resources/seminars.csv. Select a comma as the delimiter for comma-separated data. Compare the first row and one data row with the CSV before styling.
+## Read a row as a visitor
+This short example uses sample data. Keep the supplied festival and seminar data in your own page.
+@seminar-example
+code | <table> |   <caption>Saturday seminars</caption> |   <thead> |     <tr> |       <th scope="col">Time</th> |       <th scope="col">Topic</th> |     </tr> |   </thead> |   <tbody> |     <tr> |       <td>10 a.m.</td> |       <td>River history</td> |     </tr> |   </tbody> | </table>
+The caption names the whole table. Each th with scope="col" identifies a column. A td holds a value. The first cell answers “When?” and the second answers “What?” Check both tables in Code view. If the import put the column names in td cells, mark them as column headers.
+? Why did an entire row land in one cell? | Check which character separates the values in the source file. Undo the import and select the matching delimiter. Compare the resulting column count with the source.
+? Why is the seminar table inside the festival table? | The insertion point was inside a table cell. Undo the paste or import. In Code view, find the closing table tag and place the cursor outside it in the intended editable region.
+? Why can’t I edit this area? | Check that you opened events.html from lesson08 and selected an editable region. Keep the shared template structure intact.
