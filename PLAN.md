@@ -20,17 +20,17 @@ Use an independent site root for each extracted lesson. Each submission preserve
 
 ### Lesson assessment tasks
 
-- [ ] **Lessons 1–4 · Self-report quizzes.** Design the questions and decide how to handle scoring and attempts in Canvas. Update the Companion and Canvas instructions together. The current screenshot, PDF and ZIP instructions below are superseded for these four lessons. The separate Phase 1 proposal is unchanged.
+- [ ] **Lessons 1–4 · Self-report quizzes.** Design the questions and decide how to handle scoring and attempts in Canvas. The Companion now directs students to self-report. Build and test the quizzes in Canvas. The separate Phase 1 proposal is unchanged.
 - [ ] **Lessons 5–12 · Submission instructions.** Write instructions for each of the eight lessons. Specify what to submit, how to prepare and name the files or links, where to submit in Canvas and how to verify the submission. Check each lesson individually, including the PDF in Lesson 5 and the links in Lesson 11.
 
-### Current Companion evidence to reconcile
+### Current Companion evidence
 
 | Lesson | Focus and correction | Evidence in the companion |
 |---|---|---|
-| 1 | Help, saved workspace, browser comparison, retired Extract | PNG or two captures in one PDF |
-| 2 | Create the page, inspect headings and nesting | ZIP of student-created HTML |
-| 3 | Predict and check a competing CSS declaration | ZIP with practice pages and CSS |
-| 4 | Inspect tags, Sass source and generated CSS | ZIP with page, source, styles and image |
+| 1 | Help, saved workspace, browser comparison, retired Extract | Self-report quiz |
+| 2 | Create the page, inspect headings and nesting | Self-report quiz |
+| 3 | Predict and check a competing CSS declaration | Self-report quiz |
+| 4 | Inspect tags, Sass source and generated CSS | Self-report quiz |
 | 5 | Revisit the initial plan at two widths | PDF with sketch and rationale |
 | 6 | Replace Extract with Photoshop at five stops | ZIP with layout and assets |
 | 7 | Keep templates in the active lesson site, test a shared update | ZIP with template and child page |
@@ -39,6 +39,16 @@ Use an independent site root for each extracted lesson. Each submission preserve
 | 10 | Test destinations, keyboard focus and social links | ZIP with linked pages and assets |
 | 11 | Keep the local link exercise. Replace server transfer with Pages | Repository and live URLs plus verified update |
 | 12 | Replace Edge fonts. Compare frameworks and test a widget | ZIP with responsive pages and assets |
+
+### Reference guide review
+
+| Prior resource | Current use |
+|---|---|
+| Reading CSS selectors and modern selector reference | [Lesson 3](https://lessonsunpacked.github.io/dreamweaver/#selectors) covers common matches. [Lesson 10](https://lessonsunpacked.github.io/dreamweaver/#link-states) applies attributes, keyboard states and pseudo-elements. Specialized selectors remain optional. |
+| Favorite City styling specifications | [Lesson 6](https://lessonsunpacked.github.io/dreamweaver/#city-style) pairs Photoshop inspection with styling targets. Use one background logo, standard gradients and the actual HTML structure. |
+| Templates across lesson folders | [Lessons 7, 8 and 10](https://lessonsunpacked.github.io/dreamweaver/#lesson-templates) retain file placement and link checks. Retire the shared root and cross-lesson updates. |
+| Hosting and local/remote workflow | Lesson 11 keeps the browser explanation, one portfolio, Desktop and Pages. Omit duplicate uploads and early publication. |
+| APA citation and submission preparation | Explain citation and disclosure separately. Use the same guidance in the proposal and final release. Keep project milestones separate from lesson quizzes. |
 
 The ZIP, troubleshooting and AI guides share one source. The publishing guides open in Lesson 11. Old template bookmarks reach Lesson 7. Old contents links open the introduction. The student site follows the book without a duplicate contents page or reference chapter.
 
