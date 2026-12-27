@@ -96,12 +96,33 @@ for name in ['front','lessons','project','reference']:
     entries.extend(block.splitlines() for block in read(name+'.txt').strip().split('\n---\n'))
 ids = [item[0] for item in entries]
 assert len(set(ids)) == len(entries) == sum(len(items) for _,items in sections)
+openers = {
+    1: ("Before Lesson 1", "start", "A laptop displaying a folder beside two paper folders.",
+        "When you open Dreamweaver for the first time, where do you find the page shown in the book? The page comes with the book’s lesson files. Once you download and unzip them, you’ll see a separate folder for each lesson.",
+        "Here you’ll check that Dreamweaver opens and show it where to find <code>lesson01</code>. When the Files panel shows the contents of that folder, you’re ready to explore a page someone has already built."),
+    2: ("Lessons 1–12", "lessons", "A screen showing the code for a travel page alongside its seaside photo.",
+        "A visitor spots a seaside town on a travel website. What happens when they select the photo? It might open a larger picture, take them to a tour description, or do nothing at all. As you work through the book, you’ll learn how the choices you make in Dreamweaver shape that experience.",
+        "Open the guide that matches your lesson and keep the book beside you. Follow the book for the exercise. Use the guide to spot changes in the software, check your results, and see what to save before you move on."),
+    4: ("From proposal to launch", "portfolio", "A photographer’s portfolio showing the same mountain scene on a phone and a tablet.",
+        "You have three photographs and room for one at the top of your portfolio. Which one would you choose? Think about who will visit the site and what you want them to learn about your work from that first image.",
+        "Choose examples of your own work and sketch how visitors will move through four pages. You’ll build and test the site on your computer, then publish it with GitHub Pages. Try opening the live site on a phone. Can a visitor find your strongest example and tell what you contributed?"),
+    5: ("Help as you work", "reference", "A magnifying glass over a page layout in an open reference book.",
+        "A photo looks fine in Dreamweaver, but there’s a blank space where it should be on your published site. Where would you look first?",
+        "Start with the copy on your computer. Find the photo, then check whether the same folder and filename appear on GitHub. Even a capital letter can make a difference. Come back to these guides whenever you need help tracing a missing file, preparing a ZIP, publishing your portfolio, or documenting your use of AI.")
+}
 side = full = pages = ''
 k = 0
 for i,(title,items) in zip([0,1,2,4,5],sections):
     heading = f'<span style="display:block;padding:4px 0">{title}</span>' if i in (0, 1, 2) else f'<a href="#part{i}">{title}</a>'
     side += f'<section class="sidebar-unit"><h2>{heading}</h2><ul>'
-    full += f'<section id="part{i}"><h2>{title}</h2><ul>'
+    if i in openers:
+        kicker,art,alt,first,second = openers[i]
+        full += f'<section id="contents-{i}"><h2><a style="font:inherit;color:inherit;text-underline-offset:4px" href="#part{i}">{title}</a></h2><ul>'
+        pages += (f'<article class="guide opener" tabindex="-1" id="part{i}"><small>{kicker}</small><h1>{title}</h1>'
+                  f'<figure style="margin:1.2em 0"><img src="{art}.webp" width="881" height="437" style="display:block;width:100%;height:auto" alt="{alt}"></figure>'
+                  f'<p>{first}</p><p>{second}</p><nav class="steps"><a href="#{ids[k-1]}">Previous</a><a href="#toc">Contents</a><a href="#{ids[k]}">Next</a></nav></article>')
+    else:
+        full += f'<section id="part{i}"><h2>{title}</h2><ul>'
     for j,item in enumerate(items,1):
         key,*body = entries[k]
         label = {2:f'Lesson {j} — ',}.get(i,'')
@@ -110,6 +131,10 @@ for i,(title,items) in zip([0,1,2,4,5],sections):
         full += link
         prev = ids[k-1] if k else 'toc'
         nxt = ids[k+1] if k+1<len(ids) else 'cover'
+        if j == 1 and i in openers:
+            prev = f'part{i}'
+        if j == len(items):
+            nxt = {0:'part1',1:'part2',2:'part4',4:'part5'}.get(i,nxt)
         steps = f'<nav class="steps"><a href="#{prev}">Previous</a><a href="#toc">Contents</a><a href="#{nxt}">{"Next" if nxt!="cover" else "Cover"}</a></nav>'
         pages += f'<article class="guide" tabindex="-1" id="{key}" data-page="{k+3}"><small>{title} · Review draft</small><h1>{label}{item}</h1>{format_body(body)}{steps}</article>'
         k += 1
@@ -229,7 +254,7 @@ if '--test' in sys.argv or '--pdf' in sys.argv:
                 p.go_back()
                 p.wait_for_selector('#'+slug+':visible')
                 assert not box.is_checked()
-            for slug in ids+['toc','cover']:
+            for slug in ids+[f'part{i}' for i in openers]+['toc','cover']:
                 p.goto(target.as_uri()+'#'+slug)
                 p.wait_for_selector('#'+slug+':visible',timeout=2000)
                 assert p.locator('main > :visible').count()==1
