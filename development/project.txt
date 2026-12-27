@@ -71,7 +71,7 @@ Build four linked pages with two external style sheets, three illustrated entrie
 ## Evaluation Rubric
 @rubric2
 ## What to Submit
-Submit LastName_FirstName_Phase2.zip containing project. Keep the working folder for [Lesson 11](#lesson11). You will publish it then. No GitHub account or commit history is needed for Phase 2.
+Submit LastName_FirstName_Phase2.zip containing project. Keep the working folder for [Lesson 11](#lesson11). You’ll publish a copy of your website from this folder in Lesson 11. Phase 2 ends with the ZIP submission.
 @guide workspace
 ---
 launch
@@ -85,7 +85,8 @@ If your site is not online yet, complete [Lesson 11](#lesson11) first. Review Ph
 ### Run a release test
 - On desktop and phone, navigate from Home to each entry and back. Check external links and image paths.
 - Repeat the [accessibility checks](#accessibility). Test form labels and errors with sample data. Confirm the page explains whether messages are delivered.
-- Record one issue, the change you made and the retest result. Commit and push to the same portfolio repository. Open the deployed site while signed out and repeat the affected test.
+- Record one issue, the change you made and the retest result. Save your corrections in the same local project folder. Upload the changed files to the repository you used in Lesson 11. Open the updated site while signed out and repeat the affected test.
+@guide local-remote
 If you include the [interactive component](#interactive) or [media practice](#media), retest them on your live site. These exercises do not add required portfolio pages.
 @guide ai
 ## Submission Checklist

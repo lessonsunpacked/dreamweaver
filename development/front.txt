@@ -51,7 +51,7 @@ Use Previous and Next to move between pages. Select the companion title to retur
 [Start with software and learning materials →](#materials)
 ---
 materials
-You will need a copy of the book with lesson files, Dreamweaver and a web browser. Plan for Photoshop by Lesson 6 and GitHub Desktop by Lesson 11. Start by making sure you can open them. You do not need to build or publish a website before Lesson 1.
+You will need a copy of the book with lesson files, Dreamweaver and a web browser. Check that Dreamweaver and your browser open. You do not need to build or publish a website before Lesson 1.
 ## Check your book
 Use Jim Maivald’s Adobe Dreamweaver Classroom in a Book® (2022 release), published by Adobe Press. The print ISBN is 978-0-13-762330-3. You can follow the companion with a print or digital copy.
 [] Locate the 2022 release of the book.
@@ -76,7 +76,7 @@ Use Jim Maivald’s Adobe Dreamweaver Classroom in a Book® (2022 release), publ
 [Adobe’s illustrated installation guide](https://helpx.adobe.com/download-install/apps/download-install-apps/creative-cloud-apps/download-creative-cloud-apps.html)
 ## What can wait?
 - Photoshop · You will use it in [Lesson 6](#lesson6) to examine the design supplied with the book.
-- GitHub Desktop · Set this up in [Lesson 11](#lesson11) for your original portfolio. Textbook exercises stay on your computer.
+- GitHub Pages · In [Lesson 11](#lesson11), use a GitHub account in your browser to publish your own portfolio. No additional software is needed. Textbook exercises stay on your computer.
 Next, [download the lesson files](#downloads).
 ---
 downloads

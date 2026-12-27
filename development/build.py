@@ -9,13 +9,12 @@ def read(name):
 def png(name):
     return 'data:image/png;base64,'+base64.b64encode((root/name).read_bytes()).decode()
 blocks = {
-    '@flow': """<figure class="fileflow"><figcaption>Where does index.html go?</figcaption>
+    '@flow': """<figure class="fileflow"><figcaption>Follow your home page from your computer to the web</figcaption>
     <ol>
-    <li><b>Save</b><div><strong>Working file</strong>Dreamweaver writes index.html to your local folder.</div><aside>Local preview<br>Open the saved file in a browser.</aside></li>
-    <li><b>Commit</b><div><strong>Local history</strong>GitHub Desktop records a snapshot on your computer.</div></li>
-    <li><b>Push</b><div><strong>Repository on GitHub</strong>Your commit reaches the remote branch.</div><aside>Repository URL<br>Review the published source files here.</aside></li>
-    <li><b>Deploy</b><div><strong>Published portfolio</strong>GitHub Pages builds the site from a configured source.</div><aside>Live website<br>Open the public site URL in a browser.</aside></li>
-    </ol><p>The last step runs once Pages is configured. Pull brings remote changes back to your computer.</p></figure>""",
+    <li><b>Save</b><div><strong>Dreamweaver</strong>Edit project/index.html on your computer.</div><aside>Local preview<br>Check your work before sharing it.</aside></li>
+    <li><b>Upload</b><div><strong>GitHub.com</strong>Place a copy of index.html at the top of the portfolio repository.</div><aside>Repository URL<br>See the files you uploaded.</aside></li>
+    <li><b>Publish</b><div><strong>GitHub Pages</strong>Serve the uploaded copy as your home page.</div><aside>Live website URL<br>See what a visitor sees.</aside></li>
+    </ol><p>Saving in Dreamweaver changes only your local copy. Once Pages is on, uploading and committing a revision starts the next publication.</p></figure>""",
 }
 icons={'folder':'<path d="M2 6q0-2 2-2h6l3 3h7q2 0 2 2v10H2Z" fill="#ffcf70" stroke="#a36713"/><path d="M2 10h20" stroke="#a36713"/>','file':'<path d="M5 2h9l5 5v15H5Z" fill="#eff6fd" stroke="#436487"/><path d="M14 2v6h5M8 12h8M8 16h6" stroke="#436487"/>','repo':'<rect x="4" y="2" width="16" height="20" rx="3" fill="#711452"/><path d="M8 3v14m-3 1h14M12 6h5m-5 4h5" stroke="white"/>','zip':'<path d="M4 2h12l4 4v16H4Z" stroke="#675578" fill="#efe8f6"/><path d="M11 2v12" stroke="#675578" stroke-width="3" stroke-dasharray="2 1"/><rect x="9" y="14" width="4" height="4" stroke="#675578" fill="white"/>'}
 def icon(k):return f'<svg aria-hidden="true" width="25" height="25" viewBox="0 0 24 24" stroke-width="1.4" stroke-linejoin="round">{icons[k]}</svg>'
@@ -40,7 +39,7 @@ blocks['@route']='<ol class="reading-route">'+''.join(f'<li><a href="#{slug}">{n
 blocks['@template-map'] = ('<figure class="map"><figcaption>One site per lesson</figcaption><div class="tree">'
     + ''.join(row('folder',name,'Site root',row('folder','Templates','Templates for this site',row('file','*.dwt','Template files'))+row('file','*.html','Pages in this site')) for name in ('lesson07','lesson08'))
     + '</div><div class="hint">The asterisk stands for a filename. Keep the names from the book.</div></figure>')
-blocks['@portfolio']='<figure class="map"><figcaption>Portfolio files</figcaption><div class="tree">'+row('repo','portfolio','Repository created by GitHub Desktop',row('file','index.html','Published home page')+row('file','about.html','About page')+row('folder','images','Example image folder')+'<div class="more">Other pages and assets omitted</div>')+'</div></figure>'
+blocks['@portfolio']='<figure class="map"><figcaption>Portfolio files</figcaption><div class="tree">'+row('repo','portfolio','Your repository on GitHub.com',row('file','index.html','Published home page')+row('file','about.html','About page')+row('file','showcase.html','Showcase page')+row('file','contact.html','Contact page')+row('folder','css','Example style folder')+row('folder','images','Example image folder')+'<div class="more">Keep the folder names you used locally.</div>')+'</div></figure>'
 def movie(file,title,duration,steps):
     jumps=''.join(f'<button type="button" data-time="{t}">{t//60}:{t%60:02} · {s}</button>' for t,s in steps)
     return f"""<details class="watch"><summary>▶　{title} · {duration}</summary>

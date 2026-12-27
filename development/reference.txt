@@ -32,54 +32,45 @@ For Lesson 11, label the repository and live website links separately. Open both
 [] Submit only the evidence requested by the matching assignment. Check the filename or links and the submission confirmation. Follow your instructor’s policy for revisions.
 ---
 local-remote
-In Lesson 11 you’ll work with three views of your portfolio. Select one sentence on your home page and track it through each step.
-## Follow a change
-@flow
-[] Save in Dreamweaver. Refresh the local preview to check your edit.
-[] Review Changes in GitHub Desktop. Enter a short summary and commit. Check History for the new version on your computer.
-[] Select Push origin. Use Repository → View on GitHub to check the updated file.
-[] After Pages finishes publishing, open the live URL in a private browser window. Check the same sentence there.
-? Why is my edit on GitHub but missing from the website? | Confirm the commit reached the publishing branch. Check the deployment under Actions, wait for it to finish and refresh the published page.
-## Working on two computers
-[] On the first computer, save, commit and push the changes you want to carry over. Check the latest commit on GitHub before leaving.
-[] On a second computer, clone the existing portfolio repository once in GitHub Desktop. Point the Portfolio site in Dreamweaver to that local copy. If it is already cloned, select it and use Fetch origin, then Pull origin if offered, before editing.
-? I saved a change but Desktop shows no changes. | Use Show in Finder or Show in Explorer to locate the repository. Compare that path with the Portfolio site’s Local Site Folder. You may still be editing the earlier project copy. Preserve your edits before switching folders.
-[Continue with publishing](#pages) or [return to Lesson 11](#lesson11).
+Use this guide after your first publication and whenever you revise the live portfolio. Keep the same repository and Pages settings.
+## Upload a revision
+For Lesson 11, improve one sentence in the introduction on project/index.html. For Phase 3, use the files you actually revised. The steps below use the home page as an example.
+[] In Dreamweaver, save your changes in Portfolio and preview them locally. Identify one visible detail to check online.
+[] In your browser, open the existing portfolio repository. On the Code tab, return to the top level where index.html appears. Choose Add file → Upload files and drag in your saved index.html.
+[] Review the filename. Enter a short description such as “Clarify the home page introduction,” then choose Commit changes on the publishing branch. This saves the uploaded version on GitHub.
+[] Check Actions for the latest Pages deployment. When it succeeds, refresh the live website in a private window. Find the change you previewed. The address stays the same.
+## When you change other files
+Upload each changed file to its matching folder. For example, if you edited project/css/layout.css, open css in the repository and upload layout.css there. Include new images in their matching folder. If you renamed a file, check every link to it and remove the obsolete online copy once you have verified the replacement.
+? Do I need to do this after every lesson? | Only when you want to update your published portfolio. Your textbook work and practice files stay on your computer.
 ---
 github
-Start here in Lesson 11. You’ll create one public repository for your original portfolio. A repository is a project folder with a history of saved changes. Your textbook exercises stay outside it.
-## 1. Prepare your account
-[] Sign in to [GitHub](https://github.com/) or create an account. Install and open [GitHub Desktop](https://desktop.github.com/).
-[] Choose Sign in to GitHub.com. Confirm your account in the browser, authorize Desktop if asked and return to the app. Review the name and email used for commits.
-## 2. Create a place for the portfolio
-[] In GitHub Desktop, choose File → New Repository. Use main as the initial branch for this project. If yours has a different name, choose that same branch wherever these steps say main. Use portfolio as the name and choose a parent folder outside project and dreamweaver_2022_cib. Select Initialize this repository with a README, then Create Repository.
-[] Choose Repository → Show in Finder or Show in Explorer. Desktop has already created the portfolio folder. Do not create another one inside it.
-[] Copy the contents of your tested Phase 2 project into portfolio. Include index.html, other pages, style sheets, scripts and permitted images. Keep private documents, ZIP files, the textbook and all hidden Git folders out. Check the demo form and replace placeholders before sharing.
+A repository is the space on GitHub where you’ll place the files for your website. Create it once for your portfolio. You can do this entire activity in your browser.
+## Create the repository
+[] Sign in to [GitHub](https://github.com/) or create an account. Choose the + menu and select New repository.
+[] Choose your own account as the owner. Name the repository portfolio. Select Public and add a README so that you start with a branch and a file. Choose Create repository.
+[] Copy the repository address from your browser. Save it as Repository. You’ll get the address for visitors in the next guide.
+## Upload the website
+[] In Finder or File Explorer, open project. Select the pages and folders the website needs, including index.html, style sheets, scripts and permitted images. Leave out the enclosing project folder, the ZIP, private drafts, source documents and all textbook materials.
+[] On the repository’s Code tab, choose Add file → Upload files. Drag the selected files and folders onto the page together so their internal paths stay intact.
+[] Check the list before you select Commit changes. A public repository exposes everything you upload, even files with no links to them. Dreamweaver’s cloaking settings do not filter browser uploads.
+[] Enter a short summary such as “Publish my portfolio.” If prompted, choose to commit directly to the default branch. Select Commit changes. This records the upload. The examples use main. If your branch has a different name, use that name in the next guide.
 @portfolio
-## 3. Point Dreamweaver to the new working copy
-[] In Site → Manage Sites, edit Portfolio. Change Local Site Folder to the new portfolio folder. Update its Default Images Folder if used. Save and preview index.html from this copy.
-[] Check links and images. From now on, edit only this copy. Keep the Phase 2 ZIP as your backup.
-## 4. Make the repository available
-[] In Desktop, check Current Branch. Review every file under Changes. Remove personal data, credentials and anything you lack permission to publish. Commit the approved files to main.
-[] Choose Publish repository. Check the account and name. For a public portfolio, clear Keep this code private and publish. If public sharing is a concern, arrange an alternative with your instructor before publishing.
-[] Choose Repository → View on GitHub. Verify that index.html appears at the top level. Keep this repository URL for submission.
-Continue to [Publishing with GitHub Pages](#pages). Your repository URL shows the files. Your website will have its own address.
+? I see a project folder instead of index.html. | Open project on your computer and upload its contents at the top of the repository. Verify the pages and their assets before removing any duplicate folder online.
+? My upload is too large. | Upload up to 100 files at a time, keeping each file at or below 25 MiB. For a large image, export a smaller web copy and check it locally before uploading.
+[GitHub’s browser upload guide](https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository)
 ---
 pages
-Use the [portfolio repository](#github) created for Lesson 11. A web host makes your published files available at a web address. GitHub Pages hosts your HTML, CSS and browser scripts. You can skip Dreamweaver’s FTP settings for this activity.
-## Publish the home page
-[] Open the portfolio repository on GitHub.com. Check that index.html is in the top folder of main.
-[] Open Settings → Pages. Under Build and deployment, choose Deploy from a branch. Choose main and / (root), then Save.
-[] Check the deployment under Actions. Once it succeeds, return to Settings → Pages and select Visit site. Copy the full address.
-## What a visitor sees
-Imagine sending a friend the address of your About page. Their browser requests about.html from GitHub Pages, then requests the style sheets and images linked by that page. Pages serves the last published version. Your friend can open it even when your computer is off.
-? My friend sees a list of files. What did I send? | The repository address. Use Visit site and share the website address below. A browser cannot open a file path on your computer from someone else’s device.
-## Verify the two addresses
-- Repository example · https://github.com/USERNAME/portfolio
-- Live website example · https://USERNAME.github.io/portfolio/
-[] In a private browser window, open the live URL. Test the navigation, images and formatting on another page.
-[] Close this guide and make the update in Lesson 11. For later changes, use [Save, commit and push](#local-remote).
-? My home page is missing. | Check the exact name index.html and the selected branch. If the file sits inside a second project folder, move its contents to the published root, check the links and commit and push the correction.
+The repository now holds a copy of your files. Choose which copy GitHub Pages should publish. You only need to set this up once.
+## Turn on hosting
+[] In your portfolio repository, open Settings → Pages. Under Build and deployment, set Source to Deploy from a branch.
+[] Select the branch containing your pages, usually main. Choose / (root), which means the top level where index.html appears. Select Save.
+[] Open Actions and look for the Pages deployment. When it succeeds, return to Settings → Pages and select Visit site. Copy that address as Live Website.
+## Compare your two addresses
+- Repository · https://github.com/USERNAME/portfolio
+- Live Website · https://USERNAME.github.io/portfolio/
+These are examples. Use the actual links from your account. A visitor’s browser requests your pages, styles and images from GitHub Pages. Visitors can open the site even when your computer is off.
+? My friend sees a list of files. What did I send? | You shared the repository. Copy the address from Visit site and test it in a private window.
+? My site displays the README. | Check that index.html is spelled exactly that way and sits at the top of the selected branch. Confirm Pages uses / (root).
 [GitHub Pages documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site)
 ---
 ai
@@ -98,7 +89,7 @@ troubleshooting
 ## I reopened a page and my changes disappeared
 Check the site name in Files, then open the page from that site. Two lessons may contain a page with the same name. Compare the folder paths before replacing anything.
 ## The file appears locally but is missing online
-Check that the file is inside the correct site folder. Look for it in GitHub Desktop, in the latest commit on GitHub and in the publishing source. Identify the first place where it is missing.
+For the portfolio only, compare the file path under project with the same path on GitHub. Check that you uploaded the saved file to the publishing branch. If the file is there, check the latest Pages deployment under Actions.
 ## The live site returns 404
 Use Visit site to confirm the address. Check deployment status, branch, source folder and the exact spelling of index.html. Follow [the publishing guide](#pages).
 ## An image or style is missing

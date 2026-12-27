@@ -150,26 +150,37 @@ Submit LastName_FirstName_L10.zip containing lesson10. Include all linked pages 
 @guide workspace
 ---
 lesson11
+Your portfolio opens on your computer. What address could you send to someone who has never used your computer? In this lesson, you’ll use GitHub Pages to publish your portfolio, then make one change and verify that a visitor can see it.
 ## Before You Begin
-[] Select lesson11 in Files. If it is missing, [define the site](#site) using dreamweaver_2022_cib/lesson11/.
-Use the textbook files locally for the link exercise. If you are working independently without a portfolio, use your own four-page practice site for publication. For publication, prepare your own [Phase 2 portfolio](#implementation) and keep a backup of your submitted ZIP.
+You’ll use two sites in Dreamweaver. Check the name in the Files panel each time you switch.
+- lesson11 · Use the book’s files for the link exercise on your computer. Keep all twelve lesson folders private.
+- Portfolio · Use your current four-page website from [Phase 2](#implementation), including your latest improvements. Its Local Site Folder stays set to project. Keep your submitted ZIP as a backup.
+If you’re studying independently, use a small website you created and have permission to publish.
 ## Textbook Instructions
-Read about local and remote sites, testing servers and cloaking. Complete the sitewide link review locally. Skip the server configuration and file transfer exercises, including FTP and Local/Network. Use the following publishing activity instead.
-! Before publishing, remove private details and check your rights to each file. If public sharing is a concern, agree on an alternative with your instructor first.
-[] Create one portfolio repository and publish only your approved files to GitHub. Your website goes live in the next step.
+### What to do in the book
+- Read about local and remote sites, testing servers and cloaking. A local site is the copy on your computer. A web host serves the published copy to visitors.
+- Skip the steps for setting up remote and testing servers, connecting by FTP or Local/Network and transferring files through Dreamweaver. GitHub Pages provides the hosting for this exercise.
+[] Select lesson11 in Files. If needed, [define the site](#site) using dreamweaver_2022_cib/lesson11/. Complete the book’s sitewide link check and correct outdated links locally.
+### Switch to your portfolio
+[] Close the textbook pages. Select Portfolio in Files and open index.html from project. Preview the page and follow a link. Confirm that you see your own work.
+! Your portfolio files will be public. Remove private details, replace placeholders and check your permission to use each asset. If you cannot publish publicly, agree on an alternative with your instructor before uploading.
+### Publish with GitHub Pages
+Keep editing in Dreamweaver. Use GitHub.com in a browser to upload the files you want to share. GitHub Pages turns those files into the website your visitors open. You can leave your Dreamweaver site settings as they are.
+@flow
+Open the next three Unpacked guides in order. Complete the steps inside it, then check the result before continuing.
 @guide github
-[] Turn on GitHub Pages. Open the live home page and navigate to a second page.
+[] I can see index.html at the top of my portfolio repository alongside my other pages and folders.
 @guide pages
-[] Change one sentence in your portfolio in Dreamweaver. [Save, commit and push](#local-remote), then verify the new sentence on the live site.
+[] I opened the live website in a private browser window and followed a link to another page.
 @guide local-remote
-! Keep the entire dreamweaver_2022_cib folder out of the public repository. There is no need to purchase hosting or enter server credentials in Dreamweaver.
+[] I changed one sentence on my home page and verified the new wording at the same live address.
 ## Check Your Work
-[] Confirm the portfolio home page opens in a private browser window without a sign-in.
-[] Check navigation, images and styles on the published pages. Verify the revised sentence appears.
-[] Explain how the files reached the host. If an update breaks a link, restore the correct path in the working copy, commit and push the repair, then retest the live page.
+[] Open the repository and website in separate tabs while signed out. One shows the files. The other shows the finished pages.
+[] Follow the menu to every page and back. Check the images, styles and links. If something breaks, fix the local copy, upload the corrected files and repeat the test.
+? Why does my local preview show the new sentence while my friend sees the old one? | Saving updates the file on your computer. Look for the sentence in index.html on GitHub. If it is missing, upload the saved file. If it is there, check the latest Pages deployment under Actions and refresh the live page once it succeeds.
 @guide troubleshooting
 ## What to Submit
-Submit two labeled links, Repository and Live Website. Add one sentence describing a link you checked and the update you verified. Keep the same portfolio for Phase 3.
+Submit two labeled links, Repository and Live Website, plus one sentence describing a link you tested and the change you verified. Keep these same addresses for Phase 3. Leave the lesson11 folder on your computer.
 @guide workspace
 ---
 lesson12
@@ -182,7 +193,7 @@ Follow the mobile design exercises. If the book directs you to Adobe Edge Web Fo
 ## Frameworks and interaction
 Bootstrap supplies front-end layout and interface components. Server-side web frameworks such as Django and Express can receive requests, validate data and return responses. Which tool could arrange a contact form on a phone? Which could process a message? GitHub Pages runs the static site only.
 Keep the Bootstrap files supplied with your lesson. If the built-in preview differs, open the saved page in a browser and resize the window.
-[] On a local copy of your Showcase page outside the public repository, add the expandable section below. Test the color transition with a mouse and keyboard, then check that the content remains usable with reduced motion. Keep practice files outside the lesson ZIP.
+[] On a separate practice copy of your Showcase page outside project, add the expandable section below. Test the color transition with a mouse and keyboard, then check that the content remains usable with reduced motion. Keep practice files outside the lesson ZIP.
 @unpack interactive
 ## Check Your Work
 [] Compare phone, tablet and desktop widths. Check readable text and navigation with no unintended horizontal scrolling.
