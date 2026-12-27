@@ -5,13 +5,22 @@ Use the Standard workspace. Find the images folder and open the example page nam
 ## Textbook Instructions
 Follow the book’s workspace tour. If the overview mentions Extract, skip that tool. Its replacement is covered in [Lesson 6](#lesson6). You do not need to learn HTML to explore the views.
 @unpack workspace-or-page
-## Check Your Work
-[] Switch between Code, Live and Split. Confirm the filename on the tab stays the same.
-[] Use Dreamweaver Help to look up Split view. Point to a place where seeing the page helps and one where seeing its code helps. Explain one limitation of Live View by comparing it with a browser.
-[] Reopen the example from the saved site. Check that the same page opens in Live View and in your browser.
-[] Bring back a hidden panel and reselect the workspace layout you saved.
 ## What to Submit
-Complete the Lesson 1 self-report quiz in your course site. Use Check Your Work to report whether you can switch views and restore your workspace. Keep your practice files for review.
+Complete the Lesson 1 self-report quiz in your course site. Use the checklist below to report what you can explain, what you did and what you verified. Keep your practice files for review.
+## Lesson Completion Checklist
+Check only what you can explain, do or verify. Your checkmarks clear when you leave this page. Record your answers in the course quiz.
+### What You Should Know
+[] I can explain why switching views does not change the file I am editing.
+[] I can tell when to use Code, Live or Split view and describe one limitation of Live view.
+### What You Should Be Able to Do
+[] I used Dreamweaver Help to find Split view and switched among all three views.
+[] I located an element with the DOM panel and inspected its properties.
+[] I arranged panels, saved a workspace and restored a hidden panel.
+[] I assigned a Save All shortcut in a copy of the default shortcut set.
+### Check Your Work
+[] I checked that the filename stayed the same as I switched views.
+[] I reopened the example from lesson01 and compared Live view with the same page in a browser.
+[] I restored my saved workspace and verified the panel layout.
 ---
 lesson2
 ## Before You Begin
@@ -19,12 +28,22 @@ lesson2
 The supplied folder contains a note instead of a starter page. Create the HTML document as directed in the book and save it inside lesson02.
 ## Textbook Instructions
 Follow the HTML exercises in order. Use the filenames in the book. If your editor adds a second extension, correct it before continuing.
-## Check Your Work
-[] Open your saved page in a browser. Compare the browser tab title with the heading on the page.
-[] Check that the main heading describes the page and that nested tags close from the inside out. Read the headings alone. Would they help someone find a section?
-[] Check that your own text appears after closing and reopening the file.
 ## What to Submit
-Complete the Lesson 2 self-report quiz in your course site. Use Check Your Work to report whether you can open your own HTML page and explain its headings. Keep your practice files for review.
+Complete the Lesson 2 self-report quiz in your course site. Use the checklist below to report what you can explain, what you did and what you verified. Keep your practice files for review.
+## Lesson Completion Checklist
+Check only what you can explain, do or verify. Your checkmarks clear when you leave this page. Record your answers in the course quiz.
+### What You Should Know
+[] I can explain how the head and body serve different purposes.
+[] I can explain why a browser tab title and a visible heading can differ.
+[] I can choose a semantic element that describes a section of content.
+### What You Should Be Able to Do
+[] I created an HTML page in lesson02 with my own text and a descriptive main heading.
+[] I identified a tag, an attribute and its value in my markup.
+[] I used a character reference to display a special character.
+### Check Your Work
+[] I reopened the saved page in a browser and compared the tab title with the main heading.
+[] I checked that nested tags close in the correct order.
+[] I read the headings alone to see whether they guide readers to the right section.
 ---
 lesson3
 ## Before You Begin
@@ -33,12 +52,23 @@ Start with the practice files in this lesson. Use the supplied finished example 
 ## Textbook Instructions
 Follow the CSS exercises. When the book asks you to attach a style sheet, check that it belongs to this lesson. If a rule changes the wrong element, try the example below.
 @guide selectors
-## Check Your Work
-[] In a practice copy, give the same paragraph two color rules with identical selectors. Predict which color wins, then switch their order. With equal priority and specificity, the later declaration wins. Explain what changed.
-[] Compare a styled element with the example and identify the rule that controls it.
-[] Save both the page and its style sheet. Reopen the page to confirm the styles still load.
+In a practice copy, give the same paragraph two color rules with identical selectors. Predict which color wins, then switch their order. With equal priority and specificity, the later declaration wins. Explain what changed.
 ## What to Submit
-Complete the Lesson 3 self-report quiz in your course site. Use Check Your Work to report whether you can identify the rule that styles an element. Keep your practice files for review.
+Complete the Lesson 3 self-report quiz in your course site. Use the checklist below to report what you can explain, what you did and what you verified. Keep your practice files for review.
+## Lesson Completion Checklist
+Check only what you can explain, do or verify. Your checkmarks clear when you leave this page. Record your answers in the course quiz.
+### What You Should Know
+[] I can explain how content, padding, borders and margins affect spacing.
+[] I can distinguish inheritance from a rule applied directly to an element.
+[] I can explain how specificity and source order affect competing declarations.
+### What You Should Be Able to Do
+[] I compared browser defaults with styles supplied by the page author.
+[] I matched an element, class and ID selector to the HTML each one targets.
+[] I changed a property in a practice copy and identified the rule controlling the result.
+### Check Your Work
+[] I reversed two equally specific color rules in the same style sheet and explained which color won.
+[] I reopened my saved practice page and confirmed that its linked styles loaded.
+[] I left the original files unchanged where the book asked me to discard edits.
 ---
 lesson4
 ## Before You Begin
@@ -46,13 +76,23 @@ lesson4
 Locate Sass/_base.scss and images/favcity-logo.jpg. The book has you create myfirstpage.html.
 ## Textbook Instructions
 Follow the coding exercises. In the preprocessor section, select the Sass folder inside lesson04. Check the CSS output location in this site’s settings if the page does not pick up the new styles.
-## Check Your Work
-[] In Split view, check a pair of opening and closing tags. Resolve any code errors, then confirm the result in your browser.
-[] Open myfirstpage.html and check the image and navigation.
-[] Confirm the Sass source favorite-styles.scss and generated favorite-styles.css are present. Check that the page links to the generated CSS.
 ## What to Submit
-Complete the Lesson 4 self-report quiz in your course site. Use Check Your Work to report whether you can find your HTML page, Sass source and generated CSS. Keep your practice files for review.
+Complete the Lesson 4 self-report quiz in your course site. Use the checklist below to report what you can explain, what you did and what you verified. Keep your practice files for review.
 If you are building a portfolio, begin [Phase 1](#proposal) after this exercise.
+## Lesson Completion Checklist
+Check only what you can explain, do or verify. Your checkmarks clear when you leave this page. Record your answers in the course quiz.
+### What You Should Know
+[] I can explain how a browser uses generated CSS and why I edit the SCSS source.
+[] I can explain how a missing closing tag can affect the page structure.
+### What You Should Be Able to Do
+[] I created myfirstpage.html using code hints and expanded an Emmet abbreviation.
+[] I edited repeated text with multiple cursors and added a code comment.
+[] I collapsed and expanded code and compared related files in Split Code view.
+[] I imported _base.scss into favorite-styles.scss and compiled the style sheet.
+### Check Your Work
+[] I matched opening and closing tags in Split view and resolved any reported errors.
+[] I located both favorite-styles.scss and favorite-styles.css and checked that the page links to the CSS file.
+[] I reopened myfirstpage.html in a browser and checked the image and navigation.
 ---
 lesson5
 ## Before You Begin
@@ -60,12 +100,22 @@ lesson5
 Find the desktop, tablet and phone mockups. Use the HTML previews to compare them.
 ## Textbook Instructions
 Follow the planning and wireframe activities. Choose one visitor task and trace how the design supports it at two screen sizes. If you completed Phase 1, compare your sketch with one site you researched. Explain what you would keep or change and why.
-## Check Your Work
-[] Label the main parts of your sketch or wireframe.
-[] Point to one design choice that changes on a smaller screen and explain why it helps the visitor.
 ## What to Submit
+Complete the Lesson 5 self-report quiz in your course site. Use the checklist below to report what you can explain, what you did and what you verified.
 Submit LastName_FirstName_L05.pdf with your sketch or wireframe and a short explanation of the design choice. You can insert a clear photo of a hand sketch into the PDF.
 @guide workspace
+## Lesson Completion Checklist
+Check only what you can explain, do or verify. Your checkmarks clear when you leave this page. Record your answers in the course quiz.
+### What You Should Know
+[] I can explain how the audience and purpose of a site influence its layout.
+[] I can distinguish a thumbnail sketch, a wireframe and a detailed mockup.
+### What You Should Be Able to Do
+[] I traced one visitor task through the desktop, tablet and phone designs.
+[] I labeled the main regions of my sketch or wireframe.
+[] I explained how one layout change at a smaller width helps a visitor complete the task.
+### Check Your Work
+[] I checked that someone can follow the task from my labeled sketch.
+[] I opened the PDF and confirmed that both the sketch and my explanation are readable.
 ---
 lesson6
 ## Before You Begin
@@ -76,13 +126,24 @@ Follow the layout exercises. At each step that uses the retired Extract panel, u
 @unpack extract
 Use the styling reference below to compare colors, spacing and text effects as you work. Review [how to read selectors](#selectors) if you are unsure which element a rule affects.
 @guide city-style
-## Check Your Work
-[] Compare the page with the mockup in a browser. Look for the logo, heading, navigation and main content.
-[] Check the title type, button gradient and logo against the PSD.
-[] Confirm the saved layout still works when you reopen the page.
 ## What to Submit
+Complete the Lesson 6 self-report quiz in your course site. Use the checklist below to report what you can explain, what you did and what you verified.
 Submit LastName_FirstName_L06.zip containing lesson06. Include the layout you built, its style sheets and the exported images it uses. Keep the original PSD in your working folder. If upload size is a problem, ask your instructor before omitting source files.
 @guide workspace
+## Lesson Completion Checklist
+Check only what you can explain, do or verify. Your checkmarks clear when you leave this page. Record your answers in the course quiz.
+### What You Should Know
+[] I can explain how Bootstrap rows and columns organize a layout.
+[] I can explain why a Bootstrap rule might override my custom style.
+### What You Should Be Able to Do
+[] I saved mylayout.html in lesson06 and linked favorite-styles.css.
+[] I used the Photoshop alternative to obtain design values and export images from the mockup.
+[] I edited the navigation, removed unused elements and built the required Bootstrap sections.
+[] I styled the header, buttons and footer in my own style sheet.
+### Check Your Work
+[] I compared the logo, heading type and button gradient with the PSD.
+[] I reopened the page in a browser and checked the navigation, main content and background images.
+[] I extracted my ZIP elsewhere and confirmed that the layout and assets still load.
 ---
 lesson7
 ## Before You Begin
@@ -91,13 +152,25 @@ Find mylayout.html and favorite-styles.css in this lesson’s folder.
 ## Textbook Instructions
 Follow the template exercises. Check the active site before saving a template or applying changes to several pages.
 @guide lesson-templates
-## Check Your Work
-[] Find the .dwt file in lesson07/Templates.
-[] Open a page you created from the template. Identify a locked area and an editable region. After a shared update, verify the page reflects the change and still has its own content.
 ## What to Submit
+Complete the Lesson 7 self-report quiz in your course site. Use the checklist below to report what you can explain, what you did and what you verified.
 Submit LastName_FirstName_L07.zip containing lesson07. Include the template, a page made from it and the supporting styles and images. Keep their relative locations intact.
 @guide workspace
 If you are building a portfolio, continue to [Phase 2](#implementation). Keep the draft on your computer.
+## Lesson Completion Checklist
+Check only what you can explain, do or verify. Your checkmarks clear when you leave this page. Record your answers in the course quiz.
+### What You Should Know
+[] I can explain which areas a template controls and which a child page can change.
+[] I can explain why template files and child pages belong in different folders.
+### What You Should Be Able to Do
+[] I corrected the structure and metadata of mylayout.html before creating the template.
+[] I created MainContent and an optional editable region in Templates/favorite-temp.dwt.
+[] I created about-us.html outside Templates and added page-specific content.
+[] I reviewed the update list and applied a shared change only to pages in lesson07.
+### Check Your Work
+[] I identified a locked area and an editable region on the child page.
+[] I confirmed that the shared change appeared while the page kept its own content.
+[] I extracted the ZIP and checked that the template, child page and assets kept their relative locations.
 ---
 lesson8
 ## Before You Begin
@@ -106,13 +179,24 @@ Use the supplied lesson08/Templates folder. Leave the template from Lesson 7 in 
 @guide lesson-templates
 ## Textbook Instructions
 Follow the text, list and table exercises. Use the resources in this lesson and keep the finished examples separate from your own pages.
-## Check Your Work
-[] Choose Tools → Spell Check on each open page in turn. Correct a misspelling and check names before accepting suggestions. If needed, try a deliberate typo on a practice copy.
-[] Check heading levels and list order in the saved pages.
-[] Give the table a descriptive caption. Read one row of your table across and check that the column headings describe its values.
 ## What to Submit
+Complete the Lesson 8 self-report quiz in your course site. Use the checklist below to report what you can explain, what you did and what you verified.
 Submit LastName_FirstName_L08.zip containing lesson08. Include the pages demonstrating your text, lists and table, together with the template and supporting files.
 @guide workspace
+## Lesson Completion Checklist
+Check only what you can explain, do or verify. Your checkmarks clear when you leave this page. Record your answers in the course quiz.
+### What You Should Know
+[] I can explain when a list or a table communicates information more clearly than a paragraph.
+[] I can explain how captions and column headings help readers understand data.
+### What You Should Be Able to Do
+[] I formatted the tour text in tours.html and organized the lists in cruises.html.
+[] I used a consistent list structure for the entries in contact-us.html.
+[] I added the festival table and imported seminars.csv into a second table in events.html.
+[] I added descriptive table captions and reviewed changes made with Find and Replace.
+### Check Your Work
+[] I checked heading levels and list order and ran Spell Check on each page, reviewing names individually.
+[] I read a row across each table and matched its values to the column headings.
+[] I opened the pages from an extracted ZIP and checked both tables and their styles.
 ---
 lesson9
 ## Before You Begin
@@ -121,15 +205,28 @@ Use the starting pages and images from this lesson. Check the Default Images Fol
 ## Textbook Instructions
 Follow the image exercises. When deciding what to write for an image description, consider what someone would miss without the picture.
 @unpack accessibility
-## Check Your Work
-[] Compare two browser widths. Check for missing or distorted images and explain what one image contributes.
 ## Practice with media
 Use a separate local practice page with media you have permission to use. Add audio, a captioned video and another embedded object with a fallback link. Test the controls with the keyboard. Continue the social link exercise in Lesson 10. Keep this practice separate from the textbook ZIP.
 @unpack media
-[] Inspect one meaningful image for useful alternative text. Check that decorative images have empty alternative text.
 ## What to Submit
+Complete the Lesson 9 self-report quiz in your course site. Use the checklist below to report what you can explain, what you did and what you verified.
 Submit LastName_FirstName_L09.zip containing lesson09. Include your edited pages, the images they display and their supporting files.
 @guide workspace
+## Lesson Completion Checklist
+Check only what you can explain, do or verify. Your checkmarks clear when you leave this page. Record your answers in the course quiz.
+### What You Should Know
+[] I can explain how image dimensions differ from file size.
+[] I can explain when an image needs descriptive alternative text and when it needs empty alternative text.
+### What You Should Be Able to Do
+[] I prepared staff photos for contact-us.html and placed images in about-us.html and events.html.
+[] I updated image placeholders in the template and checked its child pages.
+[] I added slides and captions to the carousel and completed the image placements in tours.html and cruises.html.
+[] I added audio, captioned video and an embedded object with a fallback link on a separate practice page.
+### Check Your Work
+[] I compared two browser widths, checked for distortion and tested the carousel controls.
+[] I checked the alternative text of meaningful and decorative images.
+[] I tested the practice media controls with the keyboard.
+[] I verified the images in the extracted ZIP and kept the practice page separate.
 ---
 lesson10
 ## Before You Begin
@@ -140,14 +237,26 @@ Follow the navigation exercises. Check the destination before applying a templat
 @guide lesson-templates
 Use this example to compare a mouse hover with keyboard focus.
 @guide link-states
-## Check Your Work
-[] On a practice copy, test a relative link to another page, an external web address, an in-page link to a heading with an id and an email link. Check the email address without sending a message.
-[] Add a descriptive link to an organization’s public social profile on your [practice page](#media). Test it signed out. You do not need a personal account.
-[] Start at one page, visit each main destination, then return using the site navigation.
-[] Tab through the links and press Enter to test the focused link. Check the actual destination.
+On a practice copy, test a relative link to another page, an external web address, an in-page link to a heading with an id and an email link. Check the email address without sending a message.
+Add a descriptive link to an organization’s public social profile on your [practice page](#media). Test it signed out. You do not need a personal account.
 ## What to Submit
+Complete the Lesson 10 self-report quiz in your course site. Use the checklist below to report what you can explain, what you did and what you verified.
 Submit LastName_FirstName_L10.zip containing lesson10. Include all linked pages and the template, styles and assets needed to test the navigation.
 @guide workspace
+## Lesson Completion Checklist
+Check only what you can explain, do or verify. Your checkmarks clear when you leave this page. Record your answers in the course quiz.
+### What You Should Know
+[] I can distinguish a relative path, an external URL and a fragment identifier.
+[] I can explain why a keyboard user needs a visible focus indicator.
+### What You Should Be Able to Do
+[] I updated internal menu links in the template and applied them to the child pages.
+[] I added external, email, telephone and image links.
+[] I linked Festivals and Seminars to their tables in events.html.
+[] I added a descriptive link to a public organization profile on my separate practice page.
+### Check Your Work
+[] I followed the menu to each destination and back in the extracted site.
+[] I used Tab to locate the focus outline and Enter to verify the destination.
+[] I checked the email address without sending a message and tested the social link while signed out.
 ---
 lesson11
 In [Phase 2 of the Term Project](#implementation), you built a four-page website to introduce yourself, showcase your work and give visitors a way to contact you. That website is your portfolio. You’ve previewed it on your computer. How can you share it with someone else?
@@ -175,14 +284,27 @@ Open the next three Unpacked guides in order. After each guide, check the result
 [] I opened the live website in a private browser window and followed a link to another page.
 @guide local-remote
 [] I changed one sentence on my home page and verified the new wording at the same live address.
-## Check Your Work
-[] Open the repository and website in separate tabs while signed out. One shows the files. The other shows the finished pages.
-[] Follow the menu to every page and back. Check the images, styles and links. If something breaks, fix the local copy, upload the corrected files and repeat the test.
 ? Why does my local preview show the new sentence while my friend sees the old one? | Saving updates the file on your computer. Look for the sentence in index.html on GitHub. If it is missing, upload the saved file. If it is there, check the latest Pages deployment under Actions and refresh the live page once it succeeds.
 @guide troubleshooting
 ## What to Submit
+Complete the Lesson 11 self-report quiz in your course site. Use the checklist below to report what you can explain, what you did and what you verified.
 Submit two labeled links, Repository and Live Website, plus one sentence describing a link you tested and the change you verified. Keep these same addresses for Phase 3. Leave the lesson11 folder on your computer.
 @guide workspace
+## Lesson Completion Checklist
+Check only what you can explain, do or verify. Your checkmarks clear when you leave this page. Record your answers in the course quiz.
+### What You Should Know
+[] I can distinguish my local files, the GitHub repository and the live website.
+[] I can explain why a local edit may not appear online until a new deployment finishes.
+### What You Should Be Able to Do
+[] I checked links in lesson11 locally and switched to my own Portfolio site.
+[] I reviewed permissions and removed private content before uploading my portfolio files.
+[] I placed index.html at the repository root and published the portfolio with GitHub Pages.
+[] I edited one sentence locally, uploaded the revision and checked the deployment.
+### Check Your Work
+[] I opened the repository and live site in separate tabs while signed out.
+[] I followed the menu to every page and back and checked styles and images.
+[] I verified the revised sentence at the same live address.
+[] I labeled both URLs and described a link I tested and the change I verified.
 ---
 lesson12
 ## Before You Begin
@@ -196,9 +318,22 @@ Bootstrap supplies front-end layout and interface components. Server-side web fr
 Keep the Bootstrap files supplied with your lesson. If the built-in preview differs, open the saved page in a browser and resize the window.
 [] On a separate practice copy of your Showcase page outside project, add the expandable section below. Test the color transition with a mouse and keyboard, then check that the content remains usable with reduced motion. Keep practice files outside the lesson ZIP.
 @unpack interactive
-## Check Your Work
-[] Compare phone, tablet and desktop widths. Check readable text and navigation with no unintended horizontal scrolling.
-[] Reopen the saved page in a browser. Verify the styles and images still load.
 ## What to Submit
+Complete the Lesson 12 self-report quiz in your course site. Use the checklist below to report what you can explain, what you did and what you verified.
 Submit LastName_FirstName_L12.zip containing lesson12. Include your responsive pages, style sheets and supporting files. Apply what you learned to your separate portfolio for [Phase 3](#launch).
 @guide workspace
+## Lesson Completion Checklist
+Check only what you can explain, do or verify. Your checkmarks clear when you leave this page. Record your answers in the course quiz.
+### What You Should Know
+[] I can explain how a breakpoint changes a page layout.
+[] I can distinguish Bootstrap’s layout tools from a server framework that processes a request.
+### What You Should Be Able to Do
+[] I used the Visual Media Query bar and added a custom media query to favorite-styles.css.
+[] I used the font alternative and checked the fallback font.
+[] I adjusted Bootstrap alignment and template structure and updated the child pages.
+[] I made the tables in events.html usable at narrow widths.
+[] I tested the expandable section on a separate Showcase practice copy with a mouse, keyboard and reduced motion.
+### Check Your Work
+[] I compared phone, tablet and desktop widths for readable text, usable navigation and unintended horizontal scrolling.
+[] I checked that all table columns remain accessible on a narrow screen.
+[] I reopened the extracted pages in a browser and verified that styles and images loaded without the separate practice files.
