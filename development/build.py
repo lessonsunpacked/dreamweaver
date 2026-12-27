@@ -205,7 +205,7 @@ function resetPractice(){
 addEventListener('pageshow',resetPractice);
 function openPage(){
     const id=location.hash.slice(1);
-    const target=document.getElementById(({part3:'part0',toc:'part0'})[id]||id);
+    const target=document.getElementById(({part3:'part0',toc:'part0',templates:'lesson7'})[id]||id);
     const page=target?.closest('main > *') || document.getElementById('cover');
     if(page.classList.contains('inactive'))resetPractice();
     for(const el of pane.children)el.classList.toggle('inactive',el!==page);

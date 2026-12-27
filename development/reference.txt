@@ -74,6 +74,6 @@ Use Visit site to confirm the address. Check deployment status, branch, source f
 ## An image or style is missing
 Check capitalization. An HTML image path starts from the HTML file. A CSS background path starts from the style sheet. Check the browser’s Network panel for the requested file.
 ## A template update did nothing
-Confirm the page is attached to the intended template. Check whether the change belongs to an editable region. Review [Templates Across Lesson Folders](#templates).
+Confirm the page is attached to the intended template. Check whether the change belongs to an editable region. Review [Lesson 7 — Working with Templates](#lesson7).
 ## Still stuck?
 Search Dreamweaver Help for the command. Compare the instructions with your installed version. Report the lesson, step, expected result, actual result and what you tried. Remove personal details from screenshots.

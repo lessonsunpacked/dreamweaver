@@ -1,6 +1,5 @@
 workspace-or-page|workspace-or-page|Workspace or Web Page?
 extract|extract-panel-alternative|Extract Panel Alternative
-templates|managing-templates|Managing Templates Across Lesson Folders
 fonts|working-with-web-fonts|Working with Web Fonts
 forms|creating-web-forms|Creating and Processing Web Forms
 media|multimedia-and-social-media|Integrating Multimedia and Social Media

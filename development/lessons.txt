@@ -78,7 +78,6 @@ lesson7
 Find mylayout.html and favorite-styles.css in this lesson’s folder.
 ## Textbook Instructions
 Follow the template exercises. Check the active site before saving a template or applying changes to several pages.
-@unpack templates
 ## Check Your Work
 [] Find the .dwt file in lesson07/Templates.
 [] Open a page you created from the template. Identify the shared layout and the area you can edit.
