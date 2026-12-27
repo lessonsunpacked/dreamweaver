@@ -83,7 +83,9 @@ Suggested evidence in existing discussions, subject to instructor approval.
 
 ## Assessment reconciliation
 
-The Phase 1 CSV reviewed totals 100, including 10 for professionalism. Inspect the multiline Showcase rating in the LMS. The Phase 2 CSV also totals 100 but still awards 15 points for GitHub and organization. Replace the commit requirement with organized files and an extracted ZIP test when configuring the course. Clarify that the 10-point form criterion accepts labeled fields, validation and a clear demo notice. A real delivery endpoint requires separate approval. The companion’s Phase 3 weights total 100. Verify them against the active rubric before grading.
+The three [phase rubrics](development/rubrics/) are the current sources for the embedded tables. Each phase totals 100. The old evaluation bookmark leads to the overview.
+
+The previous Phase 1 CSV reviewed totals 100, including 10 for professionalism. Inspect the multiline Showcase rating in the LMS. The previous Phase 2 CSV also totals 100 but still awards 15 points for GitHub and organization. Replace the commit requirement with organized files and an extracted ZIP test when configuring the course. Clarify that the 10-point form criterion accepts labeled fields, validation and a clear demo notice. A real delivery endpoint requires separate approval. The companion’s Phase 3 weights total 100. Verify them against the active rubric before grading.
 
 ## Verification boundary
 
