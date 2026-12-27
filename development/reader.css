@@ -183,3 +183,22 @@ a.frame{display:block;color:inherit;text-decoration:none}
 @media(max-width:650px){.kids{margin-left:14px;padding-left:0}.tree{padding:7px}.line span{width:100%;padding-left:34px}.line b{font-size:12px;flex:1;min-width:0}.legend{gap:8px 14px}.extract{flex-direction:column;align-items:flex-start;padding-left:14px}.extract strong{transform:rotate(90deg);line-height:1}.map figcaption{font-size:16px}.map figcaption span{font-size:10px}.guide{padding-top:14px}.guide h1{font-size:1.8em}}
 
 .guide h2{scroll-margin-top:85px}.guide .map .node{border:none;background:white}.map summary{font-weight:400}.guide .map .line{min-width:0}.guide .map .line b{min-width:0}.guide h3{font-size:1.05em}
+
+.guide .rubric{width:100%;table-layout:fixed;border-collapse:collapse;font-size:15px;line-height:1.45;margin:1rem 0 2rem;text-align:left}
+.rubric caption{font-weight:bold;color:#590e43;text-align:left;padding:.5rem 0}
+.rubric :is(th,td){vertical-align:top;text-align:left;padding:.55rem;border:1px solid #ddc8d6;overflow-wrap:anywhere}
+.rubric thead th{background:#460b34;color:white}
+.rubric tbody th{background:#fbf1f6}
+.rubric b,.rubric th span{display:block;color:#801254;margin-bottom:.3rem}
+.rubric b span{display:none}
+.rubric tr{break-inside:avoid}
+@media screen and (max-width:1150px){
+.guide .rubric,.rubric tbody,.rubric tr,.rubric tbody th,.rubric td{display:block}
+.rubric thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.rubric tr{margin-bottom:1rem}
+.rubric tbody th{background:#460b34;color:white}
+.rubric th span{float:right;color:white;margin:0}
+.rubric td{border-top:0}
+.rubric b span{display:inline}
+}
+@media print{.guide .rubric{font-size:11px}.rubric :is(th,td){padding:4px}}

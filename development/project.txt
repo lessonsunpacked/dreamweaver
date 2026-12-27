@@ -25,39 +25,74 @@ Phase 1 is a plan. Phase 2 is a local draft with four working pages, links, two 
 @unpack forms
 ---
 proposal
-## Research three portfolios
+## Project Overview
+After Lesson 4, decide what visitors should learn about you. You will revisit these ideas in Lesson 5. No code is required.
+## Project Requirements
+Prepare research notes, a site plan and four rough wireframes for the [portfolio pages](#requirements).
+## Instructions
+### Research three portfolios
 For each site, include its URL, two screenshots, three design observations and two content observations. In four to six sentences, compare patterns and explain what you will adopt or avoid. Refer to specific evidence.
-## Write the site plan
-- Identify the audience, purpose, navigation labels and style. Pick three words for the tone, a color palette and type choices.
+### Write the site plan
+- Identify the audience, purpose, action you want visitors to take, navigation labels and style. Pick three words for the tone, a color palette and type choices.
 - Draft a Home headline and two or three introductory sentences. Write a five- to eight-sentence About bio and list four to six skills.
 - Plan three to six Showcase entries. Give each a title, a one- or two-sentence description and a media choice. Identify safe contact information and form fields.
-## Sketch and submit
+### Sketch the pages
 Create four labeled wireframes, one per page. A wireframe is a rough sketch of where things go. Draw boxes for the major areas on paper or on screen. You do not need code. Show navigation, headings, content blocks and media. Note how the layout will change on a phone. Compare with the [requirements](#requirements). Explain what you will build first, which assets you need, who will review the draft and how you will test changes.
+## Submission Checklist
+[] I included three URLs, six screenshots and a comparison supported by observations.
+[] My plan covers all four pages, navigation, visual style and how I will build and test the site.
+[] Each wireframe shows where content goes and how it will fit a phone.
+[] I opened my PDF and checked the filename and readability.
+## Evaluation Rubric
+@rubric1
+## What to Submit
 Combine research, plan and wireframes in one PDF. Save it as LastName_FirstName_Phase1.pdf. Follow any submission instructions from your instructor.
 ---
 implementation
-## Build the draft locally
+## Project Overview
+After Lesson 7, turn your plan into a working local site. You will publish it later in Lesson 11.
+## Project Requirements
+Build four linked pages with two external style sheets, three illustrated entries and a testable contact form. Review the [website requirements](#requirements) for details.
+## Instructions
 [] Create a folder named project beside the extracted textbook folder. In Dreamweaver, define a site named Portfolio and select project as its Local Site Folder.
 [] Use the [requirements](#requirements) to build index.html, about.html, showcase.html and contact.html. Connect all four pages and both style sheets.
 [] For the first draft, use the image technique from Lesson 4. In Code view, <a href="about.html">About</a> links to a page in the same folder. Repeat the navigation on all four pages.
 [] Add at least three entries with one relevant image each. Use descriptive text and check that each link opens its intended page.
 [] Add a labeled contact form. Test a missing required field and an invalid email. Explain where a real service would receive the data. A demo must prevent transmission and clearly state that nothing was sent.
 @unpack forms
-## Submit a working copy
-[] Preview each page in a browser. Check that the images and styles still load after extracting a test copy of the ZIP in another location.
-[] Submit LastName_FirstName_Phase2.zip containing project. Keep the working folder for [Lesson 11](#lesson11). You will publish it then. No GitHub account or commit history is needed for Phase 2.
-@guide workspace
+## Submission Checklist
+[] All four pages use the same navigation and link to both CSS files.
+[] Each entry includes a title, description, image and appropriate alternative text.
+[] I tested the form with fictitious data and explained what happens to the message.
+[] I compressed the project folder and extracted a copy in a different location.
+[] In the extracted copy, I opened index.html and checked every link, image and style sheet.
+## Evaluation Rubric
+@rubric2
+## What to Submit
+Submit LastName_FirstName_Phase2.zip containing project. Keep the working folder for [Lesson 11](#lesson11). You will publish it then. No GitHub account or commit history is needed for Phase 2.
 ---
 launch
-## Revise the published draft
+## Project Overview
+Publish your portfolio in Lesson 11. After Lesson 12, test the version a visitor will see and document your final changes.
+## Project Requirements
+Meet the [website requirements](#requirements) on all four pages. Include two unordered lists and two ordered lists across the site. Use only content you have permission to share.
+## Instructions
+### Revise the published draft
 If your site is not online yet, complete [Lesson 11](#lesson11) first. Review Phase 2 feedback against the [requirements](#requirements). Replace placeholders, proofread every page and verify image permissions. Finish the lists and verify the mobile layout after [Lesson 12](#lesson12). If you changed the design, explain which visitor need motivated the change.
-## Run a release test
+### Run a release test
 - On desktop and phone, navigate from Home to each entry and back. Check external links and image paths.
 - Repeat the [accessibility checks](#accessibility). Test form labels and errors with sample data. Confirm the page explains whether messages are delivered.
 - Record one issue, the change you made and the retest result. Commit and push to the same portfolio repository. Open the deployed site while signed out and repeat the affected test.
 If you include the [interactive component](#interactive) or [media practice](#media), retest them on your live site. These exercises do not add required portfolio pages.
 @guide ai
-## Prepare your submission
+## Submission Checklist
+[] I checked the live site on a phone and a desktop, including keyboard navigation and the contact form.
+[] I removed private information and verified permission to use each asset.
+[] I recorded evidence for all 14 items on the [final checklist](#checklist), including a fix and its retest result.
+[] I opened both URLs while signed out and confirmed that the latest version is available.
+## Evaluation Rubric
+@rubric3
+## What to Submit
 Provide the current repository URL, the live GitHub Pages URL and the completed [checklist](#checklist). Keep the published site available for grading.
 ---
 checklist
@@ -81,23 +116,3 @@ Live site URL ____________________________________
 [] Issue, change and retest result _____________________
 [] Live site tested while signed out ___________________
 Example — showcase.html, second project, “Design steps” ordered list.
----
-evaluation
-Use these suggested weights to review the [website requirements](#requirements). If you are taking a class, use the rubric your instructor provides. Each proposed phase totals 100 points.
-## Phase 1 · Proposal
-- 30 · Research evidence and synthesis
-- 35 · Site plan and content decisions
-- 25 · Four wireframes aligned with the plan
-- 10 · Professional presentation
-## Phase 2 · Implementation
-- 30 · Page structure and navigation
-- 25 · Layout and visual styling
-- 20 · Portfolio content
-- 10 · Contact information and form
-- 15 · File organization and working ZIP
-## Phase 3 · Launch
-- 25 · Design and layout
-- 25 · Complete and accurate content
-- 20 · Navigation, form validation, keyboard access and mobile behavior
-- 15 · Checklist with specific evidence and a retest result
-- 15 · Professional quality

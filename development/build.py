@@ -64,6 +64,33 @@ def unpack(key):
     <summary><svg aria-hidden="true" viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M5 10 16 5l11 5-11 5zM5 10l-4 5 11 5 4-5 4 5 11-5-4-5M5 17v7l11 5 11-5v-7M16 15v14"/></svg><span>Unpacked</span><b>{html.escape(title)}</b></summary>
     <div class="inside" aria-live="polite">{content}</div></details>'''
 
+import csv
+
+def rubric(n):
+    with (root/'rubrics'/f'phase-{n}.csv').open(encoding='utf-8', newline='') as f:
+        header,*rows = csv.reader(f)
+    levels = ['Exemplary','Proficient','Developing','No Evidence']
+    assert len(rows)==[10,5,5][n-1]
+    total = 0
+    out = ['<p>Choose one rating per criterion and add the points. If your instructor provides a different rubric, use that version.</p>',
+           f'<table class="rubric" role="table"><caption>Phase {n} · 100 points</caption><thead><tr>',
+           ''.join(f'<th scope="col">{v}</th>' for v in ['Criterion',*levels]),'</tr></thead><tbody>']
+    for row in rows:
+        assert len(row)==len(header)==16 and row[0]==f'Phase {n}' and row[4::3]==levels
+        scores=list(map(float,row[6::3]))
+        assert scores[0]>scores[1]>scores[2]>scores[3]==0 and all(row[5::3])
+        total += scores[0]
+        label=re.sub(r' [(]\d+[)]$', '',row[1])
+        out.append(f'<tr><th scope="row">{html.escape(label)}<span>{scores[0]:g} points</span></th>')
+        for name,pts,desc in zip(levels,scores,row[5::3],strict=True):
+            out.append(f'<td><b><span aria-hidden="true">{name} · </span>{pts:g} pts</b>{html.escape(desc)}</td>')
+        out.append('</tr>')
+    assert total==100
+    return ''.join(out)+'</tbody></table>'
+
+for n in (1,2,3):
+    blocks[f'@rubric{n}']=rubric(n)
+
 def format_body(lines):
     result = []
     listing = None
@@ -152,6 +179,10 @@ for i,(title,items) in zip([0,1,2,4],sections):
         pages += f'<article class="guide" tabindex="-1" id="{key}" data-page="{k+3+list(openers).index(i)}"><small>{title}</small><h1>{label}{item}</h1>{format_body(body)}{steps}</article>'
         k += 1
     side += '</ul></section>'
+for slug in ('proposal','implementation','launch'):
+    article=pages.split('id="'+slug+'"',1)[1].split('</article>',1)[0]
+    assert article.count('class="rubric"')==1
+    assert re.findall('<h2>(.*?)</h2>',article)==['Project Overview','Project Requirements','Instructions','Submission Checklist','Evaluation Rubric','What to Submit']
 assert placed == set(topics) | set(guides)
 script = """
 const panel=document.querySelector('.contents-panel'), small=matchMedia('(max-width:900px)');
@@ -220,7 +251,7 @@ function resetPractice(){
 addEventListener('pageshow',resetPractice);
 function openPage(){
     const id=location.hash.slice(1);
-    const target=document.getElementById(({part5:'how-to',part3:'part0',toc:'part0',templates:'lesson7'})[id]||id);
+    const target=document.getElementById(({part5:'how-to',part3:'part0',toc:'part0',evaluation:'overview',templates:'lesson7'})[id]||id);
     const page=target?.closest('main > *') || document.getElementById('cover');
     if(page.classList.contains('inactive'))resetPractice();
     for(const el of pane.children)el.classList.toggle('inactive',el!==page);
