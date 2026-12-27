@@ -97,6 +97,9 @@ for name in ['front','lessons','project','reference']:
 ids = [item[0] for item in entries]
 assert len(set(ids)) == len(entries) == sum(len(items) for _,items in sections)
 openers = {
+    0: ("Welcome", "welcome", "A textbook beside a notebook with a sketch of a web page.",
+        "If this is your first time opening Dreamweaver, you can start with a page that’s already built. The first lesson gives you a chance to look around, switch views, and see how the same page looks in different parts of the program.",
+        "Keep <i>Adobe Dreamweaver Classroom in a Book</i> open as you work. When you reach a new lesson, open the matching guide here. If your screen looks different from the book, look for an <strong>Unpacked</strong> note before you retrace your steps."),
     1: ("Before Lesson 1", "start", "A laptop displaying a folder beside two paper folders.",
         "When you open Dreamweaver for the first time, where do you find the page shown in the book? The page comes with the book’s lesson files. Once you download and unzip them, you’ll see a separate folder for each lesson.",
         "Here you’ll check that Dreamweaver opens and show it where to find <code>lesson01</code>. When the Files panel shows the contents of that folder, you’re ready to explore a page someone has already built."),
@@ -113,16 +116,13 @@ openers = {
 side = full = pages = ''
 k = 0
 for i,(title,items) in zip([0,1,2,4,5],sections):
-    heading = f'<span style="display:block;padding:4px 0">{title}</span>' if i in (0, 1, 2) else f'<a href="#part{i}">{title}</a>'
+    heading = f'<a href="#part{i}">{title}</a>'
     side += f'<section class="sidebar-unit"><h2>{heading}</h2><ul>'
-    if i in openers:
-        kicker,art,alt,first,second = openers[i]
-        full += f'<section id="contents-{i}"><h2><a style="font:inherit;color:inherit;text-underline-offset:4px" href="#part{i}">{title}</a></h2><ul>'
-        pages += (f'<article class="guide opener" tabindex="-1" id="part{i}"><small>{kicker}</small><h1>{title}</h1>'
-                  f'<figure style="margin:1.2em 0"><img src="{art}.webp" width="881" height="437" style="display:block;width:100%;height:auto" alt="{alt}"></figure>'
-                  f'<p>{first}</p><p>{second}</p><nav class="steps"><a href="#{ids[k-1]}">Previous</a><a href="#toc">Contents</a><a href="#{ids[k]}">Next</a></nav></article>')
-    else:
-        full += f'<section id="part{i}"><h2>{title}</h2><ul>'
+    kicker,art,alt,first,second = openers[i]
+    full += f'<section id="contents-{i}"><h2><a style="font:inherit;color:inherit;text-underline-offset:4px" href="#part{i}">{title}</a></h2><ul>'
+    pages += (f'<article class="guide opener" tabindex="-1" id="part{i}"><small>{kicker}</small><h1>{title}</h1>'
+              f'<figure style="margin:1.2em 0"><img src="{art}.webp" width="881" height="437" style="display:block;width:100%;height:auto" alt="{alt}"></figure>'
+              f'<p>{first}</p><p>{second}</p><nav class="steps"><a href="#{ids[k-1] if k else "toc"}">Previous</a><a href="#toc">Contents</a><a href="#{ids[k]}">Next</a></nav></article>')
     for j,item in enumerate(items,1):
         key,*body = entries[k]
         label = {2:f'Lesson {j} — ',}.get(i,'')
@@ -131,7 +131,7 @@ for i,(title,items) in zip([0,1,2,4,5],sections):
         full += link
         prev = ids[k-1] if k else 'toc'
         nxt = ids[k+1] if k+1<len(ids) else 'cover'
-        if j == 1 and i in openers:
+        if j == 1:
             prev = f'part{i}'
         if j == len(items):
             nxt = {0:'part1',1:'part2',2:'part4',4:'part5'}.get(i,nxt)
