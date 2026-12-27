@@ -81,6 +81,14 @@ Suggested evidence in existing discussions, subject to instructor approval.
 - Block 2 — Justify a design change using a sketch or template test. Explain a valid form submission and what would process the message.
 - Block 3 — Share a spelling correction, media and social link checks, a keyboard test of the widget and a maintenance retest. Explain the different jobs of a front-end and server-side framework. Use original examples and keep publisher files private.
 
+### Canvas Phase 3 submission form
+
+- [ ] Build the Final Project submission form in Canvas. Keep the [Companion checklist](https://lessonsunpacked.github.io/dreamweaver/#checklist) available for temporary self-review only.
+- [ ] Identify the student through Canvas and collect both the GitHub repository URL and the live GitHub Pages URL.
+- [ ] Match the 14 checks in the Companion, in order. Ask for a filename and section or a test result for each. For the retest, ask what went wrong, what changed and what happened after the fix.
+- [ ] Link the form from the Phase 3 assignment and attach the [100-point rubric](development/rubrics/phase-3.csv). Keep a single gradebook entry.
+- [ ] Test submission and resubmission in Student View. Verify that confirmations, links and evidence are visible, then check rubric scoring and the gradebook with a test submission.
+
 ## Assessment reconciliation
 
 The three [phase rubrics](development/rubrics/) are the current sources for the embedded tables. Each phase totals 100. The old evaluation bookmark leads to the overview.
@@ -91,7 +99,7 @@ The previous Phase 1 CSV reviewed totals 100, including 10 for professionalism. 
 
 Reviewed the previous syllabus, two rubric CSVs, the Extract and fonts notices, styling specifications, publisher sample, supplied textbook excerpts, companion source, 12 lessons, three phases and seven standalone Unpacked articles. The original inventory recorded a ZIP comparison. This review did not repeat that file audit. The detailed styling specifications describe a background logo while an older outline describes a foreground image. Check the export against the installed lesson files. Keep one visible logo.
 
-Before opening the class, verify the live assignment types, grading weights, dates and student access in Canvas. Confirm the Phase 3 rubric, file size limits, the two URLs plus checklist submission and an alternative for students who cannot publish publicly. Test account registration, actual lesson assets, Photoshop export, Sass generation, template propagation, Bootstrap preview, caption playback, a second push and mobile access on the teaching machines. No software-version compatibility sign-off is implied.
+Before opening the class, verify the live assignment types, grading weights, dates and student access in Canvas. Confirm the Phase 3 rubric, file size limits, the Canvas form submission and an alternative for students who cannot publish publicly. Test account registration, actual lesson assets, Photoshop export, Sass generation, template propagation, Bootstrap preview, caption playback, a second push and mobile access on the teaching machines. No software-version compatibility sign-off is implied.
 
 ## Maintenance references
 
