@@ -26,15 +26,21 @@ Find the lesson number in your book, then open the same number under Lesson Guid
 Start with [the software checklist](#materials), [download the files](#downloads) and [define your first site](#site). You’ll work on your computer until the publishing exercise in Lesson 11.
 ## Look for Unpacked
 Select the open-box symbol beside an Unpacked title to reveal an explanation, a practice activity or a replacement for a step that has changed. Select it again to collapse it. If a lesson asks you to use an alternative procedure, complete it before returning to the book.
-Unpacked topics load when you open them. You will need an internet connection to read them.
+Some Unpacked topics load when you open them. You will need an internet connection to read them.
 ## Check your work
 Check off actions as you complete them. Checkmarks are temporary. They clear when you leave the topic or reload the page. Open a question to compare your reasoning with the answer.
-## Use the other guides when you need them
-Reference Guides cover tasks such as setting up a site or publishing your work. The [Term Project](#overview) is a separate opportunity to apply the skills to your own portfolio. Keep the publisher’s practice files private.
+## Find help as you work
+Media, social links and interaction practice use separate local copies. Keep those copies for review. Include evidence only if your instructor requests it. Open the guides where you need them. For example, the ZIP instructions appear beneath the lessons that ask for an archive. Keep the publisher’s practice files private.
+## Connect the lessons to your portfolio
+After Lesson 4, [plan your portfolio](#proposal). A pencil sketch is enough. Use Lesson 5 to revisit that sketch. After Lesson 7, [build a local draft](#implementation). As you work through Lessons 8–10, refine the content, images and navigation. Publish your own work in [Lesson 11](#lesson11). After Lesson 12, [test the final release](#launch).
+Your course site lists deadlines, discussions, workshops and grading policies. Check it at each milestone.
+@guide workspace
+@guide ai
+@guide troubleshooting
 Select the companion title to return to the cover. On a small screen, open the menu at the top to choose another lesson.
 ---
 materials
-You will need a copy of the book, Dreamweaver and a web browser. Start by making sure you can open them. You do not need to build or publish a website before Lesson 1.
+You will need a copy of the book with lesson files, Dreamweaver and a web browser. Plan for Photoshop by Lesson 6 and GitHub Desktop by Lesson 11. Start by making sure you can open them. You do not need to build or publish a website before Lesson 1.
 ## Check your book
 Use Jim Maivald’s Adobe Dreamweaver Classroom in a Book® (2022 release), published by Adobe Press. The print ISBN is 978-0-13-762330-3. You can follow the companion with a print or digital copy.
 [] Locate the 2022 release of the book.
@@ -66,7 +72,7 @@ downloads
 The book supplies the starting files for its exercises. Keep one untouched download and one working copy. If an exercise goes wrong, you can recover an individual file without replacing your other work.
 ## 1. Get access to the files
 Have the book available for the publisher’s verification questions. If Access Bonus Content is already visible for the correct edition, go straight to step 2.
-[] Open [Adobe Press registration for Dreamweaver 2022](https://www.adobepress.com/DreamweaverCIB2022).
+[] Follow the registration instructions under Online content in the book’s Getting Started section. If the short link fails, sign in to the publisher account associated with your copy. See the [publisher’s edition page](https://www.peachpit.com/store/adobe-dreamweaver-classroom-in-a-book-2022-release-9780137623259) to confirm the title.
 [] Sign in to your publisher account or create one.
 [] Confirm the title and edition. If asked for the print ISBN, use 978-0-13-762330-3.
 [] Submit the registration and complete the ownership questions.
@@ -83,7 +89,7 @@ A digital purchase may already appear in your account. You may still need to ans
 [] Keep the original ZIP as a backup. Move the extracted dreamweaver_2022_cib folder to a location you can return to. Keep its name and contents together.
 [] Open it. You should see lesson01 through lesson12. If you see another folder with the same name, open that folder to find the lessons.
 @map
-[] Find index.html and the images folder inside lesson01. A folder holds other items. An HTML file holds the instructions for one page.
+[] Find the images folder and a page ending in .html inside lesson01. A folder holds related files. An HTML file describes the content and structure of one page. Many sites use index.html for the page that opens when a visitor enters the site address. Keep the filenames supplied with the book.
 ! Your own portfolio will go in a separate folder called project beside dreamweaver_2022_cib. Wait until [Phase 2](#implementation) to create it.
 Keep the lesson files local. You do not need a repository, a new Lessons folder or a shared Templates folder. Continue to [Defining a Dreamweaver Site](#site).
 ---
@@ -94,7 +100,7 @@ Follow Defining a Dreamweaver site in the book. The author’s computer has a di
 [] Choose Site → New Site. Enter lesson01 as the Site Name.
 [] For Local Site Folder, browse inside dreamweaver_2022_cib and choose lesson01. This folder is the site root.
 [] In Advanced Settings → Local Info, choose the images folder inside lesson01 as the Default Images Folder. Leave links relative to Document. Follow the book for its example Web URL.
-[] Save. If Dreamweaver asks to build a cache, select OK. In Window → Files, confirm the site name is lesson01 and you can see index.html and images.
+[] Save. If Dreamweaver asks to build a cache, select OK. In Window → Files, confirm the site name is lesson01 and you can see this lesson’s pages and images folder.
 ? I see all twelve lesson folders. | You selected the parent folder. Choose Site → Manage Sites, edit lesson01 and select the lesson01 folder itself. Check the images folder again.
 ## When you start another lesson
 Define a new site for that lesson once. Match the site name and folder, such as lesson04 and dreamweaver_2022_cib/lesson04. Choose an images folder only when the lesson uses one. To return to a lesson, select the saved site in the Files panel. Keep earlier sites available for revisions.

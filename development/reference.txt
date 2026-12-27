@@ -1,16 +1,16 @@
 workspace
 Submit each lesson separately. Use the format in What to Submit for that lesson. Replace LastName and FirstName with your own name. Keep the original folder until you receive feedback.
-## When a lesson calls for a ZIP
+## When a ZIP is required
 [] Save all changed pages, style sheets and templates. Check the active lesson in Files.
-[] In Finder or File Explorer, locate the folder for this lesson alone. For example, choose lesson08 for Lesson 8. Leave its internal filenames and folders intact.
+[] In Finder or File Explorer, locate the folder for this lesson alone. For example, choose lesson08 for Lesson 8. For Phase 2, choose project instead. Leave its internal filenames and folders intact.
 [] On a Mac, Control-click the folder and select Compress. On Windows, right-click and choose Compress to ZIP file or Send to → Compressed (zipped) folder.
 [] Rename the archive, for example LastName_FirstName_L08.zip. If the extension is already displayed, keep just one .zip.
 [] Extract the ZIP into a temporary location outside the original site. Open your edited page there in a browser. Check that images, styles and links work. Fix the original and make a new ZIP if needed.
-## When a lesson calls for a screenshot or PDF
+## When a screenshot or PDF is required
 [] Capture the requested evidence at a readable size. Hide private details. Open the saved file to check the result.
 ## Submit and verify
-[] Upload only that lesson’s evidence to its assignment. Check the filename and submission confirmation. Follow your instructor’s policy for revisions.
-For the portfolio draft, use the same ZIP test with the [Phase 2 folder](#implementation). For a public site, follow [Lesson 11](#lesson11).
+[] Upload the requested evidence to the matching assignment. Check the filename and submission confirmation. Follow your instructor’s policy for revisions.
+For Phase 2, use LastName_FirstName_Phase2.zip.
 ---
 local-remote
 In Lesson 11 you’ll work with three views of your portfolio. Select one sentence on your home page and track it through each step.
@@ -25,26 +25,26 @@ If you also edit on another computer, start with Fetch origin and use Pull origi
 [Continue with publishing](#pages) or [return to Lesson 11](#lesson11).
 ---
 github
-Start here in [Lesson 11](#lesson11). You’ll create one public repository for your original portfolio. A repository is a project folder with a history of saved changes. Your textbook exercises stay outside it.
+Start here in Lesson 11. You’ll create one public repository for your original portfolio. A repository is a project folder with a history of saved changes. Your textbook exercises stay outside it.
 ## 1. Prepare your account
 [] Sign in to [GitHub](https://github.com/) or create an account. Install and open [GitHub Desktop](https://desktop.github.com/).
 [] Choose Sign in to GitHub.com. Confirm your account in the browser, authorize Desktop if asked and return to the app. Review the name and email used for commits.
 ## 2. Create a place for the portfolio
-[] In GitHub Desktop, choose File → New Repository. Use portfolio as the name and choose a parent folder outside project and dreamweaver_2022_cib. Select Initialize this repository with a README, then Create Repository.
+[] In GitHub Desktop, choose File → New Repository. Use main as the initial branch for this project. If yours has a different name, choose that same branch wherever these steps say main. Use portfolio as the name and choose a parent folder outside project and dreamweaver_2022_cib. Select Initialize this repository with a README, then Create Repository.
 [] Choose Repository → Show in Finder or Show in Explorer. Desktop has already created the portfolio folder. Do not create another one inside it.
-[] Copy the contents of your tested Phase 2 project into portfolio. Include index.html, other pages, style sheets, scripts and permitted images. Keep private documents, ZIP files, the textbook and all hidden Git folders out.
+[] Copy the contents of your tested Phase 2 project into portfolio. Include index.html, other pages, style sheets, scripts and permitted images. Keep private documents, ZIP files, the textbook and all hidden Git folders out. Check the demo form and replace placeholders before sharing.
 @portfolio
 ## 3. Point Dreamweaver to the new working copy
 [] In Site → Manage Sites, edit Portfolio. Change Local Site Folder to the new portfolio folder. Update its Default Images Folder if used. Save and preview index.html from this copy.
 [] Check links and images. From now on, edit only this copy. Keep the Phase 2 ZIP as your backup.
 ## 4. Make the repository available
-[] Review every file under Changes in Desktop. Remove personal data, credentials and anything you lack permission to publish. Commit the approved files to main.
-[] Choose Publish repository. Check the account and name. For a public portfolio, clear Keep this code private and publish. If public sharing is a concern, arrange an alternative with your instructor first.
+[] In Desktop, check Current Branch. Review every file under Changes. Remove personal data, credentials and anything you lack permission to publish. Commit the approved files to main.
+[] Choose Publish repository. Check the account and name. For a public portfolio, clear Keep this code private and publish. If public sharing is a concern, arrange an alternative with your instructor before publishing.
 [] Choose Repository → View on GitHub. Verify that index.html appears at the top level. Keep this repository URL for submission.
 Continue to [Publishing with GitHub Pages](#pages). Your repository URL shows the files. Your website will have its own address.
 ---
 pages
-Use the [portfolio repository](#github) created for Lesson 11. GitHub Pages hosts your HTML, CSS and browser scripts. You can skip Dreamweaver’s FTP settings for this activity.
+Use the [portfolio repository](#github) created for Lesson 11. A web host makes your published files available at a web address. GitHub Pages hosts your HTML, CSS and browser scripts. You can skip Dreamweaver’s FTP settings for this activity.
 ## Publish the home page
 [] Open the portfolio repository on GitHub.com. Check that index.html is in the top folder of main.
 [] Open Settings → Pages. Under Build and deployment, choose Deploy from a branch. Choose main and / (root), then Save.
@@ -53,8 +53,8 @@ Use the [portfolio repository](#github) created for Lesson 11. GitHub Pages host
 - Repository example · https://github.com/USERNAME/portfolio
 - Live website example · https://USERNAME.github.io/portfolio/
 [] In a private browser window, open the live URL. Test the navigation, images and formatting on another page.
-[] Return to [Lesson 11](#lesson11) to make and verify one update. For later changes, use [Save, commit and push](#local-remote).
-? My home page is missing. | Check the exact name index.html and the selected branch. If the file sits inside a second project folder, move its contents to the published root and check the links again.
+[] Close this guide and make the update in Lesson 11. For later changes, use [Save, commit and push](#local-remote).
+? My home page is missing. | Check the exact name index.html and the selected branch. If the file sits inside a second project folder, move its contents to the published root, check the links and commit and push the correction.
 [GitHub Pages documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site)
 ---
 ai

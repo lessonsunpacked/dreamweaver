@@ -105,9 +105,9 @@ html,body{display:block;print-color-adjust:exact;-webkit-print-color-adjust:exac
 .steps{display:flex;justify-content:space-between;margin-top:32px;background:#f9eff6;padding:14px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{
-.guide{width:640px;height:799px;box-sizing:border-box;break-before:page;position:relative;padding:40px 43px;font-size:15.6px;line-height:1.48;border:0}
+.guide{width:640px;min-height:799px;height:auto;box-sizing:border-box;break-before:page;position:relative;padding:40px 43px;font-size:15.6px;line-height:1.48;border:0}
 .guide h1{font-size:29px}.guide h2{font-size:19px;margin-top:1em}
-.steps{display:none}.guide:after{content:"LESSONS UNPACKED    /    REVIEW DRAFT                                        " attr(data-page);white-space:pre;position:absolute;bottom:23px;left:43px;right:43px;padding-top:9px;border-top:1px solid #dfc5d8;font:12px monospace;color:#630c51}
+.steps{display:none}.guide:after{content:"LESSONS UNPACKED    /    FIRST EDITION                                        " attr(data-page);white-space:pre;position:absolute;bottom:23px;left:43px;right:43px;padding-top:9px;border-top:1px solid #dfc5d8;font:12px monospace;color:#630c51}
 }
 @media print{#evaluation li{margin:.32em 0}}
 @media screen{.reading-pane>.inactive{display:none!important}.reading-pane>:focus{outline:none}html{scroll-behavior:auto}}

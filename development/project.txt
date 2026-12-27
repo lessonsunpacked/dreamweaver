@@ -1,5 +1,5 @@
 overview
-Build a professional portfolio for someone who wants to understand your work. A visitor should be able to identify what you do, explore examples and find a safe way to contact you.
+Build your own individual professional portfolio for someone who wants to understand your work. A visitor should be able to identify what you do, explore examples and find a safe way to contact you.
 ## Three milestones
 - [Phase 1](#proposal) · Research three sites. Explain your choices and sketch four pages.
 - [Phase 2](#implementation) · Build and test a local draft. Submit a ZIP.
@@ -10,11 +10,13 @@ Review the [website requirements](#requirements) before you plan. If the project
 ---
 requirements
 Use this list to plan Phase 1, build a working draft in Phase 2 and verify the final release in Phase 3.
+## What is due at each milestone?
+Phase 1 is a plan. Phase 2 is a local draft with four working pages, links, two style sheets, three illustrated entries and a testable form. Refine your lists, media, mobile layout and accessibility before the final release. Keep all public content safe from the first publication in Lesson 11.
 ## Pages and content
 - Home · Introduce yourself and guide visitors to the work you want them to see.
 - About · Present your professional background and skills.
 - Showcase · Include at least three entries. Give each a title, description and relevant image with appropriate alternative text.
-- Contact · Provide safe contact information and a [labeled form](#forms) with Name, Email and Message.
+- Contact · Provide safe contact information and a [labeled form](#forms) with Name, Email and Message. A clearly labeled demo with working validation is sufficient unless an approved processing service is assigned. Use fictitious data.
 ## Structure and styling
 - Link all four pages with consistent navigation. Use one h1 per page and organize subsections with meaningful headings.
 - Link two external CSS files, one for layout and one for visual styling. Make the layout usable on phones and desktops.
@@ -30,27 +32,31 @@ For each site, include its URL, two screenshots, three design observations and t
 - Draft a Home headline and two or three introductory sentences. Write a five- to eight-sentence About bio and list four to six skills.
 - Plan three to six Showcase entries. Give each a title, a one- or two-sentence description and a media choice. Identify safe contact information and form fields.
 ## Sketch and submit
-Create four labeled, low-fidelity wireframes, one per page. Show navigation, headings, content blocks and media. Note how the layout will change on a phone. Compare with the [requirements](#requirements).
+Create four labeled wireframes, one per page. A wireframe is a rough sketch of where things go. Draw boxes for the major areas on paper or on screen. You do not need code. Show navigation, headings, content blocks and media. Note how the layout will change on a phone. Compare with the [requirements](#requirements). Explain what you will build first, which assets you need, who will review the draft and how you will test changes.
 Combine research, plan and wireframes in one PDF. Save it as LastName_FirstName_Phase1.pdf. Follow any submission instructions from your instructor.
 ---
 implementation
 ## Build the draft locally
-[] Create project beside the extracted textbook folder. In Dreamweaver, define a site named Portfolio and select project as its Local Site Folder.
+[] Create a folder named project beside the extracted textbook folder. In Dreamweaver, define a site named Portfolio and select project as its Local Site Folder.
 [] Use the [requirements](#requirements) to build index.html, about.html, showcase.html and contact.html. Connect all four pages and both style sheets.
-[] Add the three illustrated entries and a labeled contact form. Test with sample data. Explain clearly if the form is a demonstration.
+[] For the first draft, use the image technique from Lesson 4. In Code view, <a href="about.html">About</a> links to a page in the same folder. Repeat the navigation on all four pages.
+[] Add at least three entries with one relevant image each. Use descriptive text and check that each link opens its intended page.
+[] Add a labeled contact form. Test a missing required field and an invalid email. Explain where a real service would receive the data. A demo must prevent transmission and clearly state that nothing was sent.
+@unpack forms
 ## Submit a working copy
-[] Preview each page in a browser. Check that the images and styles still load after you [test a ZIP copy](#workspace) in another location.
-[] Submit LastName_FirstName_Phase2.zip containing project. Keep the working folder for [Lesson 11](#lesson11). You will publish it then.
+[] Preview each page in a browser. Check that the images and styles still load after extracting a test copy of the ZIP in another location.
+[] Submit LastName_FirstName_Phase2.zip containing project. Keep the working folder for [Lesson 11](#lesson11). You will publish it then. No GitHub account or commit history is needed for Phase 2.
+@guide workspace
 ---
 launch
 ## Revise the published draft
-If your site is not online yet, complete [Lesson 11](#lesson11) first. Review Phase 2 feedback against the [requirements](#requirements). Replace placeholders, proofread every page and verify image permissions. Finish the lists. If you changed the design, explain which visitor need motivated the change.
+If your site is not online yet, complete [Lesson 11](#lesson11) first. Review Phase 2 feedback against the [requirements](#requirements). Replace placeholders, proofread every page and verify image permissions. Finish the lists and verify the mobile layout after [Lesson 12](#lesson12). If you changed the design, explain which visitor need motivated the change.
 ## Run a release test
 - On desktop and phone, navigate from Home to each entry and back. Check external links and image paths.
 - Repeat the [accessibility checks](#accessibility). Test form labels and errors with sample data. Confirm the page explains whether messages are delivered.
 - Record one issue, the change you made and the retest result. Commit and push to the same portfolio repository. Open the deployed site while signed out and repeat the affected test.
-@unpack interactive
-@unpack media
+If you include the [interactive component](#interactive) or [media practice](#media), retest them on your live site. These exercises do not add required portfolio pages.
+@guide ai
 ## Prepare your submission
 Provide the current repository URL, the live GitHub Pages URL and the completed [checklist](#checklist). Keep the published site available for grading.
 ---
@@ -69,7 +75,10 @@ Live site URL ____________________________________
 [] Two ordered lists _______________________________
 [] Layout and visual CSS files _______________________
 [] Contact details and three labeled fields _____________
-[] Keyboard and mobile checks ______________________
+[] Form validation and clear delivery or demo notice ___
+[] Keyboard, contrast and mobile navigation checks _____
+[] Public files checked for privacy and permissions _____
+[] Issue, change and retest result _____________________
 [] Live site tested while signed out ___________________
 Example — showcase.html, second project, “Design steps” ordered list.
 ---
@@ -89,6 +98,6 @@ Use these suggested weights to review the [website requirements](#requirements).
 ## Phase 3 · Launch
 - 25 · Design and layout
 - 25 · Complete and accurate content
-- 20 · Functionality
-- 15 · Checklist with specific evidence
+- 20 · Navigation, form validation, keyboard access and mobile behavior
+- 15 · Checklist with specific evidence and a retest result
 - 15 · Professional quality

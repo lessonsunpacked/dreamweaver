@@ -1,15 +1,17 @@
 lesson1
 ## Before You Begin
 [] Select lesson01 in Files. If it is missing, [define the site](#site) using dreamweaver_2022_cib/lesson01/.
-Use the Standard workspace. Check that the Files panel shows index.html and the images folder.
+Use the Standard workspace. Find the images folder and open the example page named in the book from the Files panel.
 ## Textbook Instructions
 Follow the book’s workspace tour. If the overview mentions Extract, skip that tool. Its replacement is covered in [Lesson 6](#lesson6). You do not need to learn HTML to explore the views.
 @unpack workspace-or-page
 ## Check Your Work
 [] Switch between Code, Live and Split. Confirm the filename on the tab stays the same.
+[] Use Dreamweaver Help to look up Split view. Point to a place where seeing the page helps and one where seeing its code helps. Explain one limitation of Live View by comparing it with a browser.
+[] Reopen the example from the saved site. Check that the same page opens in Live View and in your browser.
 [] Bring back a hidden panel and reselect the workspace layout you saved.
 ## What to Submit
-Submit LastName_FirstName_L01.png showing the Dreamweaver window with the saved workspace name, the Files panel and Split view. If one screen cannot show everything, place two captures in one PDF. The evidence should show your layout and the open page.
+Submit LastName_FirstName_L01.png showing the Dreamweaver window with the saved workspace name, the Files panel and Split view. If one screen cannot show everything, place two captures in LastName_FirstName_L01.pdf. The evidence should show your layout and the open page.
 ---
 lesson2
 ## Before You Begin
@@ -19,21 +21,25 @@ The supplied folder contains a note instead of a starter page. Create the HTML d
 Follow the HTML exercises in order. Use the filenames in the book. If your editor adds a second extension, correct it before continuing.
 ## Check Your Work
 [] Open your saved page in a browser. Compare the browser tab title with the heading on the page.
+[] Check that the main heading describes the page and that nested tags close from the inside out. Read the headings alone. Would they help someone find a section?
 [] Check that your own text appears after closing and reopening the file.
 ## What to Submit
-Submit [LastName_FirstName_L02.zip](#workspace) containing lesson02. Include the HTML files you created. The supplied note by itself does not show your work.
+Submit LastName_FirstName_L02.zip containing lesson02. Include the HTML files you created. The supplied note by itself does not show your work.
+@guide workspace
 ---
 lesson3
 ## Before You Begin
 [] Select lesson03 in Files. If it is missing, [define the site](#site) using dreamweaver_2022_cib/lesson03/.
-Start with the practice files in this lesson. Keep css-basics-finished.html available for comparison.
+Start with the practice files in this lesson. Use the supplied finished example for comparison only.
 ## Textbook Instructions
 Follow the CSS exercises. When the book asks you to attach a style sheet, check that it belongs to this lesson.
 ## Check Your Work
+[] In a practice copy, give the same paragraph two color rules with identical selectors. Predict which color wins, then switch their order. With equal priority and specificity, the later declaration wins. Explain what changed.
 [] Compare a styled element with the example and identify the rule that controls it.
 [] Save both the page and its style sheet. Reopen the page to confirm the styles still load.
 ## What to Submit
-Submit [LastName_FirstName_L03.zip](#workspace) containing lesson03. Include the practice pages you edited and their linked CSS. A finished example alone does not demonstrate the changes.
+Submit LastName_FirstName_L03.zip containing lesson03. Include the practice pages you edited and their linked CSS. A finished example alone does not demonstrate the changes.
+@guide workspace
 ---
 lesson4
 ## Before You Begin
@@ -42,22 +48,25 @@ Locate Sass/_base.scss and images/favcity-logo.jpg. The book has you create myfi
 ## Textbook Instructions
 Follow the coding exercises. In the preprocessor section, select the Sass folder inside lesson04. Check the CSS output location in this site’s settings if the page does not pick up the new styles.
 ## Check Your Work
+[] In Split view, check a pair of opening and closing tags. Resolve any code errors, then confirm the result in your browser.
 [] Open myfirstpage.html and check the image and navigation.
-[] Confirm the Sass source and generated favorite-styles.css are present. Check that the page links to the generated CSS.
+[] Confirm the Sass source favorite-styles.scss and generated favorite-styles.css are present. Check that the page links to the generated CSS.
 ## What to Submit
-Submit [LastName_FirstName_L04.zip](#workspace) containing lesson04. Include myfirstpage.html, the Sass and CSS files and the image used by the page.
+Submit LastName_FirstName_L04.zip containing lesson04. Include myfirstpage.html, the Sass and CSS files and the image used by the page.
+@guide workspace
+If you are building a portfolio, begin [Phase 1](#proposal) after this exercise.
 ---
 lesson5
 ## Before You Begin
 [] Select lesson05 in Files. If it is missing, [define the site](#site) using dreamweaver_2022_cib/lesson05/.
 Find the desktop, tablet and phone mockups. Use the HTML previews to compare them.
 ## Textbook Instructions
-Follow the planning and wireframe activities. Choose one visitor task and trace how the design supports it at two screen sizes.
+Follow the planning and wireframe activities. Choose one visitor task and trace how the design supports it at two screen sizes. If you completed Phase 1, compare your sketch with one site you researched. Explain what you would keep or change and why.
 ## Check Your Work
 [] Label the main parts of your sketch or wireframe.
 [] Point to one design choice that changes on a smaller screen and explain why it helps the visitor.
 ## What to Submit
-Submit LastName_FirstName_L05.pdf with your sketch or wireframe and a short explanation of the design choice. A photo of a readable hand sketch is fine.
+Submit LastName_FirstName_L05.pdf with your sketch or wireframe and a short explanation of the design choice. You can insert a clear photo of a hand sketch into the PDF.
 ---
 lesson6
 ## Before You Begin
@@ -68,9 +77,11 @@ Follow the layout exercises. At each step that uses the retired Extract panel, u
 @unpack extract
 ## Check Your Work
 [] Compare the page with the mockup in a browser. Look for the logo, heading, navigation and main content.
+[] Check the title type, button gradient and logo against the PSD.
 [] Confirm the saved layout still works when you reopen the page.
 ## What to Submit
-Submit [LastName_FirstName_L06.zip](#workspace) containing lesson06. Include the layout you built, its style sheets and the exported images it uses. Keep the original PSD as your reference.
+Submit LastName_FirstName_L06.zip containing lesson06. Include the layout you built, its style sheets and the exported images it uses. Keep the original PSD in your working folder. If upload size is a problem, ask your instructor before omitting source files.
+@guide workspace
 ---
 lesson7
 ## Before You Begin
@@ -80,9 +91,11 @@ Find mylayout.html and favorite-styles.css in this lesson’s folder.
 Follow the template exercises. Check the active site before saving a template or applying changes to several pages.
 ## Check Your Work
 [] Find the .dwt file in lesson07/Templates.
-[] Open a page you created from the template. Identify the shared layout and the area you can edit.
+[] Open a page you created from the template. Identify a locked area and an editable region. After a shared update, verify the page reflects the change and still has its own content.
 ## What to Submit
-Submit [LastName_FirstName_L07.zip](#workspace) containing lesson07. Include the template, a page made from it and the supporting styles and images. Keep their relative locations intact.
+Submit LastName_FirstName_L07.zip containing lesson07. Include the template, a page made from it and the supporting styles and images. Keep their relative locations intact.
+@guide workspace
+If you are building a portfolio, continue to [Phase 2](#implementation). Keep the draft on your computer.
 ---
 lesson8
 ## Before You Begin
@@ -91,10 +104,12 @@ Use the supplied lesson08/Templates folder. Leave the template from Lesson 7 in 
 ## Textbook Instructions
 Follow the text, list and table exercises. Use the resources in this lesson and keep the finished examples separate from your own pages.
 ## Check Your Work
+[] Choose Tools → Spell Check on each open page in turn. Correct a misspelling and check names before accepting suggestions. If needed, try a deliberate typo on a practice copy.
 [] Check heading levels and list order in the saved pages.
-[] Read one row of your table across and check that the column headings describe its values.
+[] Give the table a descriptive caption. Read one row of your table across and check that the column headings describe its values.
 ## What to Submit
-Submit [LastName_FirstName_L08.zip](#workspace) containing lesson08. Include the pages demonstrating your text, lists and table, together with the template and supporting files.
+Submit LastName_FirstName_L08.zip containing lesson08. Include the pages demonstrating your text, lists and table, together with the template and supporting files.
+@guide workspace
 ---
 lesson9
 ## Before You Begin
@@ -104,10 +119,14 @@ Use the starting pages and images from this lesson. Check the Default Images Fol
 Follow the image exercises. When deciding what to write for an image description, consider what someone would miss without the picture.
 @unpack accessibility
 ## Check Your Work
-[] Preview your pages and check for missing or distorted images.
+[] Compare two browser widths. Check for missing or distorted images and explain what one image contributes.
+## Practice with media
+Use a separate local practice page with media you have permission to use. Add audio, a captioned video and another embedded object with a fallback link. Test the controls with the keyboard. Continue the social link exercise in Lesson 10. Keep this practice separate from the textbook ZIP.
+@unpack media
 [] Inspect one meaningful image for useful alternative text. Check that decorative images have empty alternative text.
 ## What to Submit
-Submit [LastName_FirstName_L09.zip](#workspace) containing lesson09. Include your edited pages, the images they display and their supporting files.
+Submit LastName_FirstName_L09.zip containing lesson09. Include your edited pages, the images they display and their supporting files.
+@guide workspace
 ---
 lesson10
 ## Before You Begin
@@ -116,24 +135,33 @@ Use the navigation and starting pages in this lesson’s folder. Keep them separ
 ## Textbook Instructions
 Follow the navigation exercises. Check the destination before applying a template update to other pages.
 ## Check Your Work
+[] On a practice copy, test a relative link to another page, an external web address, an in-page link to a heading with an id and an email link. Check the email address without sending a message.
+[] Add a descriptive link to an organization’s public social profile on your [practice page](#media). Test it signed out. You do not need a personal account.
 [] Start at one page, visit each main destination, then return using the site navigation.
 [] Tab through the links and press Enter to test the focused link. Check the actual destination.
 ## What to Submit
-Submit [LastName_FirstName_L10.zip](#workspace) containing lesson10. Include all linked pages and the template, styles and assets needed to test the navigation.
+Submit LastName_FirstName_L10.zip containing lesson10. Include all linked pages and the template, styles and assets needed to test the navigation.
+@guide workspace
 ---
 lesson11
 ## Before You Begin
 [] Select lesson11 in Files. If it is missing, [define the site](#site) using dreamweaver_2022_cib/lesson11/.
-Use the textbook files locally for the link exercise. For publication, prepare your own [Phase 2 portfolio](#implementation) and keep a backup of your submitted ZIP.
+Use the textbook files locally for the link exercise. If you are working independently without a portfolio, use your own four-page practice site for publication. For publication, prepare your own [Phase 2 portfolio](#implementation) and keep a backup of your submitted ZIP.
 ## Textbook Instructions
 Read about local and remote sites, testing servers and cloaking. Complete the sitewide link review locally. Skip the server configuration and file transfer exercises, including FTP and Local/Network. Use the following publishing activity instead.
-[] Open the [portfolio repository guide](#github). Create one repository for your portfolio and publish the approved files.
-[] Follow [Publishing with GitHub Pages](#pages). Open the live home page and navigate to a second page.
+! Before publishing, remove private details and check your rights to each file. If public sharing is a concern, agree on an alternative with your instructor first.
+[] Create one portfolio repository and publish only your approved files to GitHub. Your website goes live in the next step.
+@guide github
+[] Turn on GitHub Pages. Open the live home page and navigate to a second page.
+@guide pages
 [] Change one sentence in your portfolio in Dreamweaver. [Save, commit and push](#local-remote), then verify the new sentence on the live site.
+@guide local-remote
 ! Keep the entire dreamweaver_2022_cib folder out of the public repository. There is no need to purchase hosting or enter server credentials in Dreamweaver.
 ## Check Your Work
 [] Confirm the portfolio home page opens in a private browser window without a sign-in.
 [] Check navigation, images and styles on the published pages. Verify the revised sentence appears.
+[] Explain how the files reached the host. If an update breaks a link, restore the correct path in the working copy, commit and push the repair, then retest the live page.
+@guide troubleshooting
 ## What to Submit
 Submit two labeled links, Repository and Live Website. Add one sentence describing a link you checked and the update you verified. Keep the same portfolio for Phase 3.
 ---
@@ -144,8 +172,14 @@ Return to the textbook files for the responsive exercises. Keep your portfolio o
 ## Textbook Instructions
 Follow the mobile design exercises. If the book directs you to Adobe Edge Web Fonts, use the alternative below. Complete the textbook practice locally before switching back to Portfolio.
 @unpack fonts
+## Frameworks and interaction
+Bootstrap supplies front-end layout and interface components. Server-side web frameworks such as Django and Express can receive requests, validate data and return responses. Which tool could arrange a contact form on a phone? Which could process a message? GitHub Pages runs the static site only.
+Keep the Bootstrap files supplied with your lesson. If the built-in preview differs, open the saved page in a browser and resize the window.
+[] On a local copy of your Showcase page outside the public repository, add the expandable section below. Test the color transition with a mouse and keyboard, then check that the content remains usable with reduced motion. Keep practice files outside the lesson ZIP.
+@unpack interactive
 ## Check Your Work
 [] Compare phone, tablet and desktop widths. Check readable text and navigation with no unintended horizontal scrolling.
 [] Reopen the saved page in a browser. Verify the styles and images still load.
 ## What to Submit
-Submit [LastName_FirstName_L12.zip](#workspace) containing lesson12. Include your responsive pages, style sheets and supporting files. Apply what you learned to your separate portfolio for [Phase 3](#launch).
+Submit LastName_FirstName_L12.zip containing lesson12. Include your responsive pages, style sheets and supporting files. Apply what you learned to your separate portfolio for [Phase 3](#launch).
+@guide workspace

@@ -25,7 +25,7 @@ def row(k,n,note='',kids='',hi=''):
 tree=row('folder','dreamweaver_2022_cib','Extracted textbook folder',
     row('folder','lesson01','Site root for Lesson 1',
         row('folder','images','Default Images Folder')+
-        row('file','index.html','Home page','', 'target')+
+        row('file','index.html','Example home page','', 'target')+
         row('file','favorite-styles.css','Page styles')+
         '<div class="more">Other lesson files omitted</div>')+
     row('folder','lesson02','Site root for Lesson 2')+
@@ -50,12 +50,19 @@ for row in read('supplements.txt').splitlines():
     topics[key] = (filename, title)
 placed = set()
 def unpack(key):
-    filename,title = topics[key]
+    if key in guides:
+        title,body = guides[key]
+        attr = 'data-guide="'+key+'"'
+        content = format_body(body)
+    else:
+        filename,title = topics[key]
+        attr = 'data-url="unpacked/'+filename+'.html"'
+        content = ""
     anchor = '' if key in placed else f'id="{key}"'
     placed.add(key)
-    return f'''<details class="unpack" {anchor} data-url="unpacked/{filename}.html">
+    return f'''<details class="unpack" {anchor} {attr}>
     <summary><svg aria-hidden="true" viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M5 10 16 5l11 5-11 5zM5 10l-4 5 11 5 4-5 4 5 11-5-4-5M5 17v7l11 5 11-5v-7M16 15v14"/></svg><span>Unpacked</span><b>{html.escape(title)}</b></summary>
-    <div class="inside" aria-live="polite"></div></details>'''
+    <div class="inside" aria-live="polite">{content}</div></details>'''
 
 def format_body(lines):
     result = []
@@ -76,7 +83,7 @@ def format_body(lines):
             result.append('<li><label><input type="checkbox" autocomplete="off"><span>'+inline(line[3:])+'</span></label></li>')
         elif kind:
             result.append('<li>'+inline(line[2:])+'</li>')
-        elif line.startswith('@unpack '):
+        elif line.startswith(('@unpack ', '@guide ')):
             result += [unpack(line.split()[1])]
         elif line in blocks:
             result.append(blocks[line])
@@ -92,7 +99,13 @@ def format_body(lines):
         result.append('</ul>')
     return ''.join(result)
 entries = []
-for name in ['front','lessons','project','reference']:
+sections = sections.copy()
+_, titles = sections.pop()
+guides = {}
+for title, block in zip(titles, read("reference.txt").strip().split("\n---\n"), strict=True):
+    key,*body = block.splitlines()
+    guides[key] = (title, [line.replace("## ", "### ", 1) if line.startswith("## ") else line for line in body])
+for name in ['front','lessons','project']:
     entries.extend(block.splitlines() for block in read(name+'.txt').strip().split('\n---\n'))
 ids = [item[0] for item in entries]
 assert len(set(ids)) == len(entries) == sum(len(items) for _,items in sections)
@@ -109,13 +122,10 @@ openers = {
     4: ("From proposal to launch", "portfolio", "A photographer’s portfolio showing the same mountain scene on a phone and a tablet.",
         "You have three photographs and room for one at the top of your portfolio. Which one would you choose? Think about who will visit the site and what you want them to learn about your work from that first image.",
         "Choose examples of your own work and sketch how visitors will move through four pages. You’ll build and test the site on your computer, then publish it with GitHub Pages. Try opening the live site on a phone. Can a visitor find your strongest example and tell what you contributed?"),
-    5: ("Help as you work", "reference", "A magnifying glass over a page layout in an open reference book.",
-        "A photo looks fine in Dreamweaver, but there’s a blank space where it should be on your published site. Where would you look first?",
-        "Start with the copy on your computer. Find the photo, then check whether the same folder and filename appear on GitHub. Even a capital letter can make a difference. Come back to these guides whenever you need help tracing a missing file, preparing a ZIP, publishing your portfolio, or documenting your use of AI.")
 }
 side = pages = ''
 k = 0
-for i,(title,items) in zip([0,1,2,4,5],sections):
+for i,(title,items) in zip([0,1,2,4],sections):
     heading = f'<a href="#part{i}">{title}</a>'
     side += f'<section class="sidebar-unit"><h2>{heading}</h2><ul>'
     kicker,art,alt,first,second = openers[i]
@@ -124,6 +134,11 @@ for i,(title,items) in zip([0,1,2,4,5],sections):
               f'<p>{first}</p><p>{second}</p><nav class="steps"><a href="#{ids[k-1] if k else "cover"}">Previous</a><a href="#{ids[k]}">Next</a></nav></article>')
     for j,item in enumerate(items,1):
         key,*body = entries[k]
+        if key == "checklist":
+            checklist = "\n".join(body)
+            payload = base64.b64encode(("Portfolio release checklist\n\n"+re.sub(r'\[([^]]+)\]\(#[^)]+\)',r'\1',checklist).replace('[] ', '[ ] ').replace('## ', '')).encode()).decode()
+            blocks['@checklist'] = f'<p><a download="Portfolio-Checklist.txt" href="data:text/plain;charset=utf-8;base64,{payload}">Download a blank checklist (.txt)</a></p>'
+            body.insert(1, '@checklist')
         label = {2:f'Lesson {j} — ',}.get(i,'')
         link = f'<li><a href="#{key}"><b>{label}</b>{item}</a></li>'
         side += link
@@ -132,12 +147,12 @@ for i,(title,items) in zip([0,1,2,4,5],sections):
         if j == 1:
             prev = f'part{i}'
         if j == len(items):
-            nxt = {0:'part1',1:'part2',2:'part4',4:'part5'}.get(i,nxt)
+            nxt = {0:'part1',1:'part2',2:'part4'}.get(i,nxt)
         steps = f'<nav class="steps"><a href="#{prev}">Previous</a><a href="#{nxt}">{"Next" if nxt!="cover" else "Cover"}</a></nav>'
-        pages += f'<article class="guide" tabindex="-1" id="{key}" data-page="{k+3}"><small>{title} · Review draft</small><h1>{label}{item}</h1>{format_body(body)}{steps}</article>'
+        pages += f'<article class="guide" tabindex="-1" id="{key}" data-page="{k+3+list(openers).index(i)}"><small>{title}</small><h1>{label}{item}</h1>{format_body(body)}{steps}</article>'
         k += 1
     side += '</ul></section>'
-assert placed == set(topics)
+assert placed == set(topics) | set(guides)
 script = """
 const panel=document.querySelector('.contents-panel'), small=matchMedia('(max-width:900px)');
 function size(){panel.open=!small.matches}
@@ -151,7 +166,7 @@ document.querySelector('.skip-link').addEventListener('click',e=>{
     pane.focus();
 });
 const onlineRoot='https://lessonsunpacked.github.io/dreamweaver/';
-for(const box of pane.querySelectorAll('.unpack')){
+for(const box of pane.querySelectorAll('.unpack[data-url]')){
     let controller;
     const inside=box.querySelector('.inside');
     const source=new URL(box.dataset.url,location.protocol==='file:'?onlineRoot:location.href);
@@ -205,7 +220,7 @@ function resetPractice(){
 addEventListener('pageshow',resetPractice);
 function openPage(){
     const id=location.hash.slice(1);
-    const target=document.getElementById(({part3:'part0',toc:'part0',templates:'lesson7'})[id]||id);
+    const target=document.getElementById(({part5:'how-to',part3:'part0',toc:'part0',templates:'lesson7'})[id]||id);
     const page=target?.closest('main > *') || document.getElementById('cover');
     if(page.classList.contains('inactive'))resetPractice();
     for(const el of pane.children)el.classList.toggle('inactive',el!==page);
@@ -220,13 +235,34 @@ function openPage(){
     window.scrollTo({top:0,behavior:'instant'});
     if(location.hash){page.tabIndex=-1;page.focus({preventScroll:true})}
 }
-addEventListener('hashchange',openPage);openPage();
+addEventListener('hashchange',openPage);
+document.addEventListener('click',e=>{
+    const a=e.target.closest('a[href^="#"]');
+    if(a && a.hash===location.hash && !e.ctrlKey && !e.metaKey){
+        e.preventDefault();
+        openPage();
+    }
+});
+openPage();
 """
 doc = read('layout.html')
 for key,value in dict(style=read('reader.css'),sidebar=side,pages=pages,art=png('cover-art.png'),logo=png('lu.png'),script=script).items():
     doc = doc.replace('{{'+key+'}}',value)
 assert set(re.findall('href="#([^"]+)"',doc)) <= set(re.findall(' id="([^"]+)"',doc))
-target = out/'index.html'
+# Catch broken lesson handoffs before publishing.
+anchors = re.findall(r' id="([^"]+)"',doc)
+assert len(anchors) == len(set(anchors))
+articles = re.findall(r'<article [^>]*id="([^"]+)"[^>]*>(.*?)</article>',doc,re.S)
+assert len(articles) == len(ids) + len(openers)
+for position,(slug,body) in enumerate(articles):
+    assert f'href="#{slug}"' in side
+    before = articles[position-1][0] if position else "cover"
+    after = articles[position+1][0] if position+1<len(articles) else "cover"
+    assert re.findall('href="#([^"]+)"',body.split('<nav class="steps">')[-1]) == [before,after]
+    if slug.startswith("lesson"):
+        assert all(f'<h2>{label}</h2>' in body for label in ("Before You Begin","Textbook Instructions","Check Your Work","What to Submit"))
+        assert f'lesson{int(slug[6:]):02}/' in body
+target = out/'index.html' 
 target.write_text(doc,encoding='utf-8')
 if '--test' in sys.argv or '--pdf' in sys.argv:
     from playwright.sync_api import sync_playwright
@@ -242,7 +278,7 @@ if '--test' in sys.argv or '--pdf' in sys.argv:
             p.click('.sidebar-unit a[href="#lesson6"]')
             p.goto(target.as_uri()+'#extract')
             p.wait_for_selector('#extract[open]')
-            for slug in ['materials','workspace','downloads','local-remote','site']+['lesson'+str(i) for i in range(1,13)]:
+            for slug in ['materials','downloads','site']+['lesson'+str(i) for i in range(1,13)]:
                 p.goto(target.as_uri()+'#'+slug)
                 box = p.locator('#'+slug+' input').first
                 box.check()
