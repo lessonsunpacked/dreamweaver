@@ -150,7 +150,32 @@ openers = {
         "You have three photographs and room for one at the top of your portfolio. Which one would you choose? Think about who will visit the site and what you want them to learn about your work from that first image.",
         "Choose examples of your own work and sketch how visitors will move through four pages. You’ll build and test the site on your computer, then publish it with GitHub Pages. Try opening the live site on a phone. Can a visitor find your strongest example and tell what you contributed?"),
 }
+def review_sheet(lines):
+    paths = [
+        'M3 4h18v16H3z M3 9h18 M9 9v11 M6 6.5h1',
+        'M3 4h18v16H3z M3 17l6-6 4 4 3-3 5 5 M16 8a1.5 1.5 0 1 0 .01 0',
+        'M3 7h9m4 0h5M3 17h4m4 0h10M16 7a2 2 0 1 1-4 0 2 2 0 1 1 4 0M11 17a2 2 0 1 1-4 0 2 2 0 1 1 4 0',
+        'M12 2l9 4v6q-1 6-9 10-8-4-9-10V6z M8 12l3 3 5-6'
+    ]
+    groups = []
+    for line in lines:
+        if line.startswith('## '):
+            groups.append((line[3:], []))
+        else:
+            assert line.startswith('[] ')
+            title,detail = line[3:].split(' | ')
+            groups[-1][1].append(f'<li><label><input type="checkbox" autocomplete="off"><span><strong>{inline(title)}</strong>{inline(detail)}</span></label></li>')
+    total=sum(len(items) for _,items in groups)
+    assert total==14
+    parts=[f'<div class="review-progress"><div><strong>Portfolio review</strong><output aria-live="polite">0 of {total} checked</output></div><progress aria-label="Portfolio review" max="{total}" value="0"></progress><p>Checkmarks clear when you refresh or leave this page.</p></div>']
+    for path,(title,items) in zip(paths,groups,strict=True):
+        icon=f'<svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{path}"/></svg>'
+        parts.append(f'<section class="review-group"><h2>{icon}{inline(title)}</h2><ul class="tasks">{"".join(items)}</ul></section>')
+    parts.append('<div class="review-end"><h2>What counts as evidence?</h2><p>Give the filename and section for each item. For example, “showcase.html, second project, Design Steps list.” For a test, describe what you tried and what happened.</p><a href="#launch">Review Phase 3 submission instructions →</a></div>')
+    return ''.join(parts)
+
 side = pages = ''
+
 k = 0
 for i,(title,items) in zip([0,1,2,4],sections):
     heading = f'<a href="#part{i}">{title}</a>'
@@ -162,10 +187,8 @@ for i,(title,items) in zip([0,1,2,4],sections):
     for j,item in enumerate(items,1):
         key,*body = entries[k]
         if key == "checklist":
-            checklist = "\n".join(body)
-            payload = base64.b64encode(("Portfolio release checklist\n\n"+re.sub(r'\[([^]]+)\]\(#[^)]+\)',r'\1',checklist).replace('[] ', '[ ] ').replace('## ', '')).encode()).decode()
-            blocks['@checklist'] = f'<p><a download="Portfolio-Checklist.txt" href="data:text/plain;charset=utf-8;base64,{payload}">Download a blank checklist (.txt)</a></p>'
-            body.insert(1, '@checklist')
+            blocks['@checklist'] = review_sheet(body[1:])
+            body = [body[0], '@checklist']
         label = {2:f'Lesson {j} — ',}.get(i,'')
         link = f'<li><a href="#{key}"><b>{label}</b>{item}</a></li>'
         side += link
@@ -239,6 +262,13 @@ for(const panel of pane.querySelectorAll('.watch')){
         });
     }
 }
+const review=pane.querySelector('#checklist');
+const meter=review.querySelector('progress');
+function syncReview(){
+    meter.value=review.querySelectorAll('.tasks input:checked').length;
+    review.querySelector('output').textContent=meter.value+' of '+meter.max+' checked';
+}
+review.addEventListener('change',syncReview);
 function resetPractice(){
     for(const panel of pane.querySelectorAll('.watch[open]')){
         panel.querySelector('video').pause();
@@ -246,6 +276,7 @@ function resetPractice(){
     }
     for(const box of pane.querySelectorAll('.unpack[open]'))box.open=false;
     for(const box of pane.querySelectorAll('.tasks input:checked')) box.checked=false;
+    syncReview();
     for(const answer of pane.querySelectorAll('.answer[open]')) answer.open=false;
 }
 addEventListener('pageshow',resetPractice);

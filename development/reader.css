@@ -202,3 +202,32 @@ a.frame{display:block;color:inherit;text-decoration:none}
 .rubric b span{display:inline}
 }
 @media print{.guide .rubric{font-size:11px}.rubric :is(th,td){padding:4px}}
+
+/* Portfolio review */
+#checklist .review-progress{margin:24px 0 32px;background:#430934;color:white;border-radius:14px;padding:19px 24px}
+.review-progress div{display:flex;justify-content:space-between;align-items:baseline;gap:5px 14px;flex-wrap:wrap}
+.review-progress output{font-size:15px;font-weight:600;font-variant-numeric:tabular-nums;color:#ffe0f3}
+.review-progress progress{display:block;appearance:none;width:100%;height:7px;border:none;border-radius:6px;overflow:hidden;background:#784265;margin:11px 0}
+.review-progress progress::-webkit-progress-bar{background:#784265}
+.review-progress progress::-webkit-progress-value{background:#ffaddb;border-radius:6px}
+.review-progress progress::-moz-progress-bar{background:#ffaddb}
+#checklist .review-progress p{font-size:14px;color:#f9e3f1;margin:0}
+#checklist .review-group{margin:0 0 32px}
+#checklist .review-group h2{display:flex;align-items:center;gap:12px;margin:0;padding:0 0 12px;border-bottom:2px solid #9a3977;font-size:1.22em;break-after:avoid}
+.review-group svg{color:#85125f;flex-shrink:0;padding:8px;width:39px;height:39px;border-radius:10px;background:#faeaf4}
+#checklist .review-group ul{margin:0}
+#checklist .review-group li{margin:0;border-color:#ecdee7}
+#checklist .review-group label{padding:15px 8px;gap:15px;line-height:1.5;color:#5e4858;font-size:16px}
+.review-group label strong{display:block;font-size:17px;line-height:1.4;margin-bottom:3px;color:#390831}
+#checklist .review-group input{width:21px;height:21px;margin:2px 0 0;accent-color:#80125b}
+#checklist .review-group label:has(:checked){background:#fcf4f9}
+.review-end{padding:19px 24px;border-left:4px solid #82115e;background:#fcf4f9;border-radius:0 12px 12px 0;font-size:16px;break-inside:avoid}
+#checklist .review-end h2{margin:0;font-size:19px}
+.review-end a{font-weight:600}
+@media(max-width:550px){
+#checklist .review-progress,.review-end{padding:15px 16px}
+#checklist .review-group label{padding:14px 0;gap:12px}
+#checklist .review-group h2{font-size:20px}
+.review-progress div{font-size:16px}
+}
+@media print{#checklist .review-progress,.review-end a{display:none}#checklist .review-group label{font-size:13px;padding:7px 0}.review-group label strong{font-size:14px}}

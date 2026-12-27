@@ -88,31 +88,30 @@ If you include the [interactive component](#interactive) or [media practice](#me
 ## Submission Checklist
 [] I checked the live site on a phone and a desktop, including keyboard navigation and the contact form.
 [] I removed private information and verified permission to use each asset.
-[] I recorded evidence for all 14 items on the [final checklist](#checklist), including a fix and its retest result.
+[] I reviewed the [final checklist](#checklist) and can show where I met each requirement, including a fix I retested.
 [] I opened both URLs while signed out and confirmed that the latest version is available.
 ## Evaluation Rubric
 @rubric3
 ## What to Submit
-Provide the current repository URL, the live GitHub Pages URL and the completed [checklist](#checklist). Keep the published site available for grading.
+Use your course submission form to provide your repository URL, live GitHub Pages URL and evidence for the 14 [checklist items](#checklist). Keep the published site available for grading.
 ---
 checklist
-Record your evidence in a separate document. These checkmarks are temporary. Compare your site with the [requirements](#requirements). For each item, record the filename and section or approximate line number. Use “All pages” for sitewide features.
-Name __________________________________________
-Repository URL __________________________________
-Live site URL ____________________________________
-## Where implemented
-[] Four linked pages and navigation __________________
-[] One h1 per page and logical headings ______________
-[] Home introduction and About skills ________________
-[] Three entries with descriptions and images __________
-[] Alternative text for images ________________________
-[] Two unordered lists _____________________________
-[] Two ordered lists _______________________________
-[] Layout and visual CSS files _______________________
-[] Contact details and three labeled fields _____________
-[] Form validation and clear delivery or demo notice ___
-[] Keyboard, contrast and mobile navigation checks _____
-[] Public files checked for privacy and permissions _____
-[] Issue, change and retest result _____________________
-[] Live site tested while signed out ___________________
-Example — showcase.html, second project, “Design steps” ordered list.
+Open your published portfolio in another tab. Follow the steps below as a visitor would, then use your course submission form to report what you found.
+## Pages & Navigation
+[] Visit all four pages | Use the same menu to reach Home, About, Showcase and Contact. Return to Home from each page.
+[] Check the heading order | Look for one h1 on each page. Make sure the remaining headings describe the sections beneath them.
+[] Read your introduction | Home introduces your work. About explains your background and skills.
+## Showcase & Content
+[] Review three or more projects | Give each entry a title, a short description and a relevant image.
+[] Check the image descriptions | Describe meaningful images with alt text. Use an empty alt attribute for decorative images.
+[] Find two unordered lists | Use bullets for items that can appear in any order, such as skills or tools.
+[] Find two ordered lists | Use numbers when the sequence matters, such as the steps in a project.
+## Styling & Contact
+[] Check both style sheets | Confirm that every page loads the external layout and visual style sheets.
+[] Review the Contact page | Show a safe contact method and label the Name, Email and Message fields.
+[] Try the form with sample data | Test a missing field and an invalid email. Check that visitors can tell whether the form sends a message or runs as a demo.
+## Testing & Release
+[] Test keyboard and mobile access | Tab through links and fields. Look for visible focus, readable contrast and a working menu on your phone.
+[] Review public files | Remove private details. Verify that you have permission to publish each image and media file.
+[] Retest a fix | Repeat the steps that revealed a problem. Be ready to explain the issue, your change and the result.
+[] Open both links while signed out | Check that the repository opens and the live website shows your latest changes.
