@@ -18,6 +18,13 @@ Use an independent site root for each extracted lesson. Each submission preserve
 
 ## Lesson review
 
+### Lesson assessment tasks
+
+- [ ] **Lessons 1–4 · Self-report quizzes.** Design the questions and decide how to handle scoring and attempts in Canvas. Update the Companion and Canvas instructions together. The current screenshot, PDF and ZIP instructions below are superseded for these four lessons. The separate Phase 1 proposal is unchanged.
+- [ ] **Lessons 5–12 · Submission instructions.** Write instructions for each of the eight lessons. Specify what to submit, how to prepare and name the files or links, where to submit in Canvas and how to verify the submission. Check each lesson individually, including the PDF in Lesson 5 and the links in Lesson 11.
+
+### Current Companion evidence to reconcile
+
 | Lesson | Focus and correction | Evidence in the companion |
 |---|---|---|
 | 1 | Help, saved workspace, browser comparison, retired Extract | PNG or two captures in one PDF |
