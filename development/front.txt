@@ -18,7 +18,7 @@ You can begin without prior HTML or CSS experience. In your first lesson, you wi
 ---
 how-to
 Before you start each lesson in Adobe Dreamweaver Classroom in a Book (2022 release), read the matching lesson guide in this companion. It tells you which files to open, which steps to skip or replace, and what to submit.
-Read the Lesson Completion Checklist at the end of each guide before starting each lesson so you know what to focus on. Return to it after the exercises to see what you can explain, what you can do and what to revisit.
+Before starting the exercises, review the Lesson Completion Checklist near the end of the guide. You’ll find it just above What to Submit. Return to it after the exercises to see what you can explain, what you can do and what to revisit.
 ## Your learning routine
 @routine
 For example, [Lesson 11](#lesson11) tells you which link exercise to complete in the book and when to switch to your own website. Reading the guide first saves you from setting up an FTP server you won’t use.
@@ -37,11 +37,13 @@ The sentence above a guide tells you when to use it. Some guides need an interne
 Check which folder the guide asks you to use. In Dreamweaver’s Files panel, select the matching site before opening a page. Two lessons can contain files with the same name.
 ### 2. Textbook Instructions
 Follow the book in order. Look here for changes to a tool or an exercise and for practice that uses your own work.
-### 3. What to Submit
-Complete the self-report quiz for every lesson in your course site. Keep this checklist open in a separate tab while you answer. Lessons 1–4 require only the quiz. For Lessons 5–12, also submit the PDF, ZIP or links and explanation specified in the lesson. Follow your instructor’s directions.
-@guide workspace
-### 4. Lesson Completion Checklist
+### 3. Lesson Completion Checklist
 Use What You Should Know to explain the ideas in your own words. Under What You Should Be Able to Do, mark the tasks you completed. Use Check Your Work to verify the results in Dreamweaver or a browser. Leave unfinished items unchecked. Checkmarks clear when you leave or reload the page. They do not submit your answers.
+### 4. What to Submit
+Complete the Self-Report Quiz for every lesson in your course site. Keep the checklist open in a separate tab while you answer.
+- Lessons 1–4 require only the Self-Report Quiz.
+- Lessons 5–12 also require a Lesson Assignment. Follow the instructions for the PDF, ZIP or links and verification sentence at the end of each guide.
+@guide workspace
 ## When do I work on my portfolio?
 A portfolio is a website that introduces you and shows examples of your work. You’ll build yours in the [Term Project](#overview). Keep it separate from the textbook exercises.
 - After Lesson 4, [plan four pages](#proposal). Revisit your sketches during Lesson 5.

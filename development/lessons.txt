@@ -5,10 +5,8 @@ Use the Standard workspace. Find the images folder and open the example page nam
 ## Textbook Instructions
 Follow the book’s workspace tour. If the overview mentions Extract, skip that tool. Its replacement is covered in [Lesson 6](#lesson6). You do not need to learn HTML to explore the views.
 @unpack workspace-or-page
-## What to Submit
-Complete the Lesson 1 self-report quiz in your course site. Use the checklist below to report what you can explain, what you did and what you verified. Keep your practice files for review.
 ## Lesson Completion Checklist
-Check only what you can explain, do or verify. Your checkmarks clear when you leave this page. Record your answers in the course quiz.
+Check only what you can explain, do or verify. Your checkmarks clear when you leave this page. Record your answers in the Self-Report Quiz.
 ### What You Should Know
 [] I can explain why switching views does not change the file I am editing.
 [] I can tell when to use Code, Live or Split view and describe one limitation of Live view.
@@ -21,6 +19,10 @@ Check only what you can explain, do or verify. Your checkmarks clear when you le
 [] I checked that the filename stayed the same as I switched views.
 [] I reopened the example from lesson01 and compared Live view with the same page in a browser.
 [] I restored my saved workspace and verified the panel layout.
+## What to Submit
+### 1. Self-Report Quiz
+Complete the Lesson 1 Self-Report Quiz in your course site using the Lesson Completion Checklist above.
+Keep your practice files for review. No file upload is required.
 ---
 lesson2
 ## Before You Begin
@@ -28,10 +30,8 @@ lesson2
 The supplied folder contains a note instead of a starter page. Create the HTML document as directed in the book and save it inside lesson02.
 ## Textbook Instructions
 Follow the HTML exercises in order. Use the filenames in the book. If your editor adds a second extension, correct it before continuing.
-## What to Submit
-Complete the Lesson 2 self-report quiz in your course site. Use the checklist below to report what you can explain, what you did and what you verified. Keep your practice files for review.
 ## Lesson Completion Checklist
-Check only what you can explain, do or verify. Your checkmarks clear when you leave this page. Record your answers in the course quiz.
+Check only what you can explain, do or verify. Your checkmarks clear when you leave this page. Record your answers in the Self-Report Quiz.
 ### What You Should Know
 [] I can explain how the head and body serve different purposes.
 [] I can explain why a browser tab title and a visible heading can differ.
@@ -44,6 +44,10 @@ Check only what you can explain, do or verify. Your checkmarks clear when you le
 [] I reopened the saved page in a browser and compared the tab title with the main heading.
 [] I checked that nested tags close in the correct order.
 [] I read the headings alone to see whether they guide readers to the right section.
+## What to Submit
+### 1. Self-Report Quiz
+Complete the Lesson 2 Self-Report Quiz in your course site using the Lesson Completion Checklist above.
+Keep your practice files for review. No file upload is required.
 ---
 lesson3
 ## Before You Begin
@@ -53,10 +57,8 @@ Start with the practice files in this lesson. Use the supplied finished example 
 Follow the CSS exercises. When the book asks you to attach a style sheet, check that it belongs to this lesson. If a rule changes the wrong element, try the example below.
 @guide selectors
 In a practice copy, give the same paragraph two color rules with identical selectors. Predict which color wins, then switch their order. With equal priority and specificity, the later declaration wins. Explain what changed.
-## What to Submit
-Complete the Lesson 3 self-report quiz in your course site. Use the checklist below to report what you can explain, what you did and what you verified. Keep your practice files for review.
 ## Lesson Completion Checklist
-Check only what you can explain, do or verify. Your checkmarks clear when you leave this page. Record your answers in the course quiz.
+Check only what you can explain, do or verify. Your checkmarks clear when you leave this page. Record your answers in the Self-Report Quiz.
 ### What You Should Know
 [] I can explain how content, padding, borders and margins affect spacing.
 [] I can distinguish inheritance from a rule applied directly to an element.
@@ -69,6 +71,10 @@ Check only what you can explain, do or verify. Your checkmarks clear when you le
 [] I reversed two equally specific color rules in the same style sheet and explained which color won.
 [] I reopened my saved practice page and confirmed that its linked styles loaded.
 [] I left the original files unchanged where the book asked me to discard edits.
+## What to Submit
+### 1. Self-Report Quiz
+Complete the Lesson 3 Self-Report Quiz in your course site using the Lesson Completion Checklist above.
+Keep your practice files for review. No file upload is required.
 ---
 lesson4
 ## Before You Begin
@@ -76,11 +82,10 @@ lesson4
 Locate Sass/_base.scss and images/favcity-logo.jpg. The book has you create myfirstpage.html.
 ## Textbook Instructions
 Follow the coding exercises. In the preprocessor section, select the Sass folder inside lesson04. Check the CSS output location in this site’s settings if the page does not pick up the new styles.
-## What to Submit
-Complete the Lesson 4 self-report quiz in your course site. Use the checklist below to report what you can explain, what you did and what you verified. Keep your practice files for review.
-If you are building a portfolio, begin [Phase 1](#proposal) after this exercise.
+### Portfolio Connection
+If you are building a portfolio, begin [Phase 1](#proposal) after this lesson.
 ## Lesson Completion Checklist
-Check only what you can explain, do or verify. Your checkmarks clear when you leave this page. Record your answers in the course quiz.
+Check only what you can explain, do or verify. Your checkmarks clear when you leave this page. Record your answers in the Self-Report Quiz.
 ### What You Should Know
 [] I can explain how a browser uses generated CSS and why I edit the SCSS source.
 [] I can explain how a missing closing tag can affect the page structure.
@@ -93,6 +98,10 @@ Check only what you can explain, do or verify. Your checkmarks clear when you le
 [] I matched opening and closing tags in Split view and resolved any reported errors.
 [] I located both favorite-styles.scss and favorite-styles.css and checked that the page links to the CSS file.
 [] I reopened myfirstpage.html in a browser and checked the image and navigation.
+## What to Submit
+### 1. Self-Report Quiz
+Complete the Lesson 4 Self-Report Quiz in your course site using the Lesson Completion Checklist above.
+Keep your practice files for review. No file upload is required.
 ---
 lesson5
 ## Before You Begin
@@ -100,12 +109,8 @@ lesson5
 Find the desktop, tablet and phone mockups. Use the HTML previews to compare them.
 ## Textbook Instructions
 Follow the planning and wireframe activities. Choose one visitor task and trace how the design supports it at two screen sizes. If you completed Phase 1, compare your sketch with one site you researched. Explain what you would keep or change and why.
-## What to Submit
-Complete the Lesson 5 self-report quiz in your course site. Use the checklist below to report what you can explain, what you did and what you verified.
-Submit LastName_FirstName_L05.pdf with your sketch or wireframe and a short explanation of the design choice. You can insert a clear photo of a hand sketch into the PDF.
-@guide workspace
 ## Lesson Completion Checklist
-Check only what you can explain, do or verify. Your checkmarks clear when you leave this page. Record your answers in the course quiz.
+Check only what you can explain, do or verify. Your checkmarks clear when you leave this page. Record your answers in the Self-Report Quiz.
 ### What You Should Know
 [] I can explain how the audience and purpose of a site influence its layout.
 [] I can distinguish a thumbnail sketch, a wireframe and a detailed mockup.
@@ -116,6 +121,12 @@ Check only what you can explain, do or verify. Your checkmarks clear when you le
 ### Check Your Work
 [] I checked that someone can follow the task from my labeled sketch.
 [] I opened the PDF and confirmed that both the sketch and my explanation are readable.
+## What to Submit
+### 1. Self-Report Quiz
+Complete the Lesson 5 Self-Report Quiz in your course site using the Lesson Completion Checklist above.
+### 2. Lesson Assignment
+Submit LastName_FirstName_L05.pdf with your labeled sketch or wireframe and a short explanation of how one design choice helps visitors on a smaller screen. You may include a clear photo of a hand-drawn sketch.
+@guide workspace
 ---
 lesson6
 ## Before You Begin
@@ -126,12 +137,8 @@ Follow the layout exercises. At each step that uses the retired Extract panel, u
 @unpack extract
 Use the styling reference below to compare colors, spacing and text effects as you work. Review [how to read selectors](#selectors) if you are unsure which element a rule affects.
 @guide city-style
-## What to Submit
-Complete the Lesson 6 self-report quiz in your course site. Use the checklist below to report what you can explain, what you did and what you verified.
-Submit LastName_FirstName_L06.zip containing lesson06. Include the layout you built, its style sheets and the exported images it uses. Keep the original PSD in your working folder. If upload size is a problem, ask your instructor before omitting source files.
-@guide workspace
 ## Lesson Completion Checklist
-Check only what you can explain, do or verify. Your checkmarks clear when you leave this page. Record your answers in the course quiz.
+Check only what you can explain, do or verify. Your checkmarks clear when you leave this page. Record your answers in the Self-Report Quiz.
 ### What You Should Know
 [] I can explain how Bootstrap rows and columns organize a layout.
 [] I can explain why a Bootstrap rule might override my custom style.
@@ -144,6 +151,13 @@ Check only what you can explain, do or verify. Your checkmarks clear when you le
 [] I compared the logo, heading type and button gradient with the PSD.
 [] I reopened the page in a browser and checked the navigation, main content and background images.
 [] I extracted my ZIP elsewhere and confirmed that the layout and assets still load.
+## What to Submit
+### 1. Self-Report Quiz
+Complete the Lesson 6 Self-Report Quiz in your course site using the Lesson Completion Checklist above.
+### 2. Lesson Assignment
+Submit LastName_FirstName_L06.zip containing the completed lesson06 folder. Include your layout, style sheets and exported images.
+Keep the original PSD in your working folder. If the ZIP exceeds the upload limit, ask your instructor before leaving out any source files.
+@guide workspace
 ---
 lesson7
 ## Before You Begin
@@ -152,13 +166,10 @@ Find mylayout.html and favorite-styles.css in this lesson’s folder.
 ## Textbook Instructions
 Follow the template exercises. Check the active site before saving a template or applying changes to several pages.
 @guide lesson-templates
-## What to Submit
-Complete the Lesson 7 self-report quiz in your course site. Use the checklist below to report what you can explain, what you did and what you verified.
-Submit LastName_FirstName_L07.zip containing lesson07. Include the template, a page made from it and the supporting styles and images. Keep their relative locations intact.
-@guide workspace
-If you are building a portfolio, continue to [Phase 2](#implementation). Keep the draft on your computer.
+### Portfolio Connection
+If you are building a portfolio, continue to [Phase 2](#implementation) and keep your draft on your computer.
 ## Lesson Completion Checklist
-Check only what you can explain, do or verify. Your checkmarks clear when you leave this page. Record your answers in the course quiz.
+Check only what you can explain, do or verify. Your checkmarks clear when you leave this page. Record your answers in the Self-Report Quiz.
 ### What You Should Know
 [] I can explain which areas a template controls and which a child page can change.
 [] I can explain why template files and child pages belong in different folders.
@@ -171,6 +182,13 @@ Check only what you can explain, do or verify. Your checkmarks clear when you le
 [] I identified a locked area and an editable region on the child page.
 [] I confirmed that the shared change appeared while the page kept its own content.
 [] I extracted the ZIP and checked that the template, child page and assets kept their relative locations.
+## What to Submit
+### 1. Self-Report Quiz
+Complete the Lesson 7 Self-Report Quiz in your course site using the Lesson Completion Checklist above.
+### 2. Lesson Assignment
+Submit LastName_FirstName_L07.zip containing the completed lesson07 folder. Include your template, a page created from it and the supporting styles and images.
+Keep the template and child page in their original locations.
+@guide workspace
 ---
 lesson8
 ## Before You Begin
@@ -179,12 +197,8 @@ Use the supplied lesson08/Templates folder. Leave the template from Lesson 7 in 
 @guide lesson-templates
 ## Textbook Instructions
 Follow the text, list and table exercises. Use the resources in this lesson and keep the finished examples separate from your own pages.
-## What to Submit
-Complete the Lesson 8 self-report quiz in your course site. Use the checklist below to report what you can explain, what you did and what you verified.
-Submit LastName_FirstName_L08.zip containing lesson08. Include the pages demonstrating your text, lists and table, together with the template and supporting files.
-@guide workspace
 ## Lesson Completion Checklist
-Check only what you can explain, do or verify. Your checkmarks clear when you leave this page. Record your answers in the course quiz.
+Check only what you can explain, do or verify. Your checkmarks clear when you leave this page. Record your answers in the Self-Report Quiz.
 ### What You Should Know
 [] I can explain when a list or a table communicates information more clearly than a paragraph.
 [] I can explain how captions and column headings help readers understand data.
@@ -197,6 +211,12 @@ Check only what you can explain, do or verify. Your checkmarks clear when you le
 [] I checked heading levels and list order and ran Spell Check on each page, reviewing names individually.
 [] I read a row across each table and matched its values to the column headings.
 [] I opened the pages from an extracted ZIP and checked both tables and their styles.
+## What to Submit
+### 1. Self-Report Quiz
+Complete the Lesson 8 Self-Report Quiz in your course site using the Lesson Completion Checklist above.
+### 2. Lesson Assignment
+Submit LastName_FirstName_L08.zip containing the completed lesson08 folder. Include your pages with formatted text, lists and tables, along with the template and supporting files.
+@guide workspace
 ---
 lesson9
 ## Before You Begin
@@ -208,12 +228,8 @@ Follow the image exercises. When deciding what to write for an image description
 ## Practice with media
 Use a separate local practice page with media you have permission to use. Add audio, a captioned video and another embedded object with a fallback link. Test the controls with the keyboard. Continue the social link exercise in Lesson 10. Keep this practice separate from the textbook ZIP.
 @unpack media
-## What to Submit
-Complete the Lesson 9 self-report quiz in your course site. Use the checklist below to report what you can explain, what you did and what you verified.
-Submit LastName_FirstName_L09.zip containing lesson09. Include your edited pages, the images they display and their supporting files.
-@guide workspace
 ## Lesson Completion Checklist
-Check only what you can explain, do or verify. Your checkmarks clear when you leave this page. Record your answers in the course quiz.
+Check only what you can explain, do or verify. Your checkmarks clear when you leave this page. Record your answers in the Self-Report Quiz.
 ### What You Should Know
 [] I can explain how image dimensions differ from file size.
 [] I can explain when an image needs descriptive alternative text and when it needs empty alternative text.
@@ -227,6 +243,13 @@ Check only what you can explain, do or verify. Your checkmarks clear when you le
 [] I checked the alternative text of meaningful and decorative images.
 [] I tested the practice media controls with the keyboard.
 [] I verified the images in the extracted ZIP and kept the practice page separate.
+## What to Submit
+### 1. Self-Report Quiz
+Complete the Lesson 9 Self-Report Quiz in your course site using the Lesson Completion Checklist above.
+### 2. Lesson Assignment
+Submit LastName_FirstName_L09.zip containing the completed lesson09 folder. Include your edited pages, images and supporting files.
+Keep your separate practice page out of the ZIP.
+@guide workspace
 ---
 lesson10
 ## Before You Begin
@@ -239,12 +262,8 @@ Use this example to compare a mouse hover with keyboard focus.
 @guide link-states
 On a practice copy, test a relative link to another page, an external web address, an in-page link to a heading with an id and an email link. Check the email address without sending a message.
 Add a descriptive link to an organization’s public social profile on your [practice page](#media). Test it signed out. You do not need a personal account.
-## What to Submit
-Complete the Lesson 10 self-report quiz in your course site. Use the checklist below to report what you can explain, what you did and what you verified.
-Submit LastName_FirstName_L10.zip containing lesson10. Include all linked pages and the template, styles and assets needed to test the navigation.
-@guide workspace
 ## Lesson Completion Checklist
-Check only what you can explain, do or verify. Your checkmarks clear when you leave this page. Record your answers in the course quiz.
+Check only what you can explain, do or verify. Your checkmarks clear when you leave this page. Record your answers in the Self-Report Quiz.
 ### What You Should Know
 [] I can distinguish a relative path, an external URL and a fragment identifier.
 [] I can explain why a keyboard user needs a visible focus indicator.
@@ -257,6 +276,12 @@ Check only what you can explain, do or verify. Your checkmarks clear when you le
 [] I followed the menu to each destination and back in the extracted site.
 [] I used Tab to locate the focus outline and Enter to verify the destination.
 [] I checked the email address without sending a message and tested the social link while signed out.
+## What to Submit
+### 1. Self-Report Quiz
+Complete the Lesson 10 Self-Report Quiz in your course site using the Lesson Completion Checklist above.
+### 2. Lesson Assignment
+Submit LastName_FirstName_L10.zip containing the completed lesson10 folder. Include all linked pages, the template, style sheets and assets needed to test the navigation.
+@guide workspace
 ---
 lesson11
 In [Phase 2 of the Term Project](#implementation), you built a four-page website to introduce yourself, showcase your work and give visitors a way to contact you. That website is your portfolio. You’ve previewed it on your computer. How can you share it with someone else?
@@ -286,12 +311,10 @@ Open the next three Unpacked guides in order. After each guide, check the result
 [] I changed one sentence on my home page and verified the new wording at the same live address.
 ? Why does my local preview show the new sentence while my friend sees the old one? | Saving updates the file on your computer. Look for the sentence in index.html on GitHub. If it is missing, upload the saved file. If it is there, check the latest Pages deployment under Actions and refresh the live page once it succeeds.
 @guide troubleshooting
-## What to Submit
-Complete the Lesson 11 self-report quiz in your course site. Use the checklist below to report what you can explain, what you did and what you verified.
-Submit two labeled links, Repository and Live Website, plus one sentence describing a link you tested and the change you verified. Keep these same addresses for Phase 3. Leave the lesson11 folder on your computer.
-@guide workspace
+### Portfolio Connection
+Keep your repository and live website links for [Phase 3](#launch).
 ## Lesson Completion Checklist
-Check only what you can explain, do or verify. Your checkmarks clear when you leave this page. Record your answers in the course quiz.
+Check only what you can explain, do or verify. Your checkmarks clear when you leave this page. Record your answers in the Self-Report Quiz.
 ### What You Should Know
 [] I can distinguish my local files, the GitHub repository and the live website.
 [] I can explain why a local edit may not appear online until a new deployment finishes.
@@ -305,6 +328,16 @@ Check only what you can explain, do or verify. Your checkmarks clear when you le
 [] I followed the menu to every page and back and checked styles and images.
 [] I verified the revised sentence at the same live address.
 [] I labeled both URLs and described a link I tested and the change I verified.
+## What to Submit
+### 1. Self-Report Quiz
+Complete the Lesson 11 Self-Report Quiz in your course site using the Lesson Completion Checklist above.
+### 2. Lesson Assignment
+Submit two links and one sentence in your course site.
+- Repository — Link to your portfolio files on GitHub.
+- Live Website — Link to your published portfolio on GitHub Pages.
+- Verification — In one sentence, describe a link you tested and the change you verified on the live site.
+Keep the lesson11 folder on your computer.
+@guide workspace
 ---
 lesson12
 ## Before You Begin
@@ -318,12 +351,10 @@ Bootstrap supplies front-end layout and interface components. Server-side web fr
 Keep the Bootstrap files supplied with your lesson. If the built-in preview differs, open the saved page in a browser and resize the window.
 [] On a separate practice copy of your Showcase page outside project, add the expandable section below. Test the color transition with a mouse and keyboard, then check that the content remains usable with reduced motion. Keep practice files outside the lesson ZIP.
 @unpack interactive
-## What to Submit
-Complete the Lesson 12 self-report quiz in your course site. Use the checklist below to report what you can explain, what you did and what you verified.
-Submit LastName_FirstName_L12.zip containing lesson12. Include your responsive pages, style sheets and supporting files. Apply what you learned to your separate portfolio for [Phase 3](#launch).
-@guide workspace
+### Portfolio Connection
+Apply what you learned to your separate portfolio for [Phase 3](#launch).
 ## Lesson Completion Checklist
-Check only what you can explain, do or verify. Your checkmarks clear when you leave this page. Record your answers in the course quiz.
+Check only what you can explain, do or verify. Your checkmarks clear when you leave this page. Record your answers in the Self-Report Quiz.
 ### What You Should Know
 [] I can explain how a breakpoint changes a page layout.
 [] I can distinguish Bootstrap’s layout tools from a server framework that processes a request.
@@ -337,3 +368,10 @@ Check only what you can explain, do or verify. Your checkmarks clear when you le
 [] I compared phone, tablet and desktop widths for readable text, usable navigation and unintended horizontal scrolling.
 [] I checked that all table columns remain accessible on a narrow screen.
 [] I reopened the extracted pages in a browser and verified that styles and images loaded without the separate practice files.
+## What to Submit
+### 1. Self-Report Quiz
+Complete the Lesson 12 Self-Report Quiz in your course site using the Lesson Completion Checklist above.
+### 2. Lesson Assignment
+Submit LastName_FirstName_L12.zip containing the completed lesson12 folder. Include your responsive pages, style sheets and supporting files.
+Keep your separate practice page out of the ZIP.
+@guide workspace

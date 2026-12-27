@@ -39,7 +39,7 @@ routine = [
     ('M5 3h14v18H5zM9 8h6M9 12h6M9 16h3', 'Read the Companion', 'Open the matching lesson guide. Look for changes before you begin the exercises.'),
     ('M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14', 'Follow the Textbook', 'Keep the guide beside the book. Follow the exercises in order and apply the changes you found.'),
     ('M3 8l9-4 9 4-9 4zM3 8l-2 4 9 4 2-4 2 4 9-4-2-4M3 14v4l9 4 9-4v-4M12 15v7', 'Explore Unpacked', 'When the guide directs you to an Unpacked box, open it for help or replacement steps. Then return to the lesson.'),
-    ('M4 12l5 5L20 6', 'Lesson Completion Checklist', 'Review the checklist, verify your work and complete the quiz in your course site.')]
+    ('M4 12l5 5L20 6', 'Lesson Completion Checklist', 'Verify your work, then follow What to Submit at the end of the guide.')]
 blocks['@routine'] = '<ol class="reading-route">' + ''.join(
     f'<li><strong><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#771155" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" style="vertical-align:middle;margin-right:8px"><path d="{path}"/></svg>{label}</strong><span>{hint}</span></li>'
     for path,label,hint in routine) + '</ol>'
@@ -356,11 +356,19 @@ for position,(slug,body) in enumerate(articles):
     assert re.findall('href="#([^"]+)"',body.split('<nav class="steps">')[-1]) == [before,after]
     if slug.startswith("lesson"):
         assert all(f'<h2>{label}</h2>' in body for label in ("Before You Begin","Textbook Instructions","Lesson Completion Checklist","What to Submit"))
-        assert re.findall(r"<h2>(.*?)</h2>", body)[-2:] == ["What to Submit", "Lesson Completion Checklist"]
-        check = body.split("<h2>Lesson Completion Checklist</h2>")[1]
+        assert re.findall(r"<h2>(.*?)</h2>", body)[-2:] == ["Lesson Completion Checklist", "What to Submit"]
+        check, submit = body.split("<h2>Lesson Completion Checklist</h2>")[1].split("<h2>What to Submit</h2>")
         assert re.findall(r"<h3>(.*?)</h3>", check) == ["What You Should Know", "What You Should Be Able to Do", "Check Your Work"]
         assert check.count('<ul class="tasks">') == 3
-        assert f"Complete the Lesson {int(slug[6:])} self-report quiz" in body
+        number = int(slug[6:])
+        expected = ["1. Self-Report Quiz"] + (["2. Lesson Assignment"] if number >= 5 else [])
+        assert re.findall(r"<h3>(.*?)</h3>", submit.split("<details")[0]) == expected
+        assert f"Complete the Lesson {number} Self-Report Quiz in your course site using the Lesson Completion Checklist above." in submit
+        if number in (5, 6, 7, 8, 9, 10, 12):
+            ext = "pdf" if number == 5 else "zip"
+            assert f"LastName_FirstName_L{number:02}.{ext}" in submit
+        if number == 11:
+            assert all(label in submit for label in ("Repository", "Live Website", "Verification"))
         assert f'lesson{int(slug[6:]):02}/' in body
 target = out/'index.html' 
 target.write_text(doc,encoding='utf-8')

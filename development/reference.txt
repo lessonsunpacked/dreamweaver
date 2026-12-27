@@ -1,6 +1,6 @@
 workspace
 @only how-to
-Complete the self-report quiz for each lesson in your course site. Keep the practice files for Lessons 1–4. For Lessons 5–12, also check What to Submit for the required file or links and explanation.
+Complete the Self-Report Quiz for each lesson. For Lessons 5–12, also submit the Lesson Assignment listed under What to Submit.
 @only all
 Use your own name wherever you see LastName and FirstName. Keep a copy of your work until you receive feedback.
 @only zip
