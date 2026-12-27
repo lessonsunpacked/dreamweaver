@@ -35,6 +35,14 @@ route = [('part0','Before You Begin','You’re here. Learn how to use the book a
          ('part1','Getting Started','Install Dreamweaver, download the files and set up your first site.'),
          ('part2','Lesson Guides','Open the guide with the same number as the lesson in your book.'),
          ('part4','Term Project','Build your own portfolio in three phases. Check each rubric before you begin.')]
+routine = [
+    ('M5 3h14v18H5zM9 8h6M9 12h6M9 16h3', 'Read the Companion', 'Open the matching lesson guide. Look for changes before you begin the exercises.'),
+    ('M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14', 'Follow the Textbook', 'Keep the guide beside the book. Follow the exercises in order and apply the changes you found.'),
+    ('M3 8l9-4 9 4-9 4zM3 8l-2 4 9 4 2-4 2 4 9-4-2-4M3 14v4l9 4 9-4v-4M12 15v7', 'Explore Unpacked', 'When the guide directs you to an Unpacked box, open it for help or replacement steps. Then return to the lesson.'),
+    ('M4 12l5 5L20 6', 'Check Your Work', 'Test your work, then read What to Submit before turning it in.')]
+blocks['@routine'] = '<ol class="reading-route">' + ''.join(
+    f'<li><strong><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#771155" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" style="vertical-align:middle;margin-right:8px"><path d="{path}"/></svg>{label}</strong><span>{hint}</span></li>'
+    for path,label,hint in routine) + '</ol>'
 blocks['@route']='<ol class="reading-route">'+''.join(f'<li><a href="#{slug}">{name}</a><span>{hint}</span></li>' for slug,name,hint in route)+'</ol>'
 blocks['@template-map'] = ('<figure class="map"><figcaption>One site per lesson</figcaption><div class="tree">'
     + ''.join(row('folder',name,'Site root',row('folder','Templates','Templates for this site',row('file','*.dwt','Template files'))+row('file','*.html','Pages in this site')) for name in ('lesson07','lesson08'))
@@ -198,7 +206,8 @@ def review_sheet(lines):
     parts.append('<div class="review-end"><h2>What counts as evidence?</h2><p>Give the filename and section for each item. For example, “showcase.html, second project, Design Steps list.” For a test, describe what you tried and what happened.</p><a href="#launch">Review Phase 3 submission instructions →</a></div>')
     return ''.join(parts)
 
-side = pages = ''
+side = '<h2 style="margin:4px 10px 18px;font-size:16px;line-height:1.4;color:var(--ink)">Table of Contents</h2>'
+pages = ''
 
 k = 0
 for i,(title,items) in zip([0,1,2,4],sections):

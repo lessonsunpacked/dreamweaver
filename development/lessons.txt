@@ -150,7 +150,8 @@ Submit LastName_FirstName_L10.zip containing lesson10. Include all linked pages 
 @guide workspace
 ---
 lesson11
-Your portfolio opens on your computer. What address could you send to someone who has never used your computer? In this lesson, you’ll use GitHub Pages to publish your portfolio, then make one change and verify that a visitor can see it.
+In [Phase 2 of the Term Project](#implementation), you built a four-page website to introduce yourself, showcase your work and give visitors a way to contact you. That website is your portfolio. You’ve previewed it on your computer. How can you share it with someone else?
+In this lesson, you’ll publish your portfolio with GitHub Pages, make one change in Dreamweaver and check that visitors can see the update.
 ## Before You Begin
 You’ll use two sites in Dreamweaver. Check the name in the Files panel each time you switch.
 - lesson11 · Use the book’s files for the link exercise on your computer. Keep all twelve lesson folders private.
@@ -167,7 +168,7 @@ If you’re studying independently, use a small website you created and have per
 ### Publish with GitHub Pages
 Keep editing in Dreamweaver. Use GitHub.com in a browser to upload the files you want to share. GitHub Pages turns those files into the website your visitors open. You can leave your Dreamweaver site settings as they are.
 @flow
-Open the next three Unpacked guides in order. Complete the steps inside it, then check the result before continuing.
+Open the next three Unpacked guides in order. After each guide, check the result before moving on.
 @guide github
 [] I can see index.html at the top of my portfolio repository alongside my other pages and folders.
 @guide pages

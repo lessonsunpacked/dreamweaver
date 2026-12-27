@@ -17,7 +17,10 @@ You can begin without prior HTML or CSS experience. In your first lesson, you wi
 [Review the tools and materials](#materials) before creating your first site. Keep the browser, Dreamweaver and this companion available as you work.
 ---
 how-to
-Keep Adobe Dreamweaver Classroom in a Book (2022 release) open beside this companion. The book walks you through each exercise. The companion helps you choose the right files, handle steps that have changed and check your work before you submit it.
+Before you start each lesson in Adobe Dreamweaver Classroom in a Book (2022 release), read the matching lesson guide in this companion. It tells you which files to open, which steps to skip or replace, and what to submit.
+## Your learning routine
+@routine
+For example, [Lesson 11](#lesson11) tells you which link exercise to complete in the book and when to switch to your own website. Reading the guide first saves you from setting up an FTP server you won’t use.
 ## Where do I start?
 Use the sidebar or select Menu on a small screen. The four sections follow the order you’ll need them.
 @route
@@ -30,7 +33,7 @@ The sentence above a guide tells you when to use it. Some guides need an interne
 - For a required activity, follow the directions in the lesson. In [Lesson 11](#lesson11), the publishing guides walk you through putting your own portfolio online.
 ## How do I work through a lesson?
 ### 1. Before You Begin
-Select the lesson in Dreamweaver’s Files panel. Check the number before you open a page. Two lessons can contain files with the same name.
+Check which folder the guide asks you to use. In Dreamweaver’s Files panel, select the matching site before opening a page. Two lessons can contain files with the same name.
 ### 2. Textbook Instructions
 Follow the book in order. Look here for changes to a tool or an exercise and for practice that uses your own work.
 ### 3. Check Your Work
@@ -39,7 +42,7 @@ Try each check in Dreamweaver or a browser. If you see a question, predict the a
 For Lessons 1–4, complete the self-report quiz in your course site. Keep the practice files. From Lesson 5 onward, check the requested format before you prepare a PDF, ZIP or links. Your instructor’s directions take priority.
 @guide workspace
 ## When do I work on my portfolio?
-Keep textbook exercises private and separate from your own project. If you are completing the portfolio, use these milestones.
+A portfolio is a website that introduces you and shows examples of your work. You’ll build yours in the [Term Project](#overview). Keep it separate from the textbook exercises.
 - After Lesson 4, [plan four pages](#proposal). Revisit your sketches during Lesson 5.
 - After Lesson 7, [build a local draft](#implementation). Refine the content and navigation in Lessons 8–10.
 - In Lesson 11, publish your portfolio. After Lesson 12, [test the release](#launch) and submit both links and your evidence through your course site.
