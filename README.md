@@ -1,28 +1,25 @@
 # Adobe Dreamweaver · Course Companion
 
-Lessons Unpacked · CIT 174 · First Edition · Spring 2027 · **Review draft**
+[Read the companion](https://lessonsunpacked.github.io/dreamweaver/) · [Teaching alignment and release checks](PLAN.md)
 
-[Download the web companion](https://github.com/lessonsunpacked/dreamweaver/raw/refs/heads/main/docs/index.html) · [Development plan](PLAN.md)
+An independent Lessons Unpacked companion to Jim Maivald’s *Adobe Dreamweaver Classroom in a Book* (2022 release). Use your copy of the book and its authorized lesson files. Select the cover to open Before You Begin. Choose a lesson in the sidebar or the mobile menu.
 
-Open the HTML file in a browser. Select the cover to open the table of contents, or choose a topic from the sidebar. On a phone, use the menu in the upper right. Each topic has its own URL fragment. GitHub Pages is pending.
+## Stable links
 
-## Canvas link guide
-
-Append the fragment to the published site URL. Do not use a local file address in Canvas.
+Append a fragment to https://lessonsunpacked.github.io/dreamweaver/ to link directly from a course site.
 
 | Destination | Fragment |
 |---|---|
-| Cover and contents | `#cover`, `#toc` |
-| Getting Started | `#materials`, `#workspace`, `#downloads`, `#local-remote` |
-| Lesson Guides | `#lesson1` through `#lesson12` |
-| Supplements | `#extract`, `#templates`, `#fonts`, `#forms`, `#media`, `#interactive`, `#accessibility` |
-| Term Project | `#overview`, `#requirements`, `#proposal`, `#implementation`, `#launch`, `#checklist`, `#evaluation` |
-| Reference Guides | `#github`, `#pages`, `#ai`, `#troubleshooting` |
+| Welcome and setup | `#part0`, `#how-to`, `#part1`, `#materials`, `#downloads`, `#site` |
+| Lesson guides | `#part2`, `#lesson1` through `#lesson12` |
+| Practice and textbook alternatives | `#workspace-or-page`, `#extract`, `#accessibility`, `#media`, `#fonts`, `#interactive`, `#forms` |
+| Portfolio | `#part4`, `#overview`, `#requirements`, `#proposal`, `#implementation`, `#launch`, `#checklist`, `#evaluation` |
+| Inline help | `#workspace`, `#github`, `#pages`, `#local-remote`, `#ai`, `#troubleshooting` |
 
-## Review before release
+## Maintenance
 
-Compare the lesson guides with Canvas and test the workflows in Dreamweaver and Photoshop. Confirm project requirements, submission settings and rubric weights. The proposed Phase 1 professionalism maximum is 10 points, bringing the phase total to 100. No Canvas settings have been changed.
+Edit the text in [development](development/). Run `python3 development/build.py` with Python 3.10 or newer and commit the generated `docs/index.html` alongside the sources. The six shared guides come from reference.txt. The seven standalone Unpacked articles live in [docs/unpacked](docs/unpacked/) and load on demand. Preserve the compatibility redirect for old template bookmarks. Use the hosted version for illustrations, videos and interactive articles.
 
-Edit [development](development/) and rebuild [docs](docs/) before release. Keep student submissions, publisher lesson files, instructor contact details and grading imports out of this repository.
+Do not commit student work, the publisher’s exercise files, credentials or grading imports.
 
 Copyright © 2026 Ethan Akarapunchai. All rights reserved. Third-party materials remain subject to their respective terms.
