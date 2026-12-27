@@ -7,10 +7,24 @@
 <p>Build a practice contact form on a local page. Label it as a demonstration while it has no delivery service.</p>
 <h3>Create the controls</h3>
 <ul class="items"><li>Insert a form. Add Name, Email and Message using a text input, an email input and a textarea. Give each a unique id and a name. Match each label’s for value to the corresponding id.</li>
-<li>Mark required fields visibly and use the required attribute. Add a submit button. Use fictitious data to test a blank field and an incorrectly formatted email address.</li>
+<li>Mark required fields visibly and use the required attribute. Use a Check form button for a demo. Use a submit button only with an approved processing service. Use fictitious data to test a blank field and an incorrectly formatted email address.</li>
 </ul><h3>Explain what happens next</h3>
 <p>The browser checks constraints. The form action identifies the receiving endpoint. GET places values in the URL. POST sends them in the request body. A receiving service must still validate and process the data.</p>
 <p>GitHub Pages serves static files. It does not deliver form messages by itself. For a static demo, prevent submission and display a clear “Demo only — no message sent” notice. Never request private details.</p>
 
+<h3>Test a demo without sending data</h3>
+<p>In Code view, try this small example on a local practice page. The button checks the fields. It cannot send a message. Leave the notice visible. Use invented details only.</p>
+<pre style="white-space:pre-wrap;overflow-wrap:anywhere"><code>&lt;form id="demo"&gt;
+  &lt;p&gt;Demo only. All fields are required. No message will be sent.&lt;/p&gt;
+  &lt;label for="visitor"&gt;Name&lt;/label&gt;
+  &lt;input id="visitor" name="visitor" required&gt;
+  &lt;label for="reply"&gt;Email&lt;/label&gt;
+  &lt;input id="reply" name="reply" type="email" required&gt;
+  &lt;label for="message"&gt;Message&lt;/label&gt;
+  &lt;textarea id="message" name="message" required&gt;&lt;/textarea&gt;
+  &lt;button type="button" onclick="if (this.form.reportValidity()) this.form.querySelector('output').textContent='Valid demo. No message sent.'"&gt;Check form&lt;/button&gt;
+  &lt;output aria-live="polite"&gt;&lt;/output&gt;
+&lt;/form&gt;</code></pre>
+<p>Try an empty form, then an invalid address, then a valid example such as visitor@example.com. Check that the browser identifies the first invalid field and the final test displays a confirmation.</p>
 </article>
 <p><a href="../#forms">Open in the Dreamweaver companion</a></p></body></html>

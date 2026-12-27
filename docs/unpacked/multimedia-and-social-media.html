@@ -8,9 +8,21 @@
 <h3>Place the media</h3>
 <ul class="items"><li>Save web-ready copies in a media folder. Insert audio and video elements with playback controls. Set their sources to relative paths and leave autoplay off.</li>
 <li>Provide a transcript for audio and synchronized captions for video. Include descriptions of essential visual information.</li>
-<li>Try a second media object, such as an embedded map with a descriptive title and a direct link. Use a public venue for practice.</li>
+<li>Add another media object, such as an embedded map with a descriptive title and a direct link. Use a public venue for practice.</li>
 </ul><h3>Connect a social profile</h3>
-<p>Add a descriptive link to a professional profile you intend to share. Avoid publishing personal account information. Test the link while signed out and confirm keyboard access to media controls. Resize the page to check that the video fits.</p>
+<p>Add a descriptive link to a public organization’s social profile. Avoid publishing personal account information. Test the link while signed out and confirm keyboard access to media controls. Resize the page to check that the video fits.</p>
 
+<h3>Try it in Code view</h3>
+<p>Put your practice page beside a folder named media. Replace these sample filenames with your own. The VTT file contains timed captions for the video. Check that the captions can be turned on.</p>
+<pre style="white-space:pre-wrap;overflow-wrap:anywhere"><code>&lt;audio controls src="media/tour.mp3"&gt;&lt;/audio&gt;
+&lt;a href="media/transcript.txt"&gt;Read the tour transcript&lt;/a&gt;
+&lt;video controls style="max-width:100%" src="media/tour.mp4"&gt;
+  &lt;track kind="captions" src="media/tour.vtt" srclang="en" label="English" default&gt;
+&lt;/video&gt;
+&lt;object data="media/map.pdf" type="application/pdf" title="Visitor map"&gt;
+  &lt;p&gt;Use the map link below.&lt;/p&gt;
+&lt;/object&gt;
+&lt;a href="media/map.pdf"&gt;Open the visitor map (PDF)&lt;/a&gt;</code></pre>
+<p>Use a map you can share and describe the route in text. If the browser blocks local captions, try a local web preview. Keep the practice files private.</p>
 </article>
 <p><a href="../#media">Open in the Dreamweaver companion</a></p></body></html>
