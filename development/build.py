@@ -113,33 +113,30 @@ openers = {
         "A photo looks fine in Dreamweaver, but there’s a blank space where it should be on your published site. Where would you look first?",
         "Start with the copy on your computer. Find the photo, then check whether the same folder and filename appear on GitHub. Even a capital letter can make a difference. Come back to these guides whenever you need help tracing a missing file, preparing a ZIP, publishing your portfolio, or documenting your use of AI.")
 }
-side = full = pages = ''
+side = pages = ''
 k = 0
 for i,(title,items) in zip([0,1,2,4,5],sections):
     heading = f'<a href="#part{i}">{title}</a>'
     side += f'<section class="sidebar-unit"><h2>{heading}</h2><ul>'
     kicker,art,alt,first,second = openers[i]
-    full += f'<section id="contents-{i}"><h2><a style="font:inherit;color:inherit;text-underline-offset:4px" href="#part{i}">{title}</a></h2><ul>'
     pages += (f'<article class="guide opener" tabindex="-1" id="part{i}"><small>{kicker}</small><h1>{title}</h1>'
               f'<figure style="margin:1.2em 0"><img src="{art}.webp" width="881" height="437" style="display:block;width:100%;height:auto" alt="{alt}"></figure>'
-              f'<p>{first}</p><p>{second}</p><nav class="steps"><a href="#{ids[k-1] if k else "toc"}">Previous</a><a href="#toc">Contents</a><a href="#{ids[k]}">Next</a></nav></article>')
+              f'<p>{first}</p><p>{second}</p><nav class="steps"><a href="#{ids[k-1] if k else "cover"}">Previous</a><a href="#{ids[k]}">Next</a></nav></article>')
     for j,item in enumerate(items,1):
         key,*body = entries[k]
         label = {2:f'Lesson {j} — ',}.get(i,'')
         link = f'<li><a href="#{key}"><b>{label}</b>{item}</a></li>'
         side += link
-        full += link
-        prev = ids[k-1] if k else 'toc'
+        prev = ids[k-1] if k else 'cover'
         nxt = ids[k+1] if k+1<len(ids) else 'cover'
         if j == 1:
             prev = f'part{i}'
         if j == len(items):
             nxt = {0:'part1',1:'part2',2:'part4',4:'part5'}.get(i,nxt)
-        steps = f'<nav class="steps"><a href="#{prev}">Previous</a><a href="#toc">Contents</a><a href="#{nxt}">{"Next" if nxt!="cover" else "Cover"}</a></nav>'
+        steps = f'<nav class="steps"><a href="#{prev}">Previous</a><a href="#{nxt}">{"Next" if nxt!="cover" else "Cover"}</a></nav>'
         pages += f'<article class="guide" tabindex="-1" id="{key}" data-page="{k+3}"><small>{title} · Review draft</small><h1>{label}{item}</h1>{format_body(body)}{steps}</article>'
         k += 1
     side += '</ul></section>'
-    full += '</ul></section>'
 assert placed == set(topics)
 script = """
 const panel=document.querySelector('.contents-panel'), small=matchMedia('(max-width:900px)');
@@ -149,6 +146,10 @@ panel.addEventListener('click',e=>{if(small.matches&&e.target.closest('a'))panel
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&small.matches&&panel.open){panel.open=false;panel.querySelector('summary').focus()}});
 function highlight(){for(const a of panel.querySelectorAll('a')){if(a.hash==='#'+pane.querySelector(':scope > :not(.inactive)').id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')}}
 const pane=document.querySelector('main'),bookTitle=document.title;
+document.querySelector('.skip-link').addEventListener('click',e=>{
+    e.preventDefault();
+    pane.focus();
+});
 const onlineRoot='https://lessonsunpacked.github.io/dreamweaver/';
 for(const box of pane.querySelectorAll('.unpack')){
     let controller;
@@ -204,7 +205,7 @@ function resetPractice(){
 addEventListener('pageshow',resetPractice);
 function openPage(){
     const id=location.hash.slice(1);
-    const target=document.getElementById(({part3:'toc'})[id]||id);
+    const target=document.getElementById(({part3:'part0',toc:'part0'})[id]||id);
     const page=target?.closest('main > *') || document.getElementById('cover');
     if(page.classList.contains('inactive'))resetPractice();
     for(const el of pane.children)el.classList.toggle('inactive',el!==page);
@@ -216,14 +217,13 @@ function openPage(){
         target.querySelector('summary').focus({preventScroll:true});
         return;
     }
-    if(page.id==='toc'&&target!==page)target.scrollIntoView({behavior:'instant'});
-    else window.scrollTo({top:0,behavior:'instant'});
+    window.scrollTo({top:0,behavior:'instant'});
     if(location.hash){page.tabIndex=-1;page.focus({preventScroll:true})}
 }
 addEventListener('hashchange',openPage);openPage();
 """
 doc = read('layout.html')
-for key,value in dict(style=read('reader.css'),sidebar=side,contents=full,pages=pages,art=png('cover-art.png'),logo=png('lu.png'),script=script).items():
+for key,value in dict(style=read('reader.css'),sidebar=side,pages=pages,art=png('cover-art.png'),logo=png('lu.png'),script=script).items():
     doc = doc.replace('{{'+key+'}}',value)
 assert set(re.findall('href="#([^"]+)"',doc)) <= set(re.findall(' id="([^"]+)"',doc))
 target = out/'index.html'
@@ -250,11 +250,11 @@ if '--test' in sys.argv or '--pdf' in sys.argv:
                 p.reload()
                 assert not box.is_checked()
                 box.check()
-                p.goto(target.as_uri()+'#toc')
+                p.goto(target.as_uri()+'#cover')
                 p.go_back()
                 p.wait_for_selector('#'+slug+':visible')
                 assert not box.is_checked()
-            for slug in ids+[f'part{i}' for i in openers]+['toc','cover']:
+            for slug in ids+[f'part{i}' for i in openers]+['cover']:
                 p.goto(target.as_uri()+'#'+slug)
                 p.wait_for_selector('#'+slug+':visible',timeout=2000)
                 assert p.locator('main > :visible').count()==1
