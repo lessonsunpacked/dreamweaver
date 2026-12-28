@@ -211,3 +211,21 @@ The caption names the whole table. Each th with scope="col" identifies a column.
 ? Why did an entire row land in one cell? | Check which character separates the values in the source file. Undo the import and select the matching delimiter. Compare the resulting column count with the source.
 ? Why is the seminar table inside the festival table? | The insertion point was inside a table cell. Undo the paste or import. In Code view, find the closing table tag and place the cursor outside it in the intended editable region.
 ? Why can’t I edit this area? | Check that you opened events.html from lesson08 and selected an editable region. Keep the shared template structure intact.
+---
+bootstrap
+## What makes a class change the layout?
+Bootstrap is the name of a front-end framework. Its CSS already contains rules for classes such as row and col-md-6. Your HTML selects those rules by using the class names. A template gives you a starting page. A theme changes the visual styling. Other frameworks, such as Tailwind CSS, use their own class names.
+## Find the connection in Dreamweaver
+Open mylayout.html in Split view. In the head, find the link to the Bootstrap style sheet and follow its href in the Files panel. The filename or the comment at the top of the CSS may identify the version. Keep the file the lesson uses. Adding a second version can change the layout.
+Locate the link to favorite-styles.css. Keep it after Bootstrap and put your design changes there. When two ordinary rules have equal priority and specificity, the later rule wins. A more specific Bootstrap selector can still win. Inspect the element in your browser to see which rule applies.
+## Try two columns
+Use a temporary copy beside mylayout.html so the relative paths still work. In Code view, place this example inside the body, outside any existing row. Save and open the copy in a browser.
+code | <div class="container"> |   <div class="row"> |     <div class="col-md-6">Meeting point</div> |     <div class="col-md-6">Departure time</div> |   </div> | </div>
+The container holds the layout. The row groups columns. At the medium breakpoint and above, each col-md-6 uses six of twelve grid units. Together they fill one row. Below that breakpoint, these two blocks stack. The breakpoint depends on the version and settings in your files.
+## Predict, resize and check
+[] Make the window wide enough to see both labels side by side. Narrow it until Departure time moves below Meeting point.
+[] Change the first class to col-md-8 and the second to col-md-4. Save and refresh. At a wide width, the first column should take twice as much space as the second.
+[] Restore the original textbook layout by returning to mylayout.html. Remove the temporary copy before you compress lesson06.
+? Why are both labels stacked at every width? | Check that the Bootstrap CSS path resolves, each column sits directly inside the row and the preview is wide enough. The grid works with CSS alone.
+? Why did my custom color have no effect? | In the browser’s inspector, select the element and find the active color rule. Check that favorite-styles.css loaded, that your selector matches and that a more specific rule has not overridden it.
+? Why does the menu look right but fail to open? | Interactive components may require matching scripts. Compare the script links and their order with the textbook starter page. Keep the files from the same version together.

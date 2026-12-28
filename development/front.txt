@@ -14,7 +14,7 @@ Use the textbook to practice on the supplied website. Then decide how the same t
 ## Learn to see the code
 You can begin without prior HTML or CSS experience. In your first lesson, you will explore Dreamweaver with a page someone else has already made. Later you will change its words and appearance, then create pages of your own.
 ## Start here
-[Review the tools and materials](#materials) before creating your first site. Keep the browser, Dreamweaver and this companion available as you work.
+[Start with the Course Overview](#course-overview) before creating your first site. Keep the browser, Dreamweaver and this companion available as you work.
 ---
 how-to
 Before you start each lesson in Adobe Dreamweaver Classroom in a Book (2022 release), read the matching lesson guide in this companion. It tells you which files to open, which steps to skip or replace, and what to submit.
@@ -56,16 +56,66 @@ Look in your course site for deadlines, grading and policies. If AI use is permi
 Use Previous and Next to move between pages. Select the companion title to return to the cover.
 [Start with software and learning materials →](#materials)
 ---
+course-overview
+Imagine that a visitor opens your website on a phone. Can they find a sample of your work, understand what you contributed and contact you? By the end of this course, you’ll have built and tested a four-page portfolio that lets them do all three.
+## Two sites, two purposes
+Use the textbook’s Favorite City files to practice. Each lesson has its own folder and Dreamweaver site. Keep those files private. Build your portfolio separately, using your own content and assets you have permission to publish.
+## What you’ll learn
+- [Lessons 1–4](#lesson1) · Explore Dreamweaver, read HTML, style a page with CSS and edit code. Then [plan your portfolio](#proposal).
+- [Lessons 5–7](#lesson5) · Sketch a layout, build it with Bootstrap and use a template to keep pages consistent. Then [build your local portfolio](#implementation).
+- [Lessons 8–10](#lesson8) · Organize text, tables and images. Test whether a visitor can follow your navigation.
+- [Lessons 11–12](#lesson11) · Publish your portfolio, verify an update and test the layout at different widths. Then [document the final release](#launch).
+## How to complete each lesson
+Start with the matching [Companion guide](#how-to). Review the checklist, follow the textbook with the changes in the guide, then test your work in a browser. Return to your course site to submit your answers and files.
+- Complete a Self-Report Quiz for each of the 12 lessons. Checking a box here only helps you keep track while reading.
+- Lessons 5–12 also have an assignment. Submit one PDF for Lesson 5, one ZIP per lesson for Lessons 6–10 and 12, and one text entry with two links and a verification sentence for Lesson 11.
+- The [Term Project](#overview) has three separate submissions. Check each phase’s rubric before starting.
+## Start here
+Open the [Orientation Workshops](#orientation) with your syllabus beside you. Then [access your textbook](#textbook), [set up Dreamweaver](#materials), [download the files](#downloads) and [define your first site](#site).
+---
+orientation
+Keep your current syllabus and course site open. Work through these three activities before Lesson 1. Use your course site for any required responses. Keep notes separately. Checkmarks here are temporary.
+## 1. Pledge to Honor Code
+Read the academic integrity section of your syllabus. Imagine a classmate sends you a finished page after you ask for help with a broken link. What could you learn from the conversation while keeping the work your own?
+[] Find the rules for collaboration, outside code, images and AI assistance. Write down one kind of help you can use and one situation where you would ask first.
+[] Explain in your own words how you will credit a source. If a rule is unclear, ask your instructor before using that material.
+[] Write a sentence describing how you will keep your work original. If your course site includes a pledge, read and complete it there.
+## 2. Self-Survey for Online Learning
+Suppose you finish a page on one computer and need to continue on another. Where will you find the page, its images and its style sheets?
+[] Identify a computer where you can run Dreamweaver and a browser. Choose a private location for your working folders and a separate backup location.
+[] Set aside time to read, practice and test. Decide when you will start so you have time to ask for help.
+[] Identify one possible obstacle and a backup plan. For example, if you use a lab, check its hours and practice reopening a copy of a folder.
+## 3. Syllabus Deep-Dive
+Use the syllabus for your own section. Keep the answers somewhere you can find them later.
+[] Find the first deadline, the late work policy, the grading criteria and the best way to contact your instructor.
+[] Open [Lesson 1](#lesson1) and [Lesson 5](#lesson5) in separate tabs. Compare What to Submit. Which lesson asks for a PDF as well as a quiz?
+[] Locate the [project milestones](#overview) and the instructions for submitting work. If you need help, identify the lesson, the step, what you expected and what you saw.
+## Check your plan
+? What should I have found? | Both lessons have a Self-Report Quiz. Lesson 5 also requires one PDF. Keep your Lesson 1 practice files for review. Dates and course policies come from your current syllabus.
+Before moving on, confirm any required orientation submissions in your course site. Continue to [Access Your Textbook](#textbook).
+---
+textbook
+Use Jim Maivald’s Adobe Dreamweaver Classroom in a Book (2022 release). Choose the route that matches your copy. Check the [edition details](https://www.peachpit.com/store/adobe-dreamweaver-classroom-in-a-book-2022-release-9780137623303) if you’re unsure.
+## Read the Web Edition
+[Sign in to your Peachpit account](https://www.peachpit.com/account/) with the account you used to purchase or register the book. Open Digital Purchases or Digital Products, find the 2022 Dreamweaver Web Edition and select Launch. The reader opens in a new window.
+[] Open Lesson 1, Customizing Your Workspace. Keep the reader available beside the [Lesson 1 Companion](#lesson1).
+? What if the reader doesn’t open? | Check for a blocked pop-up. If the title is missing, check the account and your registration. If your school provided access, try its course link before buying another copy.
+## Use a print book or another eBook reader
+Open Lesson 1 in your copy. If your school or bookstore supplied an eBook link, use that reader for the chapters. For the print edition, the ISBN is 978-0-13-762330-3.
+## Find the practice files
+Open [Peachpit](https://www.peachpit.com/account/) and look under Registered Products for Access Bonus Content. This is where you get the lesson files. Follow [Downloading the Lesson Files](#downloads) for registration and extraction steps.
+? I can read the book but cannot find the download. | Confirm the 2022 release under Registered Products. Complete any ownership questions. If the link is still missing, contact [Peachpit support](https://www.peachpit.com/support/).
+Next, [install and set up Dreamweaver](#materials).
+---
 materials
 You will need a copy of the book with lesson files, Dreamweaver and a web browser. Check that Dreamweaver and your browser open. You do not need to build or publish a website before Lesson 1.
 ## Check your book
 Use Jim Maivald’s Adobe Dreamweaver Classroom in a Book® (2022 release), published by Adobe Press. The print ISBN is 978-0-13-762330-3. You can follow the companion with a print or digital copy.
-[] Locate the 2022 release of the book.
+[] [Open your copy of the 2022 release](#textbook) and find Lesson 1.
 [] Confirm that you can register your copy for the lesson files.
 [] Choose a computer on which you can install applications and keep a local working folder.
 [] Open an up-to-date web browser for previewing pages.
 ## Set up the Adobe applications
-@install
 ### 1. Check your computer
 [] On Windows, search Start for Dreamweaver. On a Mac, look in Finder → Applications. If Dreamweaver opens, skip to the last check below.
 [] If you need Dreamweaver, look for Adobe Creative Cloud on the same computer. This app installs and updates Adobe applications.
@@ -89,18 +139,16 @@ downloads
 The book supplies the starting files for its exercises. Keep one untouched download and one working copy. If an exercise goes wrong, you can recover an individual file without replacing your other work.
 ## 1. Get access to the files
 Have the book available for the publisher’s verification questions. If Access Bonus Content is already visible for the correct edition, go straight to step 2.
-[] Follow the registration instructions under Online content in the book’s Getting Started section. If the short link fails, sign in to the publisher account associated with your copy. See the [publisher’s edition page](https://www.peachpit.com/store/adobe-dreamweaver-classroom-in-a-book-2022-release-9780137623259) to confirm the title.
-[] Sign in to your publisher account or create one.
-[] Confirm the title and edition. If asked for the print ISBN, use 978-0-13-762330-3.
-[] Submit the registration and complete the ownership questions.
-A digital purchase may already appear in your account. You may still need to answer the verification questions to unlock the files.
+[] [Sign in to Peachpit](https://www.peachpit.com/account/) or create an account. Open Registered Products and look for the 2022 release. If you already see Access Bonus Content, continue to step 2.
+[] If the book is missing, choose Register a Product and follow the prompts for your edition. Use the ISBN for your copy. The print ISBN is 978-0-13-762330-3.
+[] Complete any proof-of-purchase questions using your book. Return to Registered Products and look for Access Bonus Content.
 ## 2. Download and unpack
 [] Open Registered Products in your publisher account.
 [] Find Adobe Dreamweaver Classroom in a Book (2022 release).
 [] Choose Access Bonus Content.
 [] Download the lesson files to a location you can find again, such as Downloads.
 [] Extract the archive to a temporary folder. On Windows, use Extract All. On macOS, double-click the ZIP file.
-! If you cannot open the downloads, check the account and edition first. See the publisher’s [sample pages](https://www.peachpit.com/content/images/9780137623303/samplepages/9780137623303_Sample.pdf) or contact [Adobe Press support](https://www.adobepress.com/support/).
+! If you cannot open the downloads, check the account and edition first. See the publisher’s [sample pages](https://www.peachpit.com/content/images/9780137623303/samplepages/9780137623303_Sample.pdf) or contact [Peachpit support](https://www.peachpit.com/support/).
 ## 3. Find your working folders
 @extract
 [] Keep the original ZIP as a backup. Move the extracted dreamweaver_2022_cib folder to a location you can return to. Keep its name and contents together.

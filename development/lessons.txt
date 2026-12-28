@@ -142,10 +142,13 @@ Submit LastName_FirstName_L05.pdf with your labeled sketch or wireframe and a sh
 @guide workspace
 ---
 lesson6
+The mockup shows how Favorite City should look at one size. What should happen to two side-by-side sections when a visitor opens the page on a phone? You’ll use Bootstrap to arrange the sections and your own CSS to match the design.
 ## Before You Begin
 [] Select lesson06 in Files. If it is missing, [define the site](#site) using dreamweaver_2022_cib/lesson06/.
 Locate resources/favoritecity-mockup.psd. Have Photoshop available before the first Extract activity.
 ## Textbook Instructions
+When you reach the Bootstrap layout exercise, save mylayout.html in lesson06. Use the Bootstrap files specified by the book. Read the guide below before changing the column classes.
+@guide bootstrap
 Follow the layout exercises. At each step that uses the retired Extract panel, use the matching alternative below and then return to the next step in the book.
 @unpack extract
 Use the styling reference below to compare colors, spacing and text effects as you work. Review [how to read selectors](#selectors) if you are unsure which element a rule affects.
@@ -168,7 +171,7 @@ Check only what you can explain, do or verify. Your checkmarks clear when you le
 ### 1. Self-Report Quiz
 Complete the Lesson 6 Self-Report Quiz in your course site using the Lesson Completion Checklist above.
 ### 2. Lesson Assignment
-Submit LastName_FirstName_L06.zip containing the completed lesson06 folder. Include your layout, style sheets and exported images.
+Submit your completed lesson06 folder, including your layout, style sheets and images, as a single ZIP file named LastName_FirstName_L06.zip.
 Keep the original PSD in your working folder. If the ZIP exceeds the upload limit, ask your instructor before leaving out any source files.
 @guide workspace
 ---
@@ -351,7 +354,7 @@ Check only what you can explain, do or verify. Your checkmarks clear when you le
 ### 1. Self-Report Quiz
 Complete the Lesson 11 Self-Report Quiz in your course site using the Lesson Completion Checklist above.
 ### 2. Lesson Assignment
-Submit two links and one sentence in your course site.
+Submit two links and one sentence in a single text entry in your course site.
 - Repository — Link to your portfolio files on GitHub.
 - Live Website — Link to your published portfolio on GitHub Pages.
 - Verification — In one sentence, describe a link you tested and the change you verified on the live site.
@@ -367,7 +370,7 @@ Follow the mobile design exercises. If the book directs you to Adobe Edge Web Fo
 @unpack fonts
 ## Frameworks and interaction
 Bootstrap supplies front-end layout and interface components. Server-side web frameworks such as Django and Express can receive requests, validate data and return responses. Which tool could arrange a contact form on a phone? Which could process a message? GitHub Pages runs the static site only.
-Keep the Bootstrap files supplied with your lesson. If the built-in preview differs, open the saved page in a browser and resize the window.
+Keep the Bootstrap files supplied with your lesson. Review [Understanding Bootstrap](#bootstrap) if you need a reminder about rows, columns and breakpoints. If the built-in preview differs, open the saved page in a browser and resize the window.
 [] On a separate practice copy of your Showcase page outside project, add the expandable section below. Test the color transition with a mouse and keyboard, then check that the content remains usable with reduced motion. Keep practice files outside the lesson ZIP.
 @unpack interactive
 ### Portfolio Connection
