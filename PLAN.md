@@ -90,7 +90,7 @@ Numbering follows the 26 supplied outcomes. The table identifies opportunities t
 
 ## Course site handoff
 
-Use the previous weights only if retained in the new syllabus. Six workshops account for 5%, twelve lesson exercises 30%, three discussions 15% and three project milestones 50%. Keep workshops and discussions in the LMS. Only three orientation tasks and the closing reflection are identifiable in the syllabus. Verify the other two workshops in the actual shell.
+Use the current syllabus to confirm grading weights. Module 0 has six Companion links in order — Course Overview, Access Your Textbook, Install and Set Up Dreamweaver, Download Lesson Files, How to Use This Companion and Term Project Overview.
 
 Suggested evidence in existing discussions, subject to instructor approval.
 
