@@ -71,28 +71,7 @@ Start with the matching [Companion guide](#how-to). Review the checklist, follow
 - Lessons 5–12 also have an assignment. Submit one PDF for Lesson 5, one ZIP per lesson for Lessons 6–10 and 12, and one text entry with two links and a verification sentence for Lesson 11.
 - The [Term Project](#overview) has three separate submissions. Check each phase’s rubric before starting.
 ## Start here
-Open the [Orientation Workshops](#orientation) with your syllabus beside you. Then [access your textbook](#textbook), [set up Dreamweaver](#materials), [download the files](#downloads) and [define your first site](#site).
----
-orientation
-Keep your current syllabus and course site open. Work through these three activities before Lesson 1. Use your course site for any required responses. Keep notes separately. Checkmarks here are temporary.
-## 1. Pledge to Honor Code
-Read the academic integrity section of your syllabus. Imagine a classmate sends you a finished page after you ask for help with a broken link. What could you learn from the conversation while keeping the work your own?
-[] Find the rules for collaboration, outside code, images and AI assistance. Write down one kind of help you can use and one situation where you would ask first.
-[] Explain in your own words how you will credit a source. If a rule is unclear, ask your instructor before using that material.
-[] Write a sentence describing how you will keep your work original. If your course site includes a pledge, read and complete it there.
-## 2. Self-Survey for Online Learning
-Suppose you finish a page on one computer and need to continue on another. Where will you find the page, its images and its style sheets?
-[] Identify a computer where you can run Dreamweaver and a browser. Choose a private location for your working folders and a separate backup location.
-[] Set aside time to read, practice and test. Decide when you will start so you have time to ask for help.
-[] Identify one possible obstacle and a backup plan. For example, if you use a lab, check its hours and practice reopening a copy of a folder.
-## 3. Syllabus Deep-Dive
-Use the syllabus for your own section. Keep the answers somewhere you can find them later.
-[] Find the first deadline, the late work policy, the grading criteria and the best way to contact your instructor.
-[] Open [Lesson 1](#lesson1) and [Lesson 5](#lesson5) in separate tabs. Compare What to Submit. Which lesson asks for a PDF as well as a quiz?
-[] Locate the [project milestones](#overview) and the instructions for submitting work. If you need help, identify the lesson, the step, what you expected and what you saw.
-## Check your plan
-? What should I have found? | Both lessons have a Self-Report Quiz. Lesson 5 also requires one PDF. Keep your Lesson 1 practice files for review. Dates and course policies come from your current syllabus.
-Before moving on, confirm any required orientation submissions in your course site. Continue to [Access Your Textbook](#textbook).
+[Access your textbook](#textbook), [set up Dreamweaver](#materials), [download the files](#downloads) and [define your first site](#site).
 ---
 textbook
 Use Jim Maivald’s Adobe Dreamweaver Classroom in a Book (2022 release). Choose the route that matches your copy. Check the [edition details](https://www.peachpit.com/store/adobe-dreamweaver-classroom-in-a-book-2022-release-9780137623303) if you’re unsure.
